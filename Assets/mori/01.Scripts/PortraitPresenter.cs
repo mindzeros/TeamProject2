@@ -1,9 +1,11 @@
 using UnityEngine;
+using UnityEngine.UI;
 using Yarn.Unity;
 
 public class PortraitPresenter : DialoguePresenterBase
 {
     [SerializeField] private SpriteRenderer portraitImage;
+    [SerializeField] private Image portraitUiImage;
     [SerializeField] private CharacterPortraits[] characters;
 
     private CharacterPortraits currentSpeaker;
@@ -34,8 +36,16 @@ public class PortraitPresenter : DialoguePresenterBase
                 if (expression.key != key)
                     continue;
 
-                portraitImage.sprite = expression.sprite;
-                portraitImage.enabled = true;
+                if (portraitImage != null)
+                {
+                    portraitImage.sprite = expression.sprite;
+                    portraitImage.enabled = true;
+                }
+                else if (portraitUiImage != null)
+                {
+                    portraitUiImage.sprite = expression.sprite;
+                    portraitUiImage.enabled = true;
+                }
                 currentSpeaker = character;
                 return YarnTask.CompletedTask;
             }
@@ -59,7 +69,10 @@ public class PortraitPresenter : DialoguePresenterBase
 
     private void HidePortrait()
     {
-        portraitImage.enabled = false;
+        if (portraitImage != null)
+            portraitImage.enabled = false;
+        if (portraitUiImage != null)
+            portraitUiImage.enabled = false;
         currentSpeaker = null;
     }
 }

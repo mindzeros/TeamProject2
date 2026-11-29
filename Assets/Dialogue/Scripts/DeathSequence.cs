@@ -1,0 +1,65 @@
+using System;
+using System.Linq;
+using Cysharp.Threading.Tasks;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.Serialization;
+using Yarn.Unity;
+
+public sealed class DeathSequence : MonoBehaviour
+{
+    [SerializeField] private DialogueRunner dialogueRunner;
+    [SerializeField] private GameObject deathScreen;
+    [SerializeField] private DeathEffect deathEffect;
+    [FormerlySerializedAs("blackoutHold")]
+    [SerializeField] private float blackoutSeconds = 0.35f;
+    [SerializeField] private DeathClips clips;
+
+    [Serializable]
+    private class DeathClips
+    {
+        public AnimationClip nightVision;
+        public AnimationClip drowning;
+    }
+
+    public static string LastDeathCause { get; private set; }
+
+    public void PlayNightVision()
+    {
+        Play("Death_NightVision", "야간투시", clips.nightVision);
+    }
+
+    public void Play(string nodeName, string deathCause, AnimationClip clip)
+    {
+        if (!isActiveAndEnabled || deathScreen.activeSelf) return;
+
+        if (clip == null)
+        {
+            Debug.LogError($"{deathCause} 연출이 등록되지 않음", this);
+            return;
+        }
+
+        if (!dialogueRunner.YarnProject.NodeNames.Contains(nodeName))
+        {
+            Debug.LogError($"{nodeName} 노드가 존재하지 않음", this);
+            return;
+        }
+
+        RunCutscene(nodeName, deathCause, clip).Forget();
+    }
+
+    private async YarnTask RunCutscene(string nodeName, string deathCause, AnimationClip clip)
+    {
+        deathScreen.SetActive(true);
+        await UniTask.Delay(TimeSpan.FromSeconds(blackoutSeconds), ignoreTimeScale: true);
+
+        await dialogueRunner.StartDialogue(nodeName);
+        await dialogueRunner.DialogueTask;
+
+        deathEffect.Play(clip, () =>
+        {
+            LastDeathCause = deathCause;
+            SceneManager.LoadScene("GameOver");
+        });
+    }
+}
