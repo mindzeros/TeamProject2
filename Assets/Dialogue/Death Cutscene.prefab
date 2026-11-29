@@ -90,6 +90,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DeathEffect
   animator: {fileID: 4864624354932851057}
+  baseClip: {fileID: 7400000, guid: 9e0e76d8a9e8ac6419c6eaeb9267742e, type: 2}
 --- !u!95 &4864624354932851057
 Animator:
   serializedVersion: 7
