@@ -9,7 +9,7 @@ namespace Assets.KDH.Scripts.UIs
     {
         [field: SerializeField] public TextMeshProUGUI CountText { get; private set; }
         [field: SerializeField] public Image Icon { get; private set; }
-        public ItemSO ItemData { get; set; }
+        public ItemDataSO ItemData { get; set; }
 
         private Button _btn;
 

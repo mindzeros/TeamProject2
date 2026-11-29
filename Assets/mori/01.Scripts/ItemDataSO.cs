@@ -23,4 +23,16 @@ public class ItemDataSO : ScriptableObject
 
     [Header("Visual")]
     public Sprite itemIcon;
+
+    public void Use(CharacterStats target)
+    {
+        if (target == null)
+        {
+            Debug.Log("회복시킬 대상이 지정되지 않음.");
+            return;
+        }
+
+        target.RestoreHunger(hunger);
+        target.RestoreThirst(thirst);
+    }
 }

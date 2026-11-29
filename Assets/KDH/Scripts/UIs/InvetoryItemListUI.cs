@@ -5,22 +5,22 @@ namespace Assets.KDH.Scripts.UIs
 {
     internal class InvetoryItemListUI : MonoBehaviour
     {
-        [SerializeField] private Type type;
+        [SerializeField] private ItemType type;
         [SerializeField] private Transform spawnTrm;
         [SerializeField] private InventoryItemSourceUI itemSourceUIPrefab;
 
-        public void Generate(IReadOnlyDictionary<ItemSO, int> dict)
+        public void Generate(IReadOnlyDictionary<ItemDataSO, int> dict)
         {
             Remove();
 
             foreach (var item in dict)
             {
-                if (item.Key.type == type)
+                if (item.Key.itemType == type)
                 {
 
                     var ui = Instantiate(itemSourceUIPrefab, spawnTrm);
                     ui.CountText.SetText("x" + item.Value);
-                    ui.Icon.sprite = item.Key.icon;
+                    ui.Icon.sprite = item.Key.itemIcon;
                     ui.ItemData = item.Key;
                 }
             }

@@ -50,7 +50,7 @@ namespace DHM
             UpdateAllUI();
         }
 
-        public void UseItemOnCharacter(ItemSO item, CharacterStats target)
+        public void UseItemOnCharacter(ItemDataSO item, CharacterStats target)
         {
             if (item == null || target == null) return;
 
@@ -61,36 +61,36 @@ namespace DHM
             UpdateAllUI();
         }
 
-        private void HandleSpecialEffect(ItemSO item)
+        private void HandleSpecialEffect(ItemDataSO item)
         {
-            switch (item.specialEvent)
-            {
-                case ItemSpecialEvent.HiddenEndingTrigger:
-                    if (!itemUseCounts.ContainsKey(item.itemID))
-                    {
-                        itemUseCounts[item.itemID] = 0;
-                    }
+            //switch (item.specialEvent)
+            //{
+            //    case ItemSpecialEvent.HiddenEndingTrigger:
+            //        if (!itemUseCounts.ContainsKey(item.itemID))
+            //        {
+            //            itemUseCounts[item.itemID] = 0;
+            //        }
 
-                    itemUseCounts[item.itemID]++;
-                    Debug.Log($"{item.itemName} 누적 횟수: {itemUseCounts[item.itemID]}회");
+            //        itemUseCounts[item.itemID]++;
+            //        Debug.Log($"{item.itemName} 누적 횟수: {itemUseCounts[item.itemID]}회");
 
-                    if (itemUseCounts[item.itemID] >= hiddenEndingThreshold)
-                    {
-                        TriggerHiddenEnding(item);
-                    }
-                    break;
+            //        if (itemUseCounts[item.itemID] >= hiddenEndingThreshold)
+            //        {
+            //            TriggerHiddenEnding(item);
+            //        }
+            //        break;
 
-                case ItemSpecialEvent.NegativeEvent:
-                    Debug.LogWarning($"{item.itemName} 아이템 복용. 부정적 이벤트 발생.");
-                    break;
+            //    case ItemSpecialEvent.NegativeEvent:
+            //        Debug.LogWarning($"{item.itemName} 아이템 복용. 부정적 이벤트 발생.");
+            //        break;
 
-                case ItemSpecialEvent.None:
-                default:
-                    break;
-            }
+            //    case ItemSpecialEvent.None:
+            //    default:
+            //        break;
+            //}
         }
 
-        private void TriggerHiddenEnding(ItemSO item)
+        private void TriggerHiddenEnding(ItemDataSO item)
         {
             Debug.LogError($"{item.itemName} 아이템을 충분히 섭취하여 히든 엔딩으로 진입");
         }

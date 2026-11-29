@@ -20,7 +20,7 @@ namespace KDH.Scripts.UIs
         [SerializeField] private TextMeshProUGUI descriptionText;
         [SerializeField] private Image icon;
 
-        public static ItemSO CurrentItem { get; set; }
+        public static ItemDataSO CurrentItem { get; set; }
         public static Action OnCurrentItemChanged;
         public CharacterStats CurrentTarget { get; set; }
 
@@ -85,8 +85,8 @@ namespace KDH.Scripts.UIs
         private void ChangeCurrentItemInfo()
         {
             nameText.SetText(CurrentItem.itemName);
-            descriptionText.SetText(CurrentItem.description);
-            icon.sprite = CurrentItem.icon;
+            descriptionText.SetText(CurrentItem.itemDescription);
+            icon.sprite = CurrentItem.itemIcon;
         }
     }
 }
