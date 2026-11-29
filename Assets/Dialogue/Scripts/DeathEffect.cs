@@ -5,31 +5,29 @@ using UnityEngine;
 public sealed class DeathEffect : MonoBehaviour
 {
     [SerializeField] private Animator animator;
+    [SerializeField] private AnimationClip baseClip;
 
-    private AnimatorOverrideController overrideController;
-    private AnimationClip clipToReplace;
-    private Action finishAction;
+    private AnimatorOverrideController controller;
+    private Action onDone;
 
     public void Play(AnimationClip clip, Action onFinished)
     {
-        if (overrideController == null)
+        if (controller == null)
         {
-            var animatorController = animator.runtimeAnimatorController;
-            clipToReplace = animatorController.animationClips[0];
-            overrideController = new AnimatorOverrideController(animatorController);
-            animator.runtimeAnimatorController = overrideController;
+            controller = new AnimatorOverrideController(animator.runtimeAnimatorController);
+            animator.runtimeAnimatorController = controller;
         }
 
-        overrideController[clipToReplace] = clip;
-        finishAction = onFinished;
+        controller[baseClip] = clip;
+        onDone = onFinished;
         gameObject.SetActive(true);
     }
 
     public void Finish()
     {
-        var onFinished = finishAction;
-        finishAction = null;
+        var done = onDone;
+        onDone = null;
         gameObject.SetActive(false);
-        onFinished?.Invoke();
+        done?.Invoke();
     }
 }
