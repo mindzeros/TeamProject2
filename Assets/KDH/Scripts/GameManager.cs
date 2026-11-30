@@ -31,7 +31,7 @@ namespace KDH.Scripts
         [field: SerializeField] public DeathSequence DeathSequence { get; private set; }
 
         public event Action OnDayChanged; // <= 자는 동안 발생한 것들 여기서 발행
-        public event Action<string, string, AnimationClip> OnDead;
+        //public event Action<string, string, AnimationClip> OnDead;
 
         private void Awake()
         {
@@ -51,12 +51,12 @@ namespace KDH.Scripts
         {
             MailObj.MailBoxController.MailMainText.SetText("아이템이 더 이상 없는 거 같다..");
 
-            OnDead += DeathSequence.Play;
+            //OnDead += DeathSequence.Play;
         }
 
         private void OnDestroy()
         {
-            OnDead -= DeathSequence.Play;
+            //OnDead -= DeathSequence.Play;
         }
 
         public void ContinueNextDay() // onClick 이벤트로 연결, Ai한테 이상현상 호출에 대해 물오봄

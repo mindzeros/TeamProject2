@@ -35,8 +35,8 @@ namespace KDH.Scripts.Cameras
             try
             {
                 Sequence seq = DOTween.Sequence();
-                seq.Append(DOTween.To(() => _camera.Lens.OrthographicSize, x => _camera.Lens.OrthographicSize = x,zoomInValue,duration).SetEase(Ease.InOutCubic));
-                seq.Join(_camera.transform.DOMove(endPosition, duration).SetEase(Ease.InOutCubic));
+                _ = seq.Append(DOTween.To(() => _camera.Lens.OrthographicSize, x => _camera.Lens.OrthographicSize = x,zoomInValue,duration).SetEase(Ease.InOutCubic));
+                _ = seq.Join(_camera.transform.DOMove(endPosition, duration).SetEase(Ease.InOutCubic));
 
                 await seq.AsyncWaitForCompletion();
             }
@@ -63,8 +63,8 @@ namespace KDH.Scripts.Cameras
             try
             {
                 Sequence seq = DOTween.Sequence();
-                seq.Append(DOTween.To(() => _camera.Lens.OrthographicSize, x => _camera.Lens.OrthographicSize = x, zoomOutValue, duration).SetEase(Ease.InOutCubic));
-                seq.Join(_camera.transform.DOMove(startPosition, duration).SetEase(Ease.InOutCubic));
+                _ = seq.Append(DOTween.To(() => _camera.Lens.OrthographicSize, x => _camera.Lens.OrthographicSize = x, zoomOutValue, duration).SetEase(Ease.InOutCubic));
+                _ = seq.Join(_camera.transform.DOMove(startPosition, duration).SetEase(Ease.InOutCubic));
 
                 await seq.AsyncWaitForCompletion();
             }

@@ -22,9 +22,6 @@ namespace DHM
 
         private Dictionary<string, int> itemUseCounts = new Dictionary<string, int>();
 
-        [Header("¼³Á¤")]
-        [SerializeField] private int hiddenEndingThreshold = 20;
-
         private void Awake()
         {
             if (Instance == null) Instance = this;
