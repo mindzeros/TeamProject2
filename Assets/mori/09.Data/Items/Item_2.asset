@@ -19,4 +19,4 @@ MonoBehaviour:
   itemType: 0
   hunger: 2
   thirst: 0
-  itemIcon: {fileID: 0}
+  itemIcon: {fileID: -8666483749435363328, guid: cd599f233607c104086c93a84902559a, type: 3}

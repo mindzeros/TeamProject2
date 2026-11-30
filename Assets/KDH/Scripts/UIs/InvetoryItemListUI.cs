@@ -17,7 +17,6 @@ namespace Assets.KDH.Scripts.UIs
             {
                 if (item.Key.itemType == type)
                 {
-
                     var ui = Instantiate(itemSourceUIPrefab, spawnTrm);
                     ui.CountText.SetText("x" + item.Value);
                     ui.Icon.sprite = item.Key.itemIcon;

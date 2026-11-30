@@ -1,5 +1,5 @@
+using KDH.Scripts;
 using KDH.Scripts.Surveies;
-using KDH.Scripts.Systems;
 using UnityEngine;
 
 public class SurveyQS_T_8 : AbstractSurveyMission

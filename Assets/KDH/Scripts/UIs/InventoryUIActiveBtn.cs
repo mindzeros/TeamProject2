@@ -1,8 +1,6 @@
 using Cysharp.Threading.Tasks;
 using DG.Tweening;
 using KDH.Scripts.Items;
-using KDH.Scripts.Players;
-using KDH.Scripts.Systems;
 using System;
 using System.Threading;
 using UnityEngine;

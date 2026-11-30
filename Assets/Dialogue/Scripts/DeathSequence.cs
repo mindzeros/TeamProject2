@@ -2,6 +2,7 @@ using System;
 using System.Linq;
 using Cysharp.Threading.Tasks;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.SceneManagement;
 using UnityEngine.Serialization;
 using Yarn.Unity;
@@ -14,6 +15,8 @@ public sealed class DeathSequence : MonoBehaviour
     [FormerlySerializedAs("blackoutHold")]
     [SerializeField] private float blackoutSeconds = 0.35f;
     [SerializeField] private DeathClips clips;
+
+    public UnityEvent OnPlayScene { get; private set; } = new();
 
     [Serializable]
     private class DeathClips
@@ -56,6 +59,7 @@ public sealed class DeathSequence : MonoBehaviour
         await dialogueRunner.StartDialogue(nodeName);
         await dialogueRunner.DialogueTask;
 
+        OnPlayScene?.Invoke();
         deathEffect.Play(clip, () =>
         {
             LastDeathCause = deathCause;

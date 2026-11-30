@@ -1,7 +1,7 @@
 using KDH.Scripts.UIs;
 using UnityEngine;
 
-namespace KDH.Scripts.Systems
+namespace KDH.Scripts
 {
     public class UIManager : MonoBehaviour
     {

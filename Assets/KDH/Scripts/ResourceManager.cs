@@ -1,8 +1,6 @@
 using System;
 using System.Collections.Generic;
-using KDH.Scripts.Systems;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 namespace KDH.Scripts
 {
@@ -57,16 +55,16 @@ namespace KDH.Scripts
             OnChangeLife?.Invoke(Life);
         }
 
-#if UNITY_EDITOR
-        private void Update()
-        {
-            if (Keyboard.current.yKey.wasPressedThisFrame)
-            {
-                foreach (var i in _itemDict)
-                    Debug.Log(i.Key.itemName + ": " + i.Value);
-            }
-        }
-# endif
+//#if UNITY_EDITOR
+//        private void Update()
+//        {
+//            if (Keyboard.current.yKey.wasPressedThisFrame)
+//            {
+//                foreach (var i in _itemDict)
+//                    Debug.Log(i.Key.itemName + ": " + i.Value);
+//            }
+//        }
+//# endif
         
         private void OnDestroy()
         {

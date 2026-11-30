@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace KDH.Scripts.Systems
+namespace KDH.Scripts.Applications
 {
     public interface IApplicable
     {        

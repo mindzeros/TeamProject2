@@ -1,6 +1,7 @@
 using Cysharp.Threading.Tasks;
 using DG.Tweening;
 using System;
+using Unity.Cinemachine;
 using UnityEngine;
 
 namespace KDH.Scripts.Cameras
@@ -8,12 +9,12 @@ namespace KDH.Scripts.Cameras
     public class CameraZoom : MonoBehaviour
     {
         [Header("Start Values")]
-        [SerializeField] private float startValue;
+        [SerializeField] private float zoomInValue;
         [SerializeField] private Vector3 startPosition;
         [Header("End Values")]
-        [SerializeField] private float endValue;
+        [SerializeField] private float zoomOutValue;
         [SerializeField] private Vector3 endPosition;
-        [SerializeField] private Camera _camera;
+        [SerializeField] private CinemachineCamera _camera;
         [SerializeField] private float duration;
 
         private bool _isRunning;
@@ -34,7 +35,7 @@ namespace KDH.Scripts.Cameras
             try
             {
                 Sequence seq = DOTween.Sequence();
-                seq.Append(_camera.DOOrthoSize(endValue, duration).SetEase(Ease.InOutCubic));
+                seq.Append(DOTween.To(() => _camera.Lens.OrthographicSize, x => _camera.Lens.OrthographicSize = x,zoomInValue,duration).SetEase(Ease.InOutCubic));
                 seq.Join(_camera.transform.DOMove(endPosition, duration).SetEase(Ease.InOutCubic));
 
                 await seq.AsyncWaitForCompletion();
@@ -62,7 +63,7 @@ namespace KDH.Scripts.Cameras
             try
             {
                 Sequence seq = DOTween.Sequence();
-                seq.Append(_camera.DOOrthoSize(startValue, duration).SetEase(Ease.InOutCubic));
+                seq.Append(DOTween.To(() => _camera.Lens.OrthographicSize, x => _camera.Lens.OrthographicSize = x, zoomOutValue, duration).SetEase(Ease.InOutCubic));
                 seq.Join(_camera.transform.DOMove(startPosition, duration).SetEase(Ease.InOutCubic));
 
                 await seq.AsyncWaitForCompletion();

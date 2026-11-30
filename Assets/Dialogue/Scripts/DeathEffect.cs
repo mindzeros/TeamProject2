@@ -1,12 +1,12 @@
 using System;
 using UnityEngine;
+using UnityEngine.Events;
 
-[RequireComponent(typeof(Animator))]
 public sealed class DeathEffect : MonoBehaviour
 {
     [SerializeField] private Animator animator;
     [SerializeField] private AnimationClip baseClip;
-
+    
     private AnimatorOverrideController controller;
     private Action onDone;
 

@@ -9,13 +9,13 @@ namespace KDH.Scripts.Rooms
         [SerializeField] private RoomAnimationController animController;
         private readonly int _hashOpenCurtain = Animator.StringToHash("Open");
         private readonly int _hashCloseCurtain = Animator.StringToHash("Close");
-        private readonly int _hashKid = Animator.StringToHash("Kid");
+        private readonly int _hashNightVision = Animator.StringToHash("NightVision");
         private readonly int _hashDrowning = Animator.StringToHash("Drowning"); 
         private readonly int _hashParadise = Animator.StringToHash("Paradise");
         private readonly int _hashApocalypse = Animator.StringToHash("Apocalypse");
         private readonly int _hashOpened = Animator.StringToHash("IsOpened");
         internal static bool S_Drowning;
-        internal static bool S_Kid;
+        internal static bool S_NightVision;
         internal static bool S_Paradise;
         internal static bool S_Apocalypse;
         public static bool IsRunning { get; internal set; }
@@ -31,9 +31,9 @@ namespace KDH.Scripts.Rooms
         public void SetVisual()
         {
             // TODO
-            if (S_Kid)
+            if (S_NightVision)
             {
-                animController.AnimationTrigger(_hashKid);
+                animController.AnimationTrigger(_hashNightVision);
             }
             else if (S_Drowning)
             {
@@ -51,7 +51,7 @@ namespace KDH.Scripts.Rooms
 
         internal IEnumerator SetAnim()
         {
-            if (!IsRunning && !S_Kid && !S_Drowning && !S_Paradise && !S_Apocalypse) // 이상현상인 if문 고치는 거랑 위에 트리거 키는 거 말곤 없음 힘들어서 대충 짬
+            if (!IsRunning && !S_NightVision && !S_Drowning && !S_Paradise && !S_Apocalypse) // 이상현상인 if문 고치는 거랑 위에 트리거 키는 거 말곤 없음 힘들어서 대충 짬
             {
                 IsRunning = true;
                 roomController.Arrows.SetActive(false);

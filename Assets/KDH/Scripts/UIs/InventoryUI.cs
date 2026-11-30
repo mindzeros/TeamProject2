@@ -1,6 +1,5 @@
 using Assets.KDH.Scripts.UIs;
 using KDH.Scripts.Items;
-using KDH.Scripts.Systems;
 using System;
 using TMPro;
 using UnityEngine;
@@ -11,6 +10,7 @@ namespace KDH.Scripts.UIs
     public class InventoryUI : MonoBehaviour
     {
         [SerializeField] private ResourceManager resources;
+        [field: SerializeField] public Button InventoryOnBtn { get; private set; } 
         [SerializeField] private InvetoryItemListUI[] listUIs;
         [SerializeField] private SelectCurrentItem selectCurrentItem;
         [SerializeField] private Button useBtn;

@@ -1,3 +1,4 @@
+using KDH.Scripts.DeadSeqence;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -8,6 +9,7 @@ namespace KDH.Scripts.Surveies
     {
         public int damage;
         public GameObject weridEvent;
+        public DeathSeqenceSO deathSequence;
         public List<SurveyQuizSO> list = new List<SurveyQuizSO>();
     }
 }

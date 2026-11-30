@@ -10,7 +10,7 @@ namespace KDH.Scripts.CoreLibs
 
         void Awake()
         {
-            _feedbacks = GetComponents<AbstractFeedback>().ToList();
+            _feedbacks = GetComponentsInChildren<AbstractFeedback>(true).ToList();
         }
         
         public void PlayAllFeedback()
