@@ -7,7 +7,7 @@ namespace KDH.Scripts.Players
 {
     public class SelectPlayer : MonoBehaviour
     {
-        [SerializeField] private Button playerIconBtns;
+        [field: SerializeField] public Button playerIconBtns { get; private set; }
         [SerializeField] private OutlineUI outlineUI;
         [SerializeField] private SelectCurrentItem selectCurrentItem;
         [SerializeField] private CharacterStats target;

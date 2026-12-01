@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class CharacterStats : MonoBehaviour
@@ -14,6 +15,13 @@ public class CharacterStats : MonoBehaviour
     public float hungerDecreasePerDay = 2.5f;
     public float thirstDecreasePerDay = 1.5f;
 
+    public bool IsDead { get; private set; }
+
+    public Action OnDead { get; set; }
+
+    private bool _isZeroHunger => currentHunger <= 0f;
+    private bool _isZeroThirst => currentThirst <= 0f;
+
     public void Init()
     {
         currentHunger = maxHunger;
@@ -29,15 +37,39 @@ public class CharacterStats : MonoBehaviour
         currentThirst = Mathf.Max(0f, currentThirst);
     }
 
+    public void SetDead()
+    {
+        if (_isZeroThirst && _isZeroHunger)
+        {
+            IsDead = true;
+        }
+    }
+
     public void RestoreHunger(float amount)
     {
-        currentHunger += amount;
+        if (_isZeroThirst)
+        {
+            currentHunger += amount / 2;
+        }
+        else
+        {
+            currentHunger += amount;
+        }
+
         currentHunger = Mathf.Clamp(currentHunger, 0f, maxHunger);
     }
 
     public void RestoreThirst(float amount)
     {
-        currentThirst += amount;
+        if (_isZeroHunger)
+        {
+            currentThirst += amount / 2;
+        }
+        else
+        {
+            currentThirst += amount;
+        }
+        
         currentThirst = Mathf.Clamp(currentThirst, 0f, maxThirst);
     }
 }

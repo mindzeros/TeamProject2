@@ -1,3 +1,4 @@
+using KDH.Scripts.Players;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -13,10 +14,14 @@ namespace DHM
         [field: SerializeField] public CharacterStats Sister { get; private set; }
 
         [Header("플레이어 UI")]
+        [SerializeField] private PlayerDeadSign deadPlayerSignUI;
+        [SerializeField] private SelectPlayer playerSelectUI;
         public TextMeshProUGUI playerHungerText;
         public TextMeshProUGUI playerThirstText;
 
         [Header("여동생 UI")]
+        [SerializeField] private PlayerDeadSign deadSisterSignUI;
+        [SerializeField] private SelectPlayer sisterSelectUI;
         public TextMeshProUGUI sisterHungerText;
         public TextMeshProUGUI sisterThirstText;
 
@@ -34,14 +39,29 @@ namespace DHM
             Sister.Init();
 
             UpdateAllUI();
+
+            Player.OnDead += deadPlayerSignUI.Show;
+            Player.OnDead += () => playerSelectUI.playerIconBtns.enabled = false;
+            Sister.OnDead += deadPlayerSignUI.Show;
+            Sister.OnDead += () => sisterSelectUI.playerIconBtns.enabled = false;
+        }
+
+        private void OnDestroy()
+        {
+            Player.OnDead -= deadPlayerSignUI.Show;
+            Player.OnDead -= () => playerSelectUI.playerIconBtns.enabled = false;
+            Sister.OnDead -= deadPlayerSignUI.Show;
+            Sister.OnDead -= () => sisterSelectUI.playerIconBtns.enabled = false;
         }
 
         public void OnClickNextDayButton()
         {
             Player.PassDay();
+            Player.SetDead();
             CheckDeath(Player);
 
             Sister.PassDay();
+            Sister.SetDead();
             CheckDeath(Sister);
 
             UpdateAllUI();
@@ -103,14 +123,9 @@ namespace DHM
 
         private void CheckDeath(CharacterStats survivor)
         {
-            if (survivor.currentHunger <= 0f)
+            if (survivor.currentHunger <= 0f && survivor.currentThirst <= 0f)
             {
-                Debug.LogError($"{survivor.characterName}이 아사함.");
-            }
-
-            if (survivor.currentThirst <= 0f)
-            {
-                Debug.LogError($"{survivor.characterName}이 탈수함.");
+                survivor.OnDead?.Invoke();
             }
         }
     }

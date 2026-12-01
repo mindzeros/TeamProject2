@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: Day 11
   m_EditorClassIdentifier: Assembly-CSharp::DailySurveyListSO
   damage: 1
-  weridEvent: {fileID: 0}
+  weridEvent: {fileID: 1599661931504533783, guid: e5016befc064d144aaaf6963deb8c56f, type: 3}
+  deathSequence: {fileID: 11400000, guid: cc01e4c39ec7de14baf10a843e4c45f0, type: 2}
   list:
   - {fileID: 11400000, guid: 6be2a4d68961118428aac2f6027cc93f, type: 2}
   - {fileID: 11400000, guid: 1098cea5cf9ce734784b603dd4da17a1, type: 2}
