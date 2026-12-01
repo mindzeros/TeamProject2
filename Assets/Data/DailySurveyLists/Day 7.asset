@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DailySurveyListSO
   damage: 1
   weridEvent: {fileID: 231285798466392142, guid: 61d96a8a4b1509240942524d0802d5d2, type: 3}
+  deathSequence: {fileID: 11400000, guid: 8b5e27d8bf788b141ac297e75aeaf41a, type: 2}
   list:
   - {fileID: 11400000, guid: e991cbca6d9386547b42907c3f831af9, type: 2}
   - {fileID: 11400000, guid: dc56b500104283648ae007cc1302b2af, type: 2}

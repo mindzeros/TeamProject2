@@ -9,7 +9,6 @@ namespace KDH.Scripts.Stores
         [Header("데이터")]
         [SerializeField] private List<ItemDataSO> _data;
         public HashSet<ItemDataSO> ItemDataSet { get; private set; }
-        [field: SerializeField] public List<StoreItem> StoreItems = new();
 
         [SerializeField] private ItemSOHandler[] _itemSoHandlers;
 

@@ -1,3 +1,4 @@
+using Newtonsoft.Json;
 using System.IO;
 using UnityEngine;
 
@@ -8,6 +9,7 @@ namespace KDH.Scripts.Systems.Data
         public static DataManager Instance;
 
         private PlayerData _playerData = new PlayerData();
+        public PlayerData PlayerData => _playerData;
         private string _path;
         private string _fileName = "save";
     
@@ -17,29 +19,57 @@ namespace KDH.Scripts.Systems.Data
             if (Instance == null)
             {
                 Instance = this;
+                DontDestroyOnLoad(gameObject);
             }
             else
             {
-                Destroy(Instance.gameObject);
+                Destroy(gameObject);
+                return;
             }
-
-            DontDestroyOnLoad(gameObject);
             #endregion
 
-            _path = Application.persistentDataPath + "/";
+            _path = Path.Combine(Application.persistentDataPath, _fileName);
         }
 
-        public void LoadData()
+        private void Start()
         {
-            string data = JsonUtility.ToJson(_playerData);
-            _playerData = JsonUtility.FromJson<PlayerData>(data);
+            LoadData();
+        }
+
+        private void LoadData() // 나중에 세이브 버전 여러개 만들면 다른 곳에서 호출하게 열어놔도 ㄱㅊ
+        {
+            if (!File.Exists(_path))
+            {
+                ResetData();
+                return;
+            }
+
+            string data = File.ReadAllText(_path);
+            _playerData = JsonConvert.DeserializeObject<PlayerData>(data) ?? new PlayerData(); // null이면 생성하기
+
+#if UNITY_EDITOR
+            Debug.Log("Load data");
+#endif
         }
 
         public void SaveData()
         {
-            string data = JsonUtility.ToJson(_playerData);
+            string data = JsonConvert.SerializeObject(_playerData, Formatting.Indented); // Formatting.Indented는 "\n"을 써서 보기 좋게 저장됨, 배포할 떈 None으로 파일 용량 줄이기
+            File.WriteAllText(_path, data);
 
-            File.WriteAllText(_path + _fileName, data);
+#if UNITY_EDITOR
+            Debug.Log("Save data");
+#endif
+        }
+
+        public void ResetData()
+        {
+            _playerData = new PlayerData();
+            SaveData();
+
+#if UNITY_EDITOR
+            Debug.Log("Initalize data");
+#endif
         }
     }
 }

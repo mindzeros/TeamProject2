@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: 583e389fd8df60c478a16759329ecdef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8876437184243455060
+    second: ParadiseDeath_0
+  - first:
+      213: -8191104364359107742
+    second: ParadiseDeath_1
+  - first:
+      213: 1777350156676291176
+    second: ParadiseDeath_2
+  - first:
+      213: 6776388589544483259
+    second: ParadiseDeath_3
+  - first:
+      213: -7621205251130343014
+    second: ParadiseDeath_4
+  - first:
+      213: -9039732925533487858
+    second: ParadiseDeath_5
+  - first:
+      213: -948201492628508075
+    second: ParadiseDeath_6
+  - first:
+      213: 4759154969144510440
+    second: ParadiseDeath_7
+  - first:
+      213: 981440199423883675
+    second: ParadiseDeath_8
+  - first:
+      213: 1147845404156343402
+    second: ParadiseDeath_9
+  - first:
+      213: 5526357687739979157
+    second: ParadiseDeath_10
+  - first:
+      213: 2469916332765000793
+    second: ParadiseDeath_11
+  - first:
+      213: -260492108281736415
+    second: ParadiseDeath_12
+  - first:
+      213: 1484749870224736792
+    second: ParadiseDeath_13
+  - first:
+      213: -3265410352773470061
+    second: ParadiseDeath_14
+  - first:
+      213: -6715278267597156368
+    second: ParadiseDeath_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ParadiseDeath_0
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 223
+        width: 937
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45456e5f6907f2b70800000000000000
+      internalID: 8876437184243455060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParadiseDeath_1
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 223
+        width: 937
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b393c9af9535e80800000000000000
+      internalID: -8191104364359107742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParadiseDeath_2
+      rect:
+        serializedVersion: 2
+        x: 2092
+        y: 223
+        width: 937
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86adc2afc8a6aa810800000000000000
+      internalID: 1777350156676291176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParadiseDeath_3
+      rect:
+        serializedVersion: 2
+        x: 3116
+        y: 223
+        width: 948
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb92fc3f4819a0e50800000000000000
+      internalID: 6776388589544483259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParadiseDeath_4
+      rect:
+        serializedVersion: 2
+        x: 4140
+        y: 223
+        width: 937
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91c806f33a0c3690800000000000000
+      internalID: -7621205251130343014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParadiseDeath_5
+      rect:
+        serializedVersion: 2
+        x: 5164
+        y: 223
+        width: 937
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d7c2d7cca6c8280800000000000000
+      internalID: -9039732925533487858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParadiseDeath_6
+      rect:
+        serializedVersion: 2
+        x: 6188
+        y: 223
+        width: 937
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552f16824cf47d2f0800000000000000
+      internalID: -948201492628508075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParadiseDeath_7
+      rect:
+        serializedVersion: 2
+        x: 7212
+        y: 223
+        width: 937
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7c4e6ba3aeb0240800000000000000
+      internalID: 4759154969144510440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParadiseDeath_8
+      rect:
+        serializedVersion: 2
+        x: 8236
+        y: 223
+        width: 937
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99f2f659a6ce9d00800000000000000
+      internalID: 981440199423883675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParadiseDeath_9
+      rect:
+        serializedVersion: 2
+        x: 9260
+        y: 223
+        width: 937
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64bdc34057fdef00800000000000000
+      internalID: 1147845404156343402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParadiseDeath_10
+      rect:
+        serializedVersion: 2
+        x: 10284
+        y: 223
+        width: 937
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5959d7f790191bc40800000000000000
+      internalID: 5526357687739979157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParadiseDeath_11
+      rect:
+        serializedVersion: 2
+        x: 11308
+        y: 223
+        width: 937
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954b46781d7e64220800000000000000
+      internalID: 2469916332765000793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParadiseDeath_12
+      rect:
+        serializedVersion: 2
+        x: 12332
+        y: 223
+        width: 937
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1231313cecb826cf0800000000000000
+      internalID: -260492108281736415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParadiseDeath_13
+      rect:
+        serializedVersion: 2
+        x: 13356
+        y: 223
+        width: 937
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8128d03f324ea9410800000000000000
+      internalID: 1484749870224736792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParadiseDeath_14
+      rect:
+        serializedVersion: 2
+        x: 14380
+        y: 223
+        width: 937
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398ed05c59eeea2d0800000000000000
+      internalID: -3265410352773470061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParadiseDeath_15
+      rect:
+        serializedVersion: 2
+        x: 15404
+        y: 223
+        width: 937
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff88f3aef98ec2a0800000000000000
+      internalID: -6715278267597156368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ParadiseDeath_0: 8876437184243455060
+      ParadiseDeath_1: -8191104364359107742
+      ParadiseDeath_10: 5526357687739979157
+      ParadiseDeath_11: 2469916332765000793
+      ParadiseDeath_12: -260492108281736415
+      ParadiseDeath_13: 1484749870224736792
+      ParadiseDeath_14: -3265410352773470061
+      ParadiseDeath_15: -6715278267597156368
+      ParadiseDeath_2: 1777350156676291176
+      ParadiseDeath_3: 6776388589544483259
+      ParadiseDeath_4: -7621205251130343014
+      ParadiseDeath_5: -9039732925533487858
+      ParadiseDeath_6: -948201492628508075
+      ParadiseDeath_7: 4759154969144510440
+      ParadiseDeath_8: 981440199423883675
+      ParadiseDeath_9: 1147845404156343402
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

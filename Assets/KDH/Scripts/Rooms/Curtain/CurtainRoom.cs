@@ -7,6 +7,8 @@ namespace KDH.Scripts.Rooms
     {
         [SerializeField] private RoomViewController roomController;
         [SerializeField] private RoomAnimationController animController;
+        [SerializeField] private SpriteRenderer background;
+        public static SpriteRenderer BackgroundSpriteRenderer;
         private readonly int _hashOpenCurtain = Animator.StringToHash("Open");
         private readonly int _hashCloseCurtain = Animator.StringToHash("Close");
         private readonly int _hashNightVision = Animator.StringToHash("NightVision");
@@ -21,6 +23,11 @@ namespace KDH.Scripts.Rooms
         public static bool IsRunning { get; internal set; }
 
         private bool _openState;
+
+        private void Start()
+        {
+            BackgroundSpriteRenderer = background;
+        }
 
         private void OnEnable()
         {

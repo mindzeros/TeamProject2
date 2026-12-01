@@ -1,0 +1,18 @@
+using UnityEngine;
+
+namespace KDH.Scripts.Rooms.Bed
+{
+    public class BedRoom : Room
+    {
+        [SerializeField] private SpriteRenderer tagetSpriteRenderer;
+        [SerializeField] private SpriteRenderer backgroundSpriteRenderer;
+        public static SpriteRenderer SisterSpriteRenderer;
+        public static SpriteRenderer BackgroundSpriteRenderer;
+
+        private void Start()
+        {
+            SisterSpriteRenderer = tagetSpriteRenderer;
+            BackgroundSpriteRenderer = backgroundSpriteRenderer;
+        }
+    }
+}
