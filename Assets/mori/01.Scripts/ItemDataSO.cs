@@ -3,9 +3,7 @@ using UnityEngine;
 public enum ItemType
 {
     Food,
-    Drink,
-    Tool,
-    Misc
+    Drink
 }
 
 [CreateAssetMenu(fileName = "ItemDataSO", menuName = "Scriptable Objects/ItemDataSO")]
@@ -22,8 +20,19 @@ public class ItemDataSO : ScriptableObject
     [Header("Consumable Stats")]
     public float hunger;
     public float thirst;
-    public int uses;
 
     [Header("Visual")]
     public Sprite itemIcon;
+
+    public void Use(CharacterStats target)
+    {
+        if (target == null)
+        {
+            Debug.Log("회복시킬 대상이 지정되지 않음.");
+            return;
+        }
+
+        target.RestoreHunger(hunger);
+        target.RestoreThirst(thirst);
+    }
 }

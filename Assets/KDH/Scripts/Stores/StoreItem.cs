@@ -19,9 +19,21 @@ namespace KDH.Scripts.Stores
             
             purchaseBtn.onClick.AddListener(() =>
             {
-                _resourceManager.AddDeliveryItem(_itemhandler.ItemData, 1);
-                _resourceManager.UseCredit(_itemhandler.ItemData.cost);
+                Purchase();
             });
+        }
+
+        private void Purchase()
+        {
+            if (_resourceManager.Credit >= _itemhandler.ItemData.price)
+            {
+                _resourceManager.AddDeliveryItem(_itemhandler.ItemData, 1);
+                _resourceManager.UseCredit(_itemhandler.ItemData.price);
+            }
+            else
+            {
+                GameManager.Instance.UIManager.MessageUI.SetUI("크레딧이 부족합니다");
+            }
         }
     }
 }

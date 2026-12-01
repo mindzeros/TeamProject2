@@ -1,4 +1,6 @@
-﻿namespace KDH.Scripts.Mails
+﻿using KDH.Scripts.Materials;
+
+namespace KDH.Scripts.Mails
 {
     internal class ObjectOutlineDrawer : OutlineDrawer
     {

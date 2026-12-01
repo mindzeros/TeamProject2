@@ -1,17 +1,22 @@
-﻿using System;
+﻿using KDH.Scripts.Rooms.Notebook;
+using UnityEngine;
 
 namespace KDH.Scripts.WeirdEvents
 {
     internal class ForbiddenFruit_WeirdEvent : AbstractWeirdEvent
     {
-        public override void OnEndEvent()
-        {
-            throw new NotImplementedException();
-        }
+        [SerializeField] private GameObject weirdEventPrefab;
 
+        private GameObject weirdEventObject;
+        
         public override void OnStartEvent()
         {
-            throw new NotImplementedException();
+            weirdEventObject = Instantiate(weirdEventPrefab, NotebookEventRoom.forbiddenFruitTrm);
+        }
+
+        public override void OnEndEvent()
+        {
+            Destroy(weirdEventObject);
         }
     }
 }

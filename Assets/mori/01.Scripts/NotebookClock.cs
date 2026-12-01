@@ -1,8 +1,9 @@
-using KDH.Scripts.Systems;
+using KDH.Scripts;
 using System;
 using System.Globalization;
 using TMPro;
 using UnityEngine;
+
 
 public class NotebookClock : MonoBehaviour
 {

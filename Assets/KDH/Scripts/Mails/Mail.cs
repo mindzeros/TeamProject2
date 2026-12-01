@@ -26,12 +26,12 @@ namespace KDH.Scripts.Mails
             MailBoxController.CollectBtn.onClick.RemoveAllListeners();
         }
 
-        public void InitItem(IReadOnlyDictionary<ItemSO, int> items)
+        public void InitItem(IReadOnlyDictionary<ItemDataSO, int> items)
         {
             foreach (var item in items)
             {
                 MiniItemUI miniItemUI = Instantiate(_mailPrefab, _contentTrm);
-                miniItemUI.Icon.sprite = item.Key.icon;
+                miniItemUI.Icon.sprite = item.Key.itemIcon;
                 miniItemUI.Count.SetText("x" + item.Value);
             }
 
@@ -45,13 +45,13 @@ namespace KDH.Scripts.Mails
                 Destroy(_contentTrm.GetChild(i).gameObject);
             }
 
-            foreach (var item in _resourceManager.DeliveryItemDict)
+            foreach (var item in _resourceManager.MailItemDict)
             {
                 _resourceManager.GetItem(item.Key, item.Value);
             }
 
             MailBoxController.MailMainText.SetText(nullItemText);
-            _resourceManager.ClearDeliveryDict();
+            _resourceManager.ClearMailDict();
         }
     }
 }

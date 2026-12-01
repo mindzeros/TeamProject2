@@ -6,28 +6,31 @@ namespace KDH.Scripts.Items
 {
     public class ItemSOHandler : MonoBehaviour
     {
-        public ItemSO ItemData { get; private set; }
+        public ItemDataSO ItemData { get; private set; }
 
-        [SerializeField] private TextMeshProUGUI _amount;
+        [SerializeField] private Image panel, purChaseBtn;
         [SerializeField] private TextMeshProUGUI _cost;
         [SerializeField] private Image _icon;
         
-        public void SetItemData(ItemSO item)
+        public void SetItemData(ItemDataSO item)
         {
             ItemData = item;
-            
+
             if (ItemData == null)
             {
-                _amount.SetText("");
                 _cost.SetText("");
                 _icon.sprite = null;
                 
                 return;
             }
-            
-            _amount.SetText("1/1");
-            _cost.SetText($"{ItemData.cost}크레딧");
-            _icon.sprite = ItemData.icon;
+
+            UpdateItemInfo(item);
+            _icon.sprite = ItemData.itemIcon;
+        }
+
+        private void UpdateItemInfo(ItemDataSO item)
+        {
+            _cost.SetText($"{ItemData.price}크레딧");
         }
     }
 }

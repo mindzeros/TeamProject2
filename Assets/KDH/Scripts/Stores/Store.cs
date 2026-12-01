@@ -7,13 +7,13 @@ namespace KDH.Scripts.Stores
     public class Store : MonoBehaviour
     {
         [Header("데이터")]
-        [SerializeField] private List<ItemSO> _data;
-        public HashSet<ItemSO> ItemDataSet { get; private set; }
+        [SerializeField] private List<ItemDataSO> _data;
+        public HashSet<ItemDataSO> ItemDataSet { get; private set; }
         [field: SerializeField] public List<StoreItem> StoreItems = new();
 
         [SerializeField] private ItemSOHandler[] _itemSoHandlers;
 
-        private List<ItemSO> _currentList;
+        private List<ItemDataSO> _currentList;
 
         private void Awake()
         {
@@ -23,14 +23,14 @@ namespace KDH.Scripts.Stores
         
         private void AddSet()
         {
-            ItemDataSet = new HashSet<ItemSO>(_data);
+            ItemDataSet = new HashSet<ItemDataSO>(_data);
         }
         
         public void ResetItems()
         {
-            _currentList = new List<ItemSO>(ItemDataSet);
+            _currentList = new List<ItemDataSO>(ItemDataSet);
 
-            List<ItemSO> item = new();
+            List<ItemDataSO> item = new();
 
             for (int i = 0; i < _currentList.Count; i++)
             {

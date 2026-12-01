@@ -9,13 +9,14 @@ namespace KDH.Scripts.UIs
     {
         [SerializeField] private RoomViewController roomViewController;
         [SerializeField] private TextMeshProUGUI _message;
+        [SerializeField] private TextMeshProUGUI dayText;
 
         public override void Fade(float fadeInTime, float fadeOutTime, float relateTime)
         {
-            
+
         }
-        
-        public void Fade(float fadeInTime, float fadeOutTime, float relateTime, string message, Action action, Color color)
+
+        public void Fade(float fadeInTime, float fadeOutTime, float relateTime, string message, Action action, Color color, Action deadAction = null)
         {
             Sequence seq = DOTween.Sequence();
 
@@ -23,21 +24,32 @@ namespace KDH.Scripts.UIs
 
             _targetRect.gameObject.SetActive(true);
             _message.gameObject.SetActive(true);
-            
+
             _message.SetText(message);
+            dayText.SetText(message);
             _message.color = new Color(color.r, color.g, color.b, 0);
 
             seq.Append(_targetRect.DOFade(1, fadeInTime).SetEase(Ease.Linear));
             seq.Append(_message.DOFade(1, fadeInTime).SetEase(Ease.Linear));
-            
+
             seq.AppendInterval(relateTime);
+            seq.AppendCallback(() => deadAction?.Invoke());
             seq.AppendCallback(() => action());
-            
+
             seq.Append(_message.DOFade(0, fadeOutTime).SetEase(Ease.Linear));
             seq.Append(_targetRect.DOFade(0, fadeOutTime).SetEase(Ease.Linear));
             seq.AppendCallback(() => _targetRect.gameObject.SetActive(false));
             seq.AppendCallback(() => _message.gameObject.SetActive(false));
-            seq.AppendCallback(() => roomViewController.Arrows.SetActive(true));
+            seq.AppendCallback(() =>
+            {   
+                if (GameManager.Instance.Survey.IsDead && deadAction != null)
+                {
+                    roomViewController.Arrows.SetActive(false);
+                    return;
+                }
+
+                roomViewController.Arrows.SetActive(true);
+            });
         }
     }
 }
