@@ -1,27 +1,28 @@
 ﻿using KDH.Scripts.Rooms;
 using KDH.Scripts.Rooms.Bed;
-using KDH.Scripts.Rooms.Notebook;
 using UnityEngine;
 
 namespace KDH.Scripts.WeirdEvents
 {
     internal class Nothing_WeirdEvent : AbstractWeirdEvent
     {
-        [SerializeField] private Sprite curtainWeirdImg, notebookWeirdImg, bedRoomWeirdImg;
-        [SerializeField] private Sprite curtainDefaultImg, notebookDefaultImg, bedRoomDefaultImg;
+        [SerializeField] private Sprite bedRoomWeirdImg;
+        [SerializeField] private Sprite bedRoomDefaultImg;
+        [SerializeField] private Sprite bedRoomSleepingDefaultImg;
 
         public override void OnStartEvent()
         {
-            NotebookEventRoom.SpriteRenderer.sprite = notebookWeirdImg;
-            CurtainRoom.BackgroundSpriteRenderer.sprite = curtainWeirdImg;
+            CurtainRoom.S_Nothing = true;
             BedRoom.BackgroundSpriteRenderer.sprite = bedRoomWeirdImg;
+            BedRoom.BackgroundSleepingRenderer.sprite = bedRoomWeirdImg;
         }
 
         public override void OnEndEvent()
         {
-            NotebookEventRoom.SpriteRenderer.sprite = notebookDefaultImg;
-            CurtainRoom.BackgroundSpriteRenderer.sprite = curtainDefaultImg;
             BedRoom.BackgroundSpriteRenderer.sprite = bedRoomDefaultImg;
+            BedRoom.BackgroundSleepingRenderer.sprite = bedRoomSleepingDefaultImg;
+            CurtainRoom.S_Nothing = false;
+            CurtainRoom.IsRunning = false;
         }
     }
 }

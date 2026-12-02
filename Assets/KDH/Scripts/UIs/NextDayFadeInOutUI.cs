@@ -11,7 +11,7 @@ namespace KDH.Scripts.UIs
         [SerializeField] private TextMeshProUGUI _message;
         [SerializeField] private TextMeshProUGUI dayText;
 
-        public override void Fade(float fadeInTime, float fadeOutTime, float relateTime)
+        public override void Fade(float fadeInTime, float fadeOutTime, float relateTime, Color backgroundColor)
         {
 
         }

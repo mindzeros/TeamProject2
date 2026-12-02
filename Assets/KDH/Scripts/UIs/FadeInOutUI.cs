@@ -8,9 +8,10 @@ namespace KDH.Scripts.UIs
     {
         [SerializeField] protected Image _targetRect;
 
-        public virtual void Fade(float fadeInTime, float fadeOutTime, float relateTime)
+        public virtual void Fade(float fadeInTime, float fadeOutTime, float relateTime, Color backgroundColor)
         {
             Sequence seq = DOTween.Sequence();
+            _targetRect.color = backgroundColor;    
             _targetRect.gameObject.SetActive(true);
             seq.Append(_targetRect.DOFade(1, fadeInTime).SetEase(Ease.Linear));
             seq.AppendInterval(relateTime);
