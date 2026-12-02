@@ -57,7 +57,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 73786913de99dbb4fa485c25493fbe0e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KDH.Scripts.CoreLibs.FlashFeedback
-  effectPrefab: {fileID: 0}
+  effectPrefab: {fileID: 3715271562076610336, guid: d15b59e414953f6449b07488ed4d2fa6, type: 3}
 --- !u!1 &3557675483921977789
 GameObject:
   m_ObjectHideFlags: 0
