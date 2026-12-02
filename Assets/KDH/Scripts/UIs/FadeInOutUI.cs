@@ -8,7 +8,8 @@ namespace KDH.Scripts.UIs
     {
         [SerializeField] protected Image _targetRect;
 
-        public virtual void Fade(float fadeInTime, float fadeOutTime, float relateTime, Color backgroundColor)
+
+        public virtual void Fade(float fadeInTime, float fadeOutTime, float relateTime, Color backgroundColor, Action onFadeComplete = null)
         {
             Sequence seq = DOTween.Sequence();
             _targetRect.color = backgroundColor;    
