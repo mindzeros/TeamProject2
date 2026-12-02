@@ -1,6 +1,5 @@
 ﻿using KDH.Scripts.CoreLibs;
 using KDH.Scripts.Rooms;
-using System;
 using UnityEngine;
 
 namespace KDH.Scripts.WeirdEvents

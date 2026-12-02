@@ -7,11 +7,10 @@ namespace KDH.Scripts.Rooms
     {
         [SerializeField] private RoomViewController roomController;
         [SerializeField] private RoomAnimationController animController;
-        [SerializeField] private SpriteRenderer background;
-        public static SpriteRenderer BackgroundSpriteRenderer;
         private readonly int _hashOpenCurtain = Animator.StringToHash("Open");
         private readonly int _hashCloseCurtain = Animator.StringToHash("Close");
         private readonly int _hashNightVision = Animator.StringToHash("NightVision");
+        private readonly int _hashNothing = Animator.StringToHash("Nothing");
         private readonly int _hashDrowning = Animator.StringToHash("Drowning"); 
         private readonly int _hashParadise = Animator.StringToHash("Paradise");
         private readonly int _hashApocalypse = Animator.StringToHash("Apocalypse");
@@ -20,14 +19,10 @@ namespace KDH.Scripts.Rooms
         internal static bool S_NightVision;
         internal static bool S_Paradise;
         internal static bool S_Apocalypse;
+        internal static bool S_Nothing;
         public static bool IsRunning { get; internal set; }
 
         private bool _openState;
-
-        private void Start()
-        {
-            BackgroundSpriteRenderer = background;
-        }
 
         private void OnEnable()
         {
@@ -54,11 +49,15 @@ namespace KDH.Scripts.Rooms
             {
                 animController.AnimationTrigger(_hashApocalypse);
             }
+            else if (S_Nothing)
+            {
+                animController.AnimationTrigger(_hashNothing);
+            }
         }
 
         internal IEnumerator SetAnim()
         {
-            if (!IsRunning && !S_NightVision && !S_Drowning && !S_Paradise && !S_Apocalypse) // 이상현상인 if문 고치는 거랑 위에 트리거 키는 거 말곤 없음 힘들어서 대충 짬
+            if (!IsRunning && !S_NightVision && !S_Drowning && !S_Paradise && !S_Apocalypse && !S_Nothing) // 이상현상인 if문 고치는 거랑 위에 트리거 키는 거 말곤 없음 힘들어서 대충 짬
             {
                 IsRunning = true;
                 roomController.Arrows.SetActive(false);

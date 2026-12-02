@@ -44,3 +44,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b86339c69f02b24dbfac38146ac99d0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KDH.Scripts.WeirdEvents.Nothing_WeirdEvent
+  bedRoomWeirdImg: {fileID: -8622829764227322203, guid: ed7a5d43aca29754686fec592154a002, type: 3}
+  bedRoomDefaultImg: {fileID: 21300000, guid: 321ddc13b35e8f0499c8f617673968bb, type: 3}
+  bedRoomSleepingDefaultImg: {fileID: 21300000, guid: bb1b7dd5c81d5284ba4ac4d3e0fe032b, type: 3}
