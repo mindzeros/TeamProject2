@@ -4,6 +4,8 @@ using KDH.Scripts.Surveies;
 using KDH.Scripts.WeirdEvents;
 using System;
 using UnityEngine;
+using Yarn.Unity;
+using System.Linq;
 
 namespace KDH.Scripts
 {
@@ -108,8 +110,8 @@ namespace KDH.Scripts
                 
                     return;
                 }
-            });
-
+            }, onFadeComplete: PlayDayStartDialogue);
+    
             OnDayChanged?.Invoke();
         }
 
@@ -142,6 +144,16 @@ namespace KDH.Scripts
             }
 
             Survey.ResetNormalRewardResult();
+        }
+
+        private void PlayDayStartDialogue()
+        {
+            string nodeName = $"Day{CurrentDay:00}_Start";
+
+            if (dialogueRunner.YarnProject?.NodeNames.Contains(nodeName) != true)
+                return;
+
+            dialogueRunner.StartDialogue(nodeName).Forget();
         }
     }
 }
