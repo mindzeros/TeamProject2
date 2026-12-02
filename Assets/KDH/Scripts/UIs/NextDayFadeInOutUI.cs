@@ -11,14 +11,12 @@ namespace KDH.Scripts.UIs
         [SerializeField] private TextMeshProUGUI _message;
         [SerializeField] private TextMeshProUGUI dayText;
 
-        Action onCompleteCallback;
-
         public override void Fade(float fadeInTime, float fadeOutTime, float relateTime, Color backgroundColor)
         {
 
         }
 
-        public void Fade(float fadeInTime, float fadeOutTime, float relateTime, string message, Action action, Color color, Action deadAction = null)
+        public void Fade(float fadeInTime, float fadeOutTime, float relateTime, string message, Action action, Color color, Action deadAction = null, Action onFadeComplete = null)
         {
             Sequence seq = DOTween.Sequence();
 
@@ -51,8 +49,8 @@ namespace KDH.Scripts.UIs
                 }
 
                 roomViewController.Arrows.SetActive(true);
+                onFadeComplete?.Invoke();
             });
-            onCompleteCallback?.Invoke();
         }
     }
 }

@@ -3,9 +3,9 @@ using KDH.Scripts.Stores;
 using KDH.Scripts.Surveies;
 using KDH.Scripts.WeirdEvents;
 using System;
+using System.Linq;
 using UnityEngine;
 using Yarn.Unity;
-using System.Linq;
 
 namespace KDH.Scripts
 {
@@ -31,6 +31,8 @@ namespace KDH.Scripts
         [field: SerializeField] public Store Store { get; private set; }
         [field: SerializeField] public Mail MailObj { get; private set; }
         [field: SerializeField] public DeathSequence DeathSequence { get; private set; }
+
+        [SerializeField] private DialogueRunner dialogueRunner;
 
         public event Action OnDayChanged; // <= 자는 동안 발생한 것들 여기서 발행
         //public event Action<string, string, AnimationClip> OnDead;
@@ -111,7 +113,7 @@ namespace KDH.Scripts
                     return;
                 }
             }, onFadeComplete: PlayDayStartDialogue);
-    
+
             OnDayChanged?.Invoke();
         }
 
@@ -148,6 +150,9 @@ namespace KDH.Scripts
 
         private void PlayDayStartDialogue()
         {
+            if (dialogueRunner == null || dialogueRunner.IsDialogueRunning)
+                return;
+
             string nodeName = $"Day{CurrentDay:00}_Start";
 
             if (dialogueRunner.YarnProject?.NodeNames.Contains(nodeName) != true)

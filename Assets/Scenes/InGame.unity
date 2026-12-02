@@ -21737,6 +21737,7 @@ MonoBehaviour:
   <Store>k__BackingField: {fileID: 525431335}
   <MailObj>k__BackingField: {fileID: 23764872}
   <DeathSequence>k__BackingField: {fileID: 152567534}
+  dialogueRunner: {fileID: 103654280}
 --- !u!4 &1894248269
 Transform:
   m_ObjectHideFlags: 0
