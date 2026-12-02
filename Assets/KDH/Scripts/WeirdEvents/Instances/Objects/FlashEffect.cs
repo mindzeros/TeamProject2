@@ -17,6 +17,7 @@ namespace KDH.Scripts.WeirdEvents
         private void Start()
         {
             Init();
+            StartCoroutine(Flash(5));
         }
 
         private void Init()
@@ -25,14 +26,6 @@ namespace KDH.Scripts.WeirdEvents
             light2DCompo.pointLightInnerRadius = 0;
             light2DCompo.pointLightOuterRadius = 0;
             light2DCompo.color = lightColor;
-        }
-
-        private void Update()
-        {
-            if (Keyboard.current.tKey.wasPressedThisFrame)
-            {
-                Flash(2);
-            }
         }
 
         public IEnumerator Flash(float time)
