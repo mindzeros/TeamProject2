@@ -3,9 +3,10 @@ using UnityEngine;
 
 namespace KDH.Scripts.Sounds
 {
-    public class SoundManager : MonoBehaviour
+    public class AudioController : MonoBehaviour
     {
-        [SerializeField] private AudioSource audioSource;
+        [SerializeField] private AudioSource sfx;
+        [SerializeField] private AudioSource bgm;
         [SerializeField] private SoundListSO sounds;
 
         private Dictionary<SoundType, SoundSO> _soundDict = new();
@@ -28,19 +29,19 @@ namespace KDH.Scripts.Sounds
                     return;
                 }
 
-                audioSource.time = sound.startTime;
+                sfx.time = sound.startTime;
 
-                audioSource.loop = sound.loop;
+                sfx.loop = sound.loop;
 
-                audioSource.volume = sound.volume;
+                sfx.volume = sound.volume;
 
                 if (sound.randomizePitch)
-                { 
-                    audioSource.pitch = sound.randomizePitchRange; 
+                {
+                    sfx.pitch = sound.randomizePitchRange; 
                 }
                 else 
                 {
-                    audioSource.pitch = sound.basePitch; 
+                    sfx.pitch = sound.basePitch; 
                 }
             }
         }
@@ -54,19 +55,19 @@ namespace KDH.Scripts.Sounds
                     return;
                 }
 
-                audioSource.time = sound.startTime;
+                bgm.time = sound.startTime;
 
-                audioSource.loop = sound.loop;
+                bgm.loop = sound.loop;
 
-                audioSource.volume = sound.volume;
+                bgm.volume = sound.volume;
 
                 if (sound.randomizePitch)
                 {
-                    audioSource.pitch = sound.randomizePitchRange;
+                    bgm.pitch = sound.randomizePitchRange;
                 }
                 else
                 {
-                    audioSource.pitch = sound.basePitch;
+                    bgm.pitch = sound.basePitch;
                 }
             }
         }

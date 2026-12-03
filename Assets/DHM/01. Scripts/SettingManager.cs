@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
 public class SettingManager : MonoBehaviour
@@ -6,20 +7,22 @@ public class SettingManager : MonoBehaviour
     [Header("UI Panels")]
     public GameObject settingPanel;
 
+    private void Update()
+    {
+        if (Keyboard.current.escapeKey.wasPressedThisFrame)
+        {
+            ActiveSettingUI();
+        }
+    }
+
     public void OnClickMainButton()
     {
-        SceneManager.LoadScene(0);
+        SceneManager.LoadScene("MainMenu");
     }
 
-    public void OnClickOpenSetting()
+    public void ActiveSettingUI()
     {
         if (settingPanel != null)
-            settingPanel.SetActive(true);
-    }
-
-    public void OnClickCloseSetting()
-    {
-        if (settingPanel != null)
-            settingPanel.SetActive(false);
+            settingPanel.SetActive(!settingPanel.activeSelf);
     }
 }

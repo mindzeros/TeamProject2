@@ -19,7 +19,6 @@ public class AudioManager : MonoBehaviour
         }
 
         Instance = this;
-        DontDestroyOnLoad(gameObject);
     }
 
     public void SetAudioVolume(EAudioMixerType audioMixerType, float volume)
