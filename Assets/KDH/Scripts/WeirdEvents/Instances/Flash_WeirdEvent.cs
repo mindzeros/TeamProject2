@@ -14,7 +14,7 @@ namespace KDH.Scripts.WeirdEvents
 
         public override void OnStartEvent()
         {
-            _sumGaangeObj = Instantiate(sumGaangePrefab, DoorRoom.SumGaangeTrm);
+            _sumGaangeObj = Instantiate(sumGaangePrefab, DoorRoom.WeirdObjSpawnTrm);
             Subscribe();
         }
 

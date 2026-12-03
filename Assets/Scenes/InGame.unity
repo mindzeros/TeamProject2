@@ -13031,7 +13031,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1030712329}
   m_Layer: 5
-  m_Name: SumGaangeTrm
+  m_Name: WeirdEventObjSpawnTrm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -20958,7 +20958,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00ea49030157f0743acf14d8f6628693, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KDH.Scripts.Rooms.DoorRoom
-  sumGaangeTrm: {fileID: 1030712329}
+  weirdObjSpawnTrm: {fileID: 1030712329}
   spriteRenderer: {fileID: 629023574}
 --- !u!1001 &1755922187
 PrefabInstance:
@@ -23115,7 +23115,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdb7b334c9763ab4e875f8207a608c8d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KDH.Scripts.Systems.GameManager
-  <CurrentDay>k__BackingField: 12
+  <CurrentDay>k__BackingField: 0
   <DailySurveyList>k__BackingField:
   - {fileID: 11400000, guid: 759b6275045259d47935a15138587965, type: 2}
   - {fileID: 11400000, guid: 59f77e69fba1bcc4d85fbb9f1a988eeb, type: 2}

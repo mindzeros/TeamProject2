@@ -45,3 +45,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KDH.Scripts.WeirdEvents.Heosu_WeirdEvent
   weirdEventSprite: {fileID: -2565778258496064990, guid: fc71c4ee3f3e6e64b8146420128812e9, type: 3}
+  shadowPrefab: {fileID: 4557592912599213329, guid: 21aa34781ac863c4b90187fd22f7a8ec, type: 3}

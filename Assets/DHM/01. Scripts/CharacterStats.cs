@@ -30,6 +30,11 @@ public class CharacterStats : MonoBehaviour
 
     public void PassDay()
     {
+        if (IsDead == true)
+        {
+            return;
+        }
+
         currentHunger -= hungerDecreasePerDay;
         currentThirst -= thirstDecreasePerDay;
 
@@ -50,6 +55,11 @@ public class CharacterStats : MonoBehaviour
 
     public void RestoreHunger(float amount)
     {
+        if (IsDead == true)
+        {
+            return;
+        }
+
         if (_isZeroThirst)
         {
             currentHunger += amount / 2;
@@ -64,6 +74,11 @@ public class CharacterStats : MonoBehaviour
 
     public void RestoreThirst(float amount)
     {
+        if (IsDead == true)
+        {
+            return;
+        }
+
         if (_isZeroHunger)
         {
             currentThirst += amount / 2;

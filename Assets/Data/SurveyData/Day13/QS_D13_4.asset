@@ -25,7 +25,7 @@ MonoBehaviour:
     InvokeEvent: 0
   - credit: 0
     answer: 2
-    InvokeEvent: 1
+    InvokeEvent: 0
   - credit: 10
     answer: 1
     InvokeEvent: 0

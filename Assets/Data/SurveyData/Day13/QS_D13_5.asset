@@ -22,7 +22,7 @@ MonoBehaviour:
   normalAnswerReward:
   - credit: 0
     answer: 0
-    InvokeEvent: 1
+    InvokeEvent: 0
   - credit: 20
     answer: 2
     InvokeEvent: 0
