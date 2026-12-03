@@ -150,10 +150,18 @@ namespace KDH.Scripts
 
         private void PlayDayStartDialogue()
         {
+            PlayDialogue($"Day{CurrentDay:00}_Start");
+        }
+
+        public void PlaySisterInteractionDialogue()
+        {
+            PlayDialogue($"Day{CurrentDay:00}_Interact");
+        }
+
+        private void PlayDialogue(string nodeName)
+        {
             if (dialogueRunner == null || dialogueRunner.IsDialogueRunning)
                 return;
-
-            string nodeName = $"Day{CurrentDay:00}_Start";
 
             if (dialogueRunner.YarnProject?.NodeNames.Contains(nodeName) != true)
                 return;
