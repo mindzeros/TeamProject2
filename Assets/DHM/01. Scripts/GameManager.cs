@@ -43,7 +43,7 @@ namespace DHM
 
             Player.OnDead += deadPlayerSignUI.Show;
             Player.OnDead += () => playerSelectUI.playerIconBtns.enabled = false;
-            Sister.OnDead += deadPlayerSignUI.Show;
+            Sister.OnDead += deadSisterSignUI.Show;
             Sister.OnDead += () => sisterSelectUI.playerIconBtns.enabled = false;
         }
 
@@ -51,19 +51,19 @@ namespace DHM
         {
             Player.OnDead -= deadPlayerSignUI.Show;
             Player.OnDead -= () => playerSelectUI.playerIconBtns.enabled = false;
-            Sister.OnDead -= deadPlayerSignUI.Show;
+            Sister.OnDead -= deadSisterSignUI.Show;
             Sister.OnDead -= () => sisterSelectUI.playerIconBtns.enabled = false;
         }
 
         public void OnClickNextDayButton()
         {
-            Player.PassDay();
-            Player.SetDead();
-            CheckDeath(Player);
-
             Sister.PassDay();
             Sister.SetDead();
             CheckDeath(Sister);
+            
+            Player.PassDay();
+            Player.SetDead();
+            CheckDeath(Player);
 
             UpdateAllUI();
         }

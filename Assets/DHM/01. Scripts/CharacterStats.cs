@@ -42,6 +42,9 @@ public class CharacterStats : MonoBehaviour
         if (_isZeroThirst && _isZeroHunger)
         {
             IsDead = true;
+#if UNITY_EDITOR
+            Debug.Log(characterName + "»ç¸Á");
+#endif
         }
     }
 

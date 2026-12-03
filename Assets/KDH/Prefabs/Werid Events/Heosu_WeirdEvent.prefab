@@ -44,3 +44,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 84e86936d60703f478020521d96c1445, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KDH.Scripts.WeirdEvents.Heosu_WeirdEvent
+  weirdEventSprite: {fileID: -2565778258496064990, guid: fc71c4ee3f3e6e64b8146420128812e9, type: 3}

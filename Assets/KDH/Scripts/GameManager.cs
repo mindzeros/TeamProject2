@@ -28,7 +28,7 @@ namespace KDH.Scripts
         [field: SerializeField] public RoomViewController RoomViewController { get; private set; }
         [field: SerializeField] public Survey Survey { get; private set; }
         [field: SerializeField] public StoreUI StoreUI { get; private set; }
-        [field: SerializeField] public Store Store { get; private set; }
+        //[field: SerializeField] public Store Store { get; private set; }
         [field: SerializeField] public Mail MailObj { get; private set; }
         [field: SerializeField] public DeathSequence DeathSequence { get; private set; }
 
@@ -63,7 +63,7 @@ namespace KDH.Scripts
             //OnDead -= DeathSequence.Play;
         }
 
-        public void ContinueNextDay() // onClick 이벤트로 연결, Ai한테 이상현상 호출에 대해 물오봄
+        public void ContinueNextDay()
         {
             if (!Survey.HasCompletedSurvey)
             {
@@ -88,7 +88,7 @@ namespace KDH.Scripts
             Resources.ClearDeliveryDict();
             Survey.ResetTodaySurvey();
             Survey.InitSurveyQuiz();
-            Store.ResetItems();
+            //Store.ResetItems();
             DHM_gameManager.OnClickNextDayButton();
 
             UIManager.NextDayFadeInOutUI.Fade(1f, 1f, 1.25f, $"{CurrentDay}일차", () =>
@@ -119,6 +119,13 @@ namespace KDH.Scripts
 
         private void ResetAndInvokeWeirdEvent()
         {
+            if (CurrentDay == 14 && !DHM_gameManager.Sister.IsDead) // 마지막날 여동생이 살아있으면 무조권 발생
+            {
+                WeirdEventManager.HasWeirdEvent = true;
+                WeirdEventManager.ReplaceAndStartEvent(DailySurveyList[CurrentDay].weridEvent);
+                return;
+            }
+
             foreach (var result in Survey.NormalReward)
             {
                 if (result.InvokeEvent)
