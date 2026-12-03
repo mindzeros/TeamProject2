@@ -6,14 +6,14 @@ namespace KDH.Scripts
     public class ApplicationController : MonoBehaviour
     {
         [SerializeField] private GameObject[] childGO;
-        public IApplicable[] Applicable { get; private set; } = new IApplicable[2];
-        public IApplicable CurrentApplication { get; private set; }
-
-        void Awake()
-        {
-            for(int i = 0; i < childGO.Length; i++)
-            {
-                Applicable[i] = childGO[i].GetComponent<IApplicable>();
+        public IApplicable[] Applicable { get; private set; } = new IApplicable[3]; // <====|
+        public IApplicable CurrentApplication { get; private set; }     //                  |
+                                                                        //                  |
+        void Awake()                                                    //                  |
+        {                                                               //                  |
+            for(int i = 0; i < childGO.Length; i++)                     //                  |
+            {                                                           //                  |
+                Applicable[i] = childGO[i].GetComponent<IApplicable>(); //                  |
             }
         }
         

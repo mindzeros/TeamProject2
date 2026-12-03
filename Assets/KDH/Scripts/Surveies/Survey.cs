@@ -17,6 +17,7 @@ namespace KDH.Scripts.Surveies
         public event Action OnSurveyCompleted;
         [field: SerializeField] public int WarningCount { get; private set; } = 0;
         public bool IsDead { get; private set; }
+        public bool IsTodayFirstSurvey { get; set; }
 
         private readonly List<NormalAnswer> _normalAnswers = new();
         private readonly List<NormalReward> _normalReward = new();
@@ -137,6 +138,11 @@ namespace KDH.Scripts.Surveies
 
         public void GetNormalSuveyResult(NormalSurveyTypeHandler type)
         {
+            if (IsTodayFirstSurvey)
+            {
+                return;
+            }
+
             _normalAnswers.Add(type.NormalAnswer);
 
             foreach (var result in GameManager.Instance.CurrentSurvey.normalAnswerReward)
@@ -171,6 +177,7 @@ namespace KDH.Scripts.Surveies
             HasCompletedSurvey = false;
             _currentSurveyIndex = 0;
             CompletedSurveyCount = 0;
+            IsTodayFirstSurvey = true;
 
             if (_gameManager.CurrentDay >= _gameManager.DailySurveyList.Length)
             {
@@ -188,6 +195,15 @@ namespace KDH.Scripts.Surveies
             {
                 CompletedSurveyCount = _currentSurveyIndex;
                 OnSurveyCompleted?.Invoke();
+            }
+
+            if (IsTodayFirstSurvey)
+            {
+                SurveyUI.QuizText.SetText("설문조사 시작하기");
+                SurveyUI.YesBtn.gameObject.SetActive(true);
+                SurveyUI.IdkBtn.gameObject.SetActive(false);
+                SurveyUI.NoBtn.gameObject.SetActive(false);
+                return;
             }
 
             if (_currentSurveyIndex >= _gameManager.TodaySurveies.list.Count ||
