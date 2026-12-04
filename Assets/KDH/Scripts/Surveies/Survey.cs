@@ -27,6 +27,9 @@ namespace KDH.Scripts.Surveies
 
         private int _currentSurveyIndex;
         private bool _myAnswer;
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        private bool skippedForDebug;
+#endif
 
         private void Start()
         {
@@ -46,6 +49,10 @@ namespace KDH.Scripts.Surveies
 
         public void ResultSurvey(List<SurveyQuizSO> surveys)
         {
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+            if (skippedForDebug)
+                return;
+#endif
             CalcurateMonney(surveys);
             GetWarning();
             GetDamage();
@@ -176,8 +183,31 @@ namespace KDH.Scripts.Surveies
             _normalReward.Clear();
         }
 
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        internal bool SkipRemainingForDebug()
+        {
+            if (HasCompletedSurvey || _gameManager.CurrentDay >= _gameManager.DailySurveyList.Length)
+                return false;
+
+            skippedForDebug = true;
+            ResetNormalRewardResult();
+            foreach (var mission in ExceptionSurveySpawnTrm.GetComponentsInChildren<AbstractSurveyMission>(true))
+                mission.SkipForDebug();
+
+            IsTodayFirstSurvey = false;
+            _currentSurveyIndex = _gameManager.TodaySurveies.list.Count;
+            CompletedSurveyCount = _currentSurveyIndex;
+            CompleteSurvey();
+            OnSurveyCompleted?.Invoke();
+            return true;
+        }
+#endif
+
         public void ResetTodaySurvey()
         {
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+            skippedForDebug = false;
+#endif
             HasCompletedSurvey = false;
             _currentSurveyIndex = 0;
             CompletedSurveyCount = 0;
@@ -219,11 +249,7 @@ namespace KDH.Scripts.Surveies
             if (_currentSurveyIndex >= _gameManager.TodaySurveies.list.Count ||
                 _gameManager.CurrentDay >= _gameManager.DailySurveyList.Length)
             {
-                HasCompletedSurvey = true;
-                SurveyUI.QuizText.SetText("모든 설문을 조사함");
-                SurveyUI.YesBtn.gameObject.SetActive(false);
-                SurveyUI.IdkBtn.gameObject.SetActive(false);
-                SurveyUI.NoBtn.gameObject.SetActive(false);
+                CompleteSurvey();
                 return;
             }
 
@@ -246,6 +272,16 @@ namespace KDH.Scripts.Surveies
                 Instantiate(surveyData.surveyMission, ExceptionSurveySpawnTrm);
 
             _currentSurveyIndex++;
+        }
+
+        private void CompleteSurvey()
+        {
+            HasCompletedSurvey = true;
+            noticeBtn.SetActive(false);
+            SurveyUI.QuizText.SetText("모든 설문을 조사함");
+            SurveyUI.YesBtn.gameObject.SetActive(false);
+            SurveyUI.IdkBtn.gameObject.SetActive(false);
+            SurveyUI.NoBtn.gameObject.SetActive(false);
         }
     }
 }

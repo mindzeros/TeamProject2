@@ -8,6 +8,14 @@ public class BedClickHotspot : ClickHotspot
     [SerializeField] private GameObject blackground, bedding;
     public override void OnPointerClick(PointerEventData eventData)
     {
+        if (GameManager.Instance.OpeningTutorial?.TryPlayBedtime(UseBed) == true)
+            return;
+
+        UseBed();
+    }
+
+    private void UseBed()
+    {
         if (GameManager.Instance.Survey.HasCompletedSurvey)
         {
             StartCoroutine(Sleep());

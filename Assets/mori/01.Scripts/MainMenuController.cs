@@ -98,12 +98,14 @@ public class MainMenuController : MonoBehaviour
     public void OpenSettings()
     {
         menuControls.SetActive(false);
-        settings.ActiveSettingUI();
+        if (settings.settingPanel != null && !settings.settingPanel.activeSelf)
+            settings.ActiveSettingUI();
     }
 
     public void CloseSettings()
     {
-        settings.ActiveSettingUI();
+        if (settings.settingPanel != null && settings.settingPanel.activeSelf)
+            settings.ActiveSettingUI();
         menuControls.SetActive(true);
         commandInput.ActivateInputField();
     }
