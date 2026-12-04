@@ -9,6 +9,7 @@ using UnityEngine.UI;
 public sealed class EndingSequence : MonoBehaviour
 {
     [SerializeField] private GameObject bedView;
+    [SerializeField] private GameObject doorView;
     [SerializeField] private SpriteRenderer sisterRenderer;
     [SerializeField] private Image backdrop;
     [SerializeField] private CanvasGroup endingCard;
@@ -17,21 +18,23 @@ public sealed class EndingSequence : MonoBehaviour
     private GameManager manager;
     private bool playing;
     private bool anomalyMissed;
+    private GameObject endingAnomaly;
 
     internal bool IsPlaying => playing;
 
-    internal void Play(bool sisterDied, GameObject anomaly)
+    internal void Play(bool sisterDied, GameObject anomaly, AnimationClip anomalyDeathClip, string anomalyDeathCause)
     {
         if (playing)
             return;
 
         playing = true;
+        endingAnomaly = anomaly;
         manager = GetComponent<GameManager>();
         manager.RoomViewController.SetMoveable(false);
-        StartCoroutine(Run(sisterDied, anomaly));
+        StartCoroutine(Run(sisterDied, anomalyDeathClip, anomalyDeathCause));
     }
 
-    private IEnumerator Run(bool sisterDied, GameObject anomaly)
+    private IEnumerator Run(bool sisterDied, AnimationClip anomalyDeathClip, string anomalyDeathCause)
     {
         manager.DialogueRunner.onDialogueComplete.AddListener(HideRoomArrows);
         StopAnomaly();
@@ -44,40 +47,74 @@ public sealed class EndingSequence : MonoBehaviour
         if (sisterDied)
         {
             yield return PlayNode("Day15_HayeonDead");
+            manager.RoomViewController.ShowRoom(doorView);
+            backdrop.color = new Color(1f, 0.96f, 0.84f, 0f);
+            yield return FadeBackdrop(0.35f, 0.45f);
+            yield return PlayNode("Day15_BunkerDoor");
         }
         else
         {
-            yield return PlayNode("Day15_HayeonAlive");
-            StartAnomaly(anomaly);
             manager.DialogueRunner.onNodeStart.AddListener(HandleAnomalyNode);
-            yield return PlayNode("Day15_AnomalyChoice");
+            yield return PlayNode("Day15_HayeonAlive");
             manager.DialogueRunner.onNodeStart.RemoveListener(HandleAnomalyNode);
             StopAnomaly();
-
-            if (anomalyMissed)
-            {
-                StartAnomaly(anomaly);
-                sisterRenderer.enabled = true;
-                yield return new WaitForSecondsRealtime(0.6f);
-            }
         }
 
-        yield return FadeBackdrop(1f, 0.5f);
+        if (anomalyMissed)
+        {
+            yield return PlayAnomalyDeath(anomalyDeathClip);
+            StopAnomaly();
+            DeathSequence.ShowGameOver(anomalyDeathCause);
+            yield break;
+        }
+
+        yield return FadeToBlack(0.5f);
         StopAnomaly();
-        yield return new WaitForSecondsRealtime(0.4f);
-        yield return backdrop.DOColor(new Color(0.83f, 0.85f, 0.86f), 0.65f).SetUpdate(true).WaitForCompletion();
+        yield return new WaitForSecondsRealtime(2f);
+        yield return backdrop.DOColor(new Color(0.83f, 0.85f, 0.86f), 0.8f).SetUpdate(true).WaitForCompletion();
         yield return PlayNode(sisterDied ? "Day15_LabBad" : "Day15_LabNormal");
-        yield return ShowCard(sisterDied);
+
+        if (sisterDied)
+        {
+            backdrop.color = Color.black;
+            yield return PlayNode("Day15_BadBlackout");
+        }
+        else
+        {
+            yield return FadeToBlack(0.6f);
+        }
+
+        yield return ShowCard(sisterDied ? "배드 엔딩" : "노말 엔딩", 2f);
+
+        SceneManager.LoadScene("MainMenu");
     }
 
-    private IEnumerator ShowCard(bool sisterDied)
+    private IEnumerator PlayAnomalyDeath(AnimationClip clip)
     {
-        endingTitle.text = sisterDied ? "배드 엔딩" : "노말 엔딩";
+        bool finished = false;
+        if (manager.DeathSequence != null && manager.DeathSequence.TryPlayEffectOnly(clip, () => finished = true))
+        {
+            yield return new WaitUntil(() => finished);
+        }
+        else
+        {
+            StartAnomaly();
+            sisterRenderer.enabled = true;
+            yield return new WaitForSecondsRealtime(0.6f);
+        }
+
+        backdrop.color = Color.black;
+        yield return new WaitForSecondsRealtime(0.35f);
+    }
+
+    private IEnumerator ShowCard(string text, float holdSeconds)
+    {
+        endingTitle.text = text;
         endingCard.alpha = 0f;
         endingCard.gameObject.SetActive(true);
         yield return endingCard.DOFade(1f, 0.65f).SetUpdate(true).WaitForCompletion();
-        yield return new WaitForSecondsRealtime(4f);
-        SceneManager.LoadScene("MainMenu");
+        yield return new WaitForSecondsRealtime(holdSeconds);
+        yield return endingCard.DOFade(0f, 0.4f).SetUpdate(true).WaitForCompletion();
     }
 
     private IEnumerator PlayNode(string node)
@@ -112,10 +149,15 @@ public sealed class EndingSequence : MonoBehaviour
         yield return backdrop.DOFade(alpha, duration).SetUpdate(true).WaitForCompletion();
     }
 
-    private void StartAnomaly(GameObject anomaly)
+    private IEnumerator FadeToBlack(float duration)
     {
-        manager.WeirdEventManager.HasWeirdEvent = anomaly != null;
-        manager.WeirdEventManager.ReplaceAndStartEvent(anomaly);
+        yield return backdrop.DOColor(Color.black, duration).SetUpdate(true).WaitForCompletion();
+    }
+
+    private void StartAnomaly()
+    {
+        manager.WeirdEventManager.HasWeirdEvent = endingAnomaly != null;
+        manager.WeirdEventManager.ReplaceAndStartEvent(endingAnomaly);
     }
 
     private void StopAnomaly()
@@ -128,6 +170,7 @@ public sealed class EndingSequence : MonoBehaviour
     {
         if (node == "Day15_AnomalyChoice")
         {
+            StartAnomaly();
             sisterRenderer.enabled = true;
         }
         else if (node == "Day15_AnomalyMissed" || node == "Day15_AnomalySeen")

@@ -497,14 +497,16 @@ title: Day15_HayeonDead
 싸늘하게 식어있는 백하연뿐이었다.
 하연이를 살리기 위해 벙커에 같이 들어왔지만,
 나는 그 위기속에서 하연이를 살리지 못했다.
-10년 동안 지켜왔던 하연이를 이렇게 떠나보냈다.
-// 실험실 전환 연출 후 Day15_LabBad 호출.
+===
+
+title: Day15_BunkerDoor
+---
+하지만, 세상은 나에게 생각할 시간이 없다는 듯 벙커문이 열렸고, 문 밖에서는 화사한 빛이 들어오고 있었다.
 ===
 
 title: Day15_LabBad
 ---
-// 화면이 암전되고, 몇초 뒤 실험실 배경으로 시점이 옮겨지고 눈을 서서히 뜬다.
-15일차에 탈출한 곳은 내가 알던 밖이 아닌, 실험대 위의 새하얀 연구소같은 공간이었다.
+그런데, 15일차에 탈출한 곳은 내가 알던 밖이 아닌, 실험대 위의 새하얀 연구소같은 공간이었다.
 백하연: 어… 일어났네? #portrait:thinking
 나: 대체 뭐야 이게..? 다 가짜였다고? 하지만, 분명 너는…
 눈 앞에 있는 사람은 분명 백하연이었다.
@@ -528,16 +530,14 @@ title: Day15_LabBad
 백하연: 상황이 달라져도, 오빠가 나를 지켜줄지. 확인하고 싶었어. #portrait:thinking
 옆을 돌아봤을 땐, 그동안 내가 답변했던 설문지들이 나열되어있었다.
 나: 그래서, 그거 확인해보겠다고 나를 그 공간에다가 쳐넣었다고?
-// 화면 흔들리는 연출
-백하연: 오빠는 내가 없어도 아무렇지도 않아보였으니까! #portrait:dissatisfied
+백하연: 오빠는 내가 없어도 아무렇지도 않아보였으니까! #portrait:dissatisfied #ending_shake
 …
 백하연: 나한테 하고 싶은거 하라고 하고, #portrait:dissatisfied
 백하연: 나말고 좋은 사람 만나라느니 뭐니. #portrait:dissatisfied
 백하연: 이제 자기 없이도 잘 살 수 있을거라고… #portrait:dissatisfied
 나: 너가 잘 살았으면 했으니까.
 백하연: 나는… 오빠랑 같이 있고 싶었어. #portrait:thinking
-// 화면 흔들리는 연출
-나: 그러면 그렇게 말했어야지!!
+나: 그러면 그렇게 말했어야지!! #ending_shake
 내가 주먹을 꽉 쥐며 화를 내자, 하연은 고개를 숙인채 표정을 숨겼다.
 나: 바라는게 있었으면 나한테 말을 했어야지.
 나: 죽을지도 모르는 곳에다 나를 쳐넣고
@@ -564,13 +564,15 @@ title: Day15_LabBad
 하연은 어쩔줄 모르던 모습은 어디가고, 오히려 입가에 미소가 번져있었다.
 백하연: … 이번엔 마지막 날 같은건 없어. #portrait:smirk
 나: !! 잠깐…!
+===
+
+title: Day15_BadBlackout
+---
 딸깍.
 그 소리를 끝으로 눈앞이 깜깜해졌다.
 나는 분명 백하연의 이름을 부르려 했다.
 하지만, 입을 열기도 전에
 내가 누구의 이름을 부르려 했는지도, 기억하지 못했다.
-// 화면 암전
-// 배드 엔딩 표시 및 크레딧 후 메인화면 복귀
 ===
 
 title: Day15_HayeonAlive
@@ -581,7 +583,7 @@ title: Day15_HayeonAlive
 백하연: 그건 그렇고 오빠, 밖에 나가면 뭐부터 하고싶어? #portrait:thinking
 -> 조금 쉬고싶어
     <<jump Day15_AnomalyPrompt>>
--> 일자리부터 다시 나가야지
+-> 일하러가야지
     <<jump Day15_AnomalyPrompt>>
 -> 놀러다닐래
     <<jump Day15_AnomalyPrompt>>
@@ -593,7 +595,7 @@ title: Day15_AnomalyPrompt
 백하연: 그러면 오빠. 하나만 더 물어보고 싶은거 있어 #portrait:thinking
 하연은 잠시 말을 끊고 알 수 없는 미소를 지은채, 나에게 다시 되물었다.
 백하연: 지금, 이상현상이 있다고 생각해? #portrait:thinking
-// 11번 이상현상을 재생한 다음 Day15_AnomalyChoice 호출.
+<<jump Day15_AnomalyChoice>>
 ===
 
 title: Day15_AnomalyChoice
@@ -611,7 +613,6 @@ title: Day15_AnomalyMissed
 백하연: … 기껏 여기까지 왔는데… #portrait:dissatisfied
 // 하연의 표정이 일그러진다
 백하연: 이러면… 처음부터 다시 해야하잖아… #portrait:dissatisfied
-// 이상현상 효과를 한 번 더 보여준 뒤 암전하고 Day15_LabNormal 호출.
 ===
 
 title: Day15_AnomalySeen
@@ -697,6 +698,4 @@ title: Day15_LabNormal
 나는 그 말을 하고난 후, 마침내 문 밖으로 발걸음을 옮길 수 있었다.
 문 밖에선 상쾌한 공기와 밝은 햇살이 나를 반겨주고 있었다.
 그제서야, 나는 진짜 현실을 바라보게 되었다.
-// 화면이 암전된다.
-// 노말 엔딩 표시 및 크레딧 후 메인화면 복귀
 ===

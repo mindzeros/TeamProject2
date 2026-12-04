@@ -200,7 +200,9 @@ namespace KDH.Scripts
 
         private void PlayEnding(bool sisterDied)
         {
-            endingSequence.Play(sisterDied, DailySurveyList[EndingDay - 1].weridEvent);
+            var finalSurvey = DailySurveyList[EndingDay - 1];
+            endingSequence.Play(sisterDied, finalSurvey.weridEvent, finalSurvey.deathSequence?.clip,
+                finalSurvey.deathSequence?.deadCause);
         }
 
 #if UNITY_EDITOR || DEVELOPMENT_BUILD

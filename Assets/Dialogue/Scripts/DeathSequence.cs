@@ -68,6 +68,20 @@ public sealed class DeathSequence : MonoBehaviour
         });
     }
 
+    internal bool TryPlayEffectOnly(AnimationClip clip, Action onFinished)
+    {
+        if (clip == null || !isActiveAndEnabled || deathScreen.activeSelf)
+            return false;
+
+        deathScreen.SetActive(true);
+        deathEffect.Play(clip, () =>
+        {
+            deathScreen.SetActive(false);
+            onFinished();
+        });
+        return true;
+    }
+
     public static void ShowGameOver(string cause)
     {
         LastDeathCause = cause;

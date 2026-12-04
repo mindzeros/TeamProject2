@@ -14,7 +14,11 @@ public sealed class DialogueBackground : MonoBehaviour
 
     [SerializeField] private DialogueRunner dialogueRunner;
     [SerializeField] private Canvas dialogueCanvas;
+    [SerializeField] private DialogueFramePresenter framePresenter;
+    [SerializeField] private string[] cutsceneSubtitleNodes = Array.Empty<string>();
     [SerializeField] private bool useBlackBackdrop;
+    [SerializeField, Min(1f)] private float backgroundZoom = 1f;
+    [SerializeField, Range(0f, 1f)] private float backgroundVerticalPivot = 0.5f;
     [SerializeField] private NodeBackground[] backgrounds = Array.Empty<NodeBackground>();
 
     private Image backgroundImage;
@@ -33,6 +37,8 @@ public sealed class DialogueBackground : MonoBehaviour
         var rect = backgroundImage.rectTransform;
         rect.SetParent(dialogueCanvas.transform, false);
         rect.SetAsFirstSibling();
+        rect.pivot = new Vector2(0.5f, backgroundVerticalPivot);
+        rect.localScale = Vector3.one * backgroundZoom;
 
         if (useBlackBackdrop)
         {
@@ -76,15 +82,23 @@ public sealed class DialogueBackground : MonoBehaviour
             aspectRatioFitter.aspectRatio = spriteRect.width / spriteRect.height;
             aspectRatioFitter.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent;
             backgroundImage.enabled = true;
+            framePresenter?.SetCutsceneStyle(true);
             if (backdropImage != null)
                 backdropImage.enabled = true;
             return;
         }
 
-        Hide();
+        HideBackground();
+        framePresenter?.SetCutsceneStyle(Array.IndexOf(cutsceneSubtitleNodes, nodeName) >= 0);
     }
 
     private void Hide()
+    {
+        framePresenter?.SetCutsceneStyle(false);
+        HideBackground();
+    }
+
+    private void HideBackground()
     {
         if (backdropImage != null)
             backdropImage.enabled = false;
