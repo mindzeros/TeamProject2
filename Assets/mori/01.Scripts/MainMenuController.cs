@@ -1,9 +1,11 @@
+using Cysharp.Threading.Tasks;
+using KDH.Scripts.Systems;
+using KDH.Scripts.Systems.Data;
 using System;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
-using UnityEngine.SceneManagement;
 
 public class MainMenuController : MonoBehaviour
 {
@@ -84,7 +86,8 @@ public class MainMenuController : MonoBehaviour
     {
         if (Application.CanStreamedLevelBeLoaded(gameScene))
         {
-            SceneManager.LoadScene(gameScene);
+            DataManager.Instance.ResetData();
+            SceneLoadManager.Instance.ChangeScene(0.1f, 1, 0, Color.black, gameScene).Forget();
         }
         else
         {
@@ -95,12 +98,12 @@ public class MainMenuController : MonoBehaviour
     public void OpenSettings()
     {
         menuControls.SetActive(false);
-        settings.OnClickOpenSetting();
+        settings.ActiveSettingUI();
     }
 
     public void CloseSettings()
     {
-        settings.OnClickCloseSetting();
+        settings.ActiveSettingUI();
         menuControls.SetActive(true);
         commandInput.ActivateInputField();
     }

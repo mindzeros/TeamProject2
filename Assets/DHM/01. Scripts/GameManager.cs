@@ -1,6 +1,7 @@
 using Cysharp.Threading.Tasks;
 using KDH.Scripts.Players;
 using KDH.Scripts.Systems;
+using KDH.Scripts.Systems.Data;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -99,12 +100,14 @@ namespace DHM
             {
                 // TODO
                 SceneLoadManager.Instance.ChangeScene(2.0f, 1, 1 , Color.black, "GameOver", "주인공이 굶주려서 사망").Forget();
+                DataManager.Instance.SaveData();
                 return;
             }
 
             if (survivor.characterName == "백우빈" && KDH.Scripts.GameManager.Instance.Resources.Life <= 0)
             {
                 SceneLoadManager.Instance.ChangeScene(2.0f, 1, 1, Color.black, "GameOver", "체력을 모두 소진해서 사망").Forget();
+                DataManager.Instance.SaveData();
                 return;
             }
         }

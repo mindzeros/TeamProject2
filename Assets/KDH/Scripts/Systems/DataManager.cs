@@ -29,10 +29,6 @@ namespace KDH.Scripts.Systems.Data
             #endregion
 
             _path = Path.Combine(Application.persistentDataPath, _fileName);
-        }
-
-        private void Start()
-        {
             LoadData();
         }
 

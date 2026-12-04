@@ -1,6 +1,7 @@
 using KDH.Scripts.Mails;
 using KDH.Scripts.Stores;
 using KDH.Scripts.Surveies;
+using KDH.Scripts.Systems.Data;
 using KDH.Scripts.WeirdEvents;
 using System;
 using System.Linq;
@@ -20,6 +21,7 @@ namespace KDH.Scripts
         [Header("Data")]
         [field: SerializeField] public DailySurveyListSO[] DailySurveyList { get; private set; }
         public DailySurveyListSO TodaySurveies { get; set; }
+
         [Header("Modules")]
         [field: SerializeField] public DHM.GameManager DHM_gameManager { get; private set; }
         [field: SerializeField] public WeirdEventManager WeirdEventManager { get; private set; }
@@ -28,14 +30,12 @@ namespace KDH.Scripts
         [field: SerializeField] public RoomViewController RoomViewController { get; private set; }
         [field: SerializeField] public Survey Survey { get; private set; }
         [field: SerializeField] public StoreUI StoreUI { get; private set; }
-        //[field: SerializeField] public Store Store { get; private set; }
         [field: SerializeField] public Mail MailObj { get; private set; }
         [field: SerializeField] public DeathSequence DeathSequence { get; private set; }
 
         [SerializeField] private DialogueRunner dialogueRunner;
 
         public event Action OnDayChanged; // <= 자는 동안 발생한 것들 여기서 발행
-        //public event Action<string, string, AnimationClip> OnDead;
 
         private void Awake()
         {
@@ -53,7 +53,14 @@ namespace KDH.Scripts
 
         private void Start()
         {
+            OnDayChanged += DataManager.Instance.SaveData;
+
             MailObj.MailBoxController.MailMainText.SetText("아이템이 더 이상 없는 거 같다..");
+        }
+
+        private void OnDestroy()
+        {
+            OnDayChanged -= DataManager.Instance.SaveData;
         }
 
         public void ContinueNextDay()

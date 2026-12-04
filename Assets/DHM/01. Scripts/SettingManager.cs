@@ -1,3 +1,6 @@
+using Cysharp.Threading.Tasks;
+using KDH.Scripts.Systems;
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -7,8 +10,15 @@ public class SettingManager : MonoBehaviour
     [Header("UI Panels")]
     public GameObject settingPanel;
 
+    [SerializeField] private bool canESC;
+
     private void Update()
     {
+        if (!canESC)
+        {
+            return;
+        }
+
         if (Keyboard.current.escapeKey.wasPressedThisFrame)
         {
             ActiveSettingUI();
@@ -17,7 +27,7 @@ public class SettingManager : MonoBehaviour
 
     public void OnClickMainButton()
     {
-        SceneManager.LoadScene("MainMenu");
+        SceneLoadManager.Instance.ChangeScene(0, 1, 0, Color.black, "MainMenu").Forget();
     }
 
     public void ActiveSettingUI()

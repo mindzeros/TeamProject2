@@ -1,4 +1,5 @@
 using KDH.Scripts.Rooms;
+using KDH.Scripts.Systems.Data;
 using System;
 using System.Collections.Generic;
 using UnityEngine;
@@ -124,6 +125,7 @@ namespace KDH.Scripts.Surveies
                 Debug.Log("없다고 헀는데 있음");
 # endif
                 IsDead = true;
+                DataManager.Instance.ResetData();
                 GameManager.Instance.UIManager.HealthText.ChangeHealthText(0);
             }
 
@@ -133,6 +135,7 @@ namespace KDH.Scripts.Surveies
                 Debug.Log("기회를 모두 소진하여 사망");
 # endif
                 IsDead = true;
+                DataManager.Instance.ResetData();
             }
         }
 
