@@ -10,13 +10,14 @@ namespace KDH.Scripts.Surveies
         [field: SerializeField] public SurveyUI SurveyUI { get; private set; }
         [field: SerializeField] public Room[] Rooms { get; private set; }
         [field: SerializeField] public Transform ExceptionSurveySpawnTrm { get; private set; }
+        [SerializeField] private GameObject noticeBtn;
         [SerializeField] private GameManager _gameManager;
 
         public bool HasCompletedSurvey { get; private set; }
         public int CompletedSurveyCount { get; private set; }
         public event Action OnSurveyCompleted;
         [field: SerializeField] public int WarningCount { get; private set; } = 0;
-        public bool IsDead { get; private set; }
+        public bool IsDead { get; set; }
         public bool IsTodayFirstSurvey { get; set; }
 
         private readonly List<NormalAnswer> _normalAnswers = new();
@@ -200,11 +201,17 @@ namespace KDH.Scripts.Surveies
             if (IsTodayFirstSurvey)
             {
                 SurveyUI.QuizText.SetText("설문조사 시작하기");
+                
+                if (GameManager.Instance.CurrentDay >= 5)
+                    noticeBtn.SetActive(true);
+                
                 SurveyUI.YesBtn.gameObject.SetActive(true);
                 SurveyUI.IdkBtn.gameObject.SetActive(false);
                 SurveyUI.NoBtn.gameObject.SetActive(false);
                 return;
             }
+
+            noticeBtn.SetActive(false);
 
             if (_currentSurveyIndex >= _gameManager.TodaySurveies.list.Count ||
                 _gameManager.CurrentDay >= _gameManager.DailySurveyList.Length)

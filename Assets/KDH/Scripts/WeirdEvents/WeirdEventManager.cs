@@ -36,7 +36,7 @@ namespace KDH.Scripts.WeirdEvents
 
         public void ReplaceAndStartEvent(GameObject prefab)
         {
-            EndEvents();    
+            EndEvents();
 
             if (AbstractWeirdEvent != null) // 2차 방어선
             {
@@ -52,7 +52,9 @@ namespace KDH.Scripts.WeirdEvents
             GameObject instance = Instantiate(prefab, WeirdEventSpawner);
             AbstractWeirdEvent = instance.GetComponent<AbstractWeirdEvent>();
 
+#if UNITY_EDITOR
             Debug.Log("설문 이름:" + AbstractWeirdEvent);
+#endif
 
             StartEvents();
         }

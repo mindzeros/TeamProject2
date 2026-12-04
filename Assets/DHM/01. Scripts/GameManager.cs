@@ -1,4 +1,6 @@
+using Cysharp.Threading.Tasks;
 using KDH.Scripts.Players;
+using KDH.Scripts.Systems;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -74,43 +76,7 @@ namespace DHM
 
             item.Use(target);
 
-            HandleSpecialEffect(item);
-
             UpdateAllUI();
-        }
-
-        private void HandleSpecialEffect(ItemDataSO item)
-        {
-            //switch (item.specialEvent)
-            //{
-            //    case ItemSpecialEvent.HiddenEndingTrigger:
-            //        if (!itemUseCounts.ContainsKey(item.itemID))
-            //        {
-            //            itemUseCounts[item.itemID] = 0;
-            //        }
-
-            //        itemUseCounts[item.itemID]++;
-            //        Debug.Log($"{item.itemName} 누적 횟수: {itemUseCounts[item.itemID]}회");
-
-            //        if (itemUseCounts[item.itemID] >= hiddenEndingThreshold)
-            //        {
-            //            TriggerHiddenEnding(item);
-            //        }
-            //        break;
-
-            //    case ItemSpecialEvent.NegativeEvent:
-            //        Debug.LogWarning($"{item.itemName} 아이템 복용. 부정적 이벤트 발생.");
-            //        break;
-
-            //    case ItemSpecialEvent.None:
-            //    default:
-            //        break;
-            //}
-        }
-
-        private void TriggerHiddenEnding(ItemDataSO item)
-        {
-            Debug.LogError($"{item.itemName} 아이템을 충분히 섭취하여 히든 엔딩으로 진입");
         }
 
         private void UpdateAllUI()
@@ -127,6 +93,19 @@ namespace DHM
             if (survivor.currentHunger <= 0f && survivor.currentThirst <= 0f)
             {
                 survivor.OnDead?.Invoke();
+            }
+
+            if (survivor.characterName == "백우빈" && survivor.currentHunger <= 0f && survivor.currentThirst <= 0)
+            {
+                // TODO
+                SceneLoadManager.Instance.ChangeScene(1, 4 , Color.black, "GameOver", "주인공이 굶주려서 사망").Forget();
+                return;
+            }
+
+            if (survivor.characterName == "백우빈" && KDH.Scripts.GameManager.Instance.Resources.Life <= 0)
+            {
+                SceneLoadManager.Instance.ChangeScene(1, 4, Color.black, "GameOver", "체력을 모두 소진해서 사망").Forget();
+                return;
             }
         }
     }

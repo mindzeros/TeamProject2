@@ -54,13 +54,6 @@ namespace KDH.Scripts
         private void Start()
         {
             MailObj.MailBoxController.MailMainText.SetText("아이템이 더 이상 없는 거 같다..");
-
-            //OnDead += DeathSequence.Play;
-        }
-
-        private void OnDestroy()
-        {
-            //OnDead -= DeathSequence.Play;
         }
 
         public void ContinueNextDay()
@@ -88,7 +81,6 @@ namespace KDH.Scripts
             Resources.ClearDeliveryDict();
             Survey.ResetTodaySurvey();
             Survey.InitSurveyQuiz();
-            //Store.ResetItems();
             DHM_gameManager.OnClickNextDayButton();
 
             UIManager.NextDayFadeInOutUI.Fade(1f, 1f, 1.25f, $"{CurrentDay}일차", () =>
