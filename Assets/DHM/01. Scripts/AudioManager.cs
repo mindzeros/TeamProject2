@@ -8,7 +8,7 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private AudioMixer audioMixer;
 
     private bool[] isMute = new bool[3];
-    private float[] audioVolumes = new float[3];
+    private float[] unmutedDecibels = new float[3];
 
     private void Awake()
     {
@@ -24,25 +24,30 @@ public class AudioManager : MonoBehaviour
 
     public void SetAudioVolume(EAudioMixerType audioMixerType, float volume)
     {
-        audioMixer.SetFloat(audioMixerType.ToString(), Mathf.Log10(volume) * 20);
+        float decibels = 20f * Mathf.Log10(Mathf.Max(volume, 0.0001f));
+        int type = (int)audioMixerType;
+        if (isMute[type])
+            unmutedDecibels[type] = decibels;
+        else
+            audioMixer.SetFloat(audioMixerType.ToString(), decibels);
     }
 
     public void SetAudioMute(EAudioMixerType audioMixerType)
     {
         int type = (int)audioMixerType;
 
-        if(!isMute[type])
+        string parameter = audioMixerType.ToString();
+        if (!isMute[type])
         {
-            isMute[type] = true;
-            audioMixer.GetFloat(audioMixerType.ToString(), out float curVolume);
-            audioVolumes[type] = curVolume;
-            SetAudioVolume(audioMixerType, 0.001f);
+            audioMixer.GetFloat(parameter, out unmutedDecibels[type]);
+            audioMixer.SetFloat(parameter, -80f);
         }
         else
         {
-            isMute[type] = false;
-            SetAudioVolume(audioMixerType, audioVolumes[type]);
+            audioMixer.SetFloat(parameter, unmutedDecibels[type]);
         }
+
+        isMute[type] = !isMute[type];
     }
 
     public void MuteMaster()
