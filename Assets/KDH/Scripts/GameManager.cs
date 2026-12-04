@@ -4,6 +4,7 @@ using KDH.Scripts.Surveies;
 using KDH.Scripts.Systems.Data;
 using KDH.Scripts.WeirdEvents;
 using System;
+using System.Collections;
 using System.Linq;
 using UnityEngine;
 using Yarn.Unity;
@@ -12,6 +13,8 @@ namespace KDH.Scripts
 {
     public class GameManager : MonoBehaviour
     {
+        private const int EndingDay = 15;
+
         public static GameManager Instance;
 
         [Header("Settings")]
@@ -34,6 +37,11 @@ namespace KDH.Scripts
         [field: SerializeField] public DeathSequence DeathSequence { get; private set; }
 
         [SerializeField] private DialogueRunner dialogueRunner;
+        [SerializeField] private GameObject openingRoom;
+
+        internal DialogueRunner DialogueRunner => dialogueRunner;
+        internal OpeningTutorial OpeningTutorial { get; private set; }
+        private EndingSequence endingSequence;
 
         public event Action OnDayChanged; // <= 자는 동안 발생한 것들 여기서 발행
 
@@ -42,6 +50,8 @@ namespace KDH.Scripts
             if (Instance == null)
             {
                 Instance = this;
+                OpeningTutorial = GetComponent<OpeningTutorial>();
+                endingSequence = GetComponent<EndingSequence>();
             }
             else
             {
@@ -51,11 +61,24 @@ namespace KDH.Scripts
             Survey.ResetTodaySurvey();
         }
 
-        private void Start()
+        private IEnumerator Start()
         {
             OnDayChanged += DataManager.Instance.SaveData;
 
             MailObj.MailBoxController.MailMainText.SetText("아이템이 더 이상 없는 거 같다..");
+
+            if (CurrentDay != 0 || openingRoom == null)
+                yield break;
+
+            yield return null;
+            PlayOpening();
+        }
+
+        private void PlayOpening()
+        {
+            RoomViewController.ShowRoom(openingRoom);
+            if (TryPlayDialogue("Intro_Opening"))
+                OpeningTutorial?.Begin();
         }
 
         private void OnDestroy()
@@ -65,6 +88,9 @@ namespace KDH.Scripts
 
         public void ContinueNextDay()
         {
+            if (endingSequence != null && CurrentDay >= EndingDay)
+                return;
+
             if (!Survey.HasCompletedSurvey)
             {
                 UIManager.MessageUI.SetUI("자기 전 모든 설문조사에 응시해야 합니다.");
@@ -86,31 +112,37 @@ namespace KDH.Scripts
 
             MailObj.InitItem(Resources.DeliveryItemDict);
             Resources.ClearDeliveryDict();
-            Survey.ResetTodaySurvey();
-            Survey.InitSurveyQuiz();
+            bool enteringEnding = endingSequence != null && CurrentDay == EndingDay;
+            if (!enteringEnding)
+            {
+                Survey.ResetTodaySurvey();
+                Survey.InitSurveyQuiz();
+            }
+
             DHM_gameManager.OnClickNextDayButton();
 
             UIManager.NextDayFadeInOutUI.Fade(1f, 1f, 1.25f, $"{CurrentDay}일차", () =>
             {
-                if (!Survey.IsDead)
+                if (!Survey.IsDead && !enteringEnding)
                     ResetAndInvokeWeirdEvent();
             }, Color.white, () =>
             {
-                if (Survey.IsDead)
-                {
-                    if (DailySurveyList[CurrentDay - 1].deathSequence != null)
-                    {
-                        RoomViewController.Arrows.SetActive(false);
-                        UIManager.InventoryUI.InventoryOnBtn.gameObject.SetActive(false);
+                if (!Survey.IsDead)
+                    return;
 
-                        DeathSequence.Play(DailySurveyList[CurrentDay - 1].deathSequence.nodeName,
-                                           DailySurveyList[CurrentDay - 1].deathSequence.deadCause,
-                                           DailySurveyList[CurrentDay - 1].deathSequence.clip);
-                    
-                    }
-                
+                var death = DailySurveyList[CurrentDay - 1].deathSequence;
+                if (enteringEnding && (death == null || death.clip == null))
+                {
+                    DeathSequence.ShowGameOver(death?.deadCause);
                     return;
                 }
+
+                if (death == null)
+                    return;
+
+                RoomViewController.Arrows.SetActive(false);
+                UIManager.InventoryUI.InventoryOnBtn.gameObject.SetActive(false);
+                DeathSequence.Play(death.nodeName, death.deadCause, death.clip);
             }, onFadeComplete: PlayDayStartDialogue);
 
             OnDayChanged?.Invoke();
@@ -156,23 +188,67 @@ namespace KDH.Scripts
 
         private void PlayDayStartDialogue()
         {
-            PlayDialogue($"Day{CurrentDay:00}_Start");
+            if (endingSequence != null && CurrentDay == EndingDay)
+            {
+                if (!DHM_gameManager.Player.IsDead && Resources.Life > 0)
+                    PlayEnding(DHM_gameManager.Sister.IsDead);
+                return;
+            }
+
+            TryPlayDialogue($"Day{CurrentDay:00}_Start");
         }
+
+        private void PlayEnding(bool sisterDied)
+        {
+            endingSequence.Play(sisterDied, DailySurveyList[EndingDay - 1].weridEvent);
+        }
+
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        internal int LastDebugDay => EndingDay;
+        internal bool DebugEndingRunning => endingSequence != null && endingSequence.IsPlaying;
+        internal bool HasDebugEnding => endingSequence != null;
+
+        internal void GoToDebugDay(int day, bool? forceBadEnding = null)
+        {
+            CurrentDay = day;
+            UIManager.NextDayFadeInOutUI.SetDayLabel($"{day}일차");
+            CurrentSurvey = null;
+            Survey.IsDead = false;
+            Survey.ResetNormalRewardResult();
+            WeirdEventManager.HasWeirdEvent = false;
+            WeirdEventManager.EndEvents();
+
+            if (day < EndingDay)
+            {
+                Survey.ResetTodaySurvey();
+                Survey.InitSurveyQuiz();
+            }
+
+            OnDayChanged?.Invoke();
+            if (day == EndingDay && endingSequence != null)
+                PlayEnding(forceBadEnding ?? DHM_gameManager.Sister.IsDead);
+            else if (day == 0 && openingRoom != null)
+                PlayOpening();
+            else
+                PlayDayStartDialogue();
+        }
+#endif
 
         public void PlaySisterInteractionDialogue()
         {
-            PlayDialogue($"Day{CurrentDay:00}_Interact");
+            TryPlayDialogue($"Day{CurrentDay:00}_Interact");
         }
 
-        private void PlayDialogue(string nodeName)
+        internal bool TryPlayDialogue(string nodeName)
         {
             if (dialogueRunner == null || dialogueRunner.IsDialogueRunning)
-                return;
+                return false;
 
             if (dialogueRunner.YarnProject?.NodeNames.Contains(nodeName) != true)
-                return;
+                return false;
 
             dialogueRunner.StartDialogue(nodeName).Forget();
+            return true;
         }
     }
 }

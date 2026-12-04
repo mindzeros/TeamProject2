@@ -14,9 +14,11 @@ public sealed class DialogueBackground : MonoBehaviour
 
     [SerializeField] private DialogueRunner dialogueRunner;
     [SerializeField] private Canvas dialogueCanvas;
+    [SerializeField] private bool useBlackBackdrop;
     [SerializeField] private NodeBackground[] backgrounds = Array.Empty<NodeBackground>();
 
     private Image backgroundImage;
+    private Image backdropImage;
     private AspectRatioFitter aspectRatioFitter;
 
     private void Awake()
@@ -31,6 +33,22 @@ public sealed class DialogueBackground : MonoBehaviour
         var rect = backgroundImage.rectTransform;
         rect.SetParent(dialogueCanvas.transform, false);
         rect.SetAsFirstSibling();
+
+        if (useBlackBackdrop)
+        {
+            var backdrop = new GameObject("Cutscene Backdrop", typeof(RectTransform), typeof(Image));
+            backdropImage = backdrop.GetComponent<Image>();
+            backdropImage.color = Color.black;
+            backdropImage.enabled = false;
+
+            var backdropRect = backdropImage.rectTransform;
+            backdropRect.SetParent(dialogueCanvas.transform, false);
+            backdropRect.SetAsFirstSibling();
+            backdropRect.anchorMin = Vector2.zero;
+            backdropRect.anchorMax = Vector2.one;
+            backdropRect.offsetMin = Vector2.zero;
+            backdropRect.offsetMax = Vector2.zero;
+        }
     }
 
     private void OnEnable()
@@ -58,6 +76,8 @@ public sealed class DialogueBackground : MonoBehaviour
             aspectRatioFitter.aspectRatio = spriteRect.width / spriteRect.height;
             aspectRatioFitter.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent;
             backgroundImage.enabled = true;
+            if (backdropImage != null)
+                backdropImage.enabled = true;
             return;
         }
 
@@ -66,6 +86,8 @@ public sealed class DialogueBackground : MonoBehaviour
 
     private void Hide()
     {
+        if (backdropImage != null)
+            backdropImage.enabled = false;
         if (backgroundImage != null)
             backgroundImage.enabled = false;
     }

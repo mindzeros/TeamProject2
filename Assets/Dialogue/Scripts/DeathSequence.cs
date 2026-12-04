@@ -67,4 +67,10 @@ public sealed class DeathSequence : MonoBehaviour
             SceneLoadManager.Instance.ChangeScene(1, 1, 1, Color.black, "MainMenu").Forget();
         });
     }
+
+    public static void ShowGameOver(string cause)
+    {
+        LastDeathCause = cause;
+        SceneManager.LoadScene("GameOver");
+    }
 }

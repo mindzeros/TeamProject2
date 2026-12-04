@@ -9,6 +9,7 @@ public class RoomViewController : MonoBehaviour
     
     private int currentIndex = 0;
     public bool IsMoveable { get; private set; } = true;
+    public GameObject CurrentRoom => rooms.Count > 0 ? rooms[currentIndex] : null;
 
     private void Start()
     {
@@ -25,6 +26,13 @@ public class RoomViewController : MonoBehaviour
         Arrows.SetActive(isMoveable && rooms.Count > 1);
     }
 
+    public void ShowRoom(GameObject room)
+    {
+        int index = rooms.IndexOf(room);
+        if (index >= 0)
+            ShowRoom(index);
+    }
+
     public void MoveLeft() => Move(-1);
     public void MoveRight() => Move(1);
     
@@ -33,9 +41,17 @@ public class RoomViewController : MonoBehaviour
         if (!IsMoveable || rooms.Count < 2) return;
 
         int nextIndex = (currentIndex + direction + rooms.Count) % rooms.Count;
+        ShowRoom(nextIndex);
+    }
+
+    private void ShowRoom(int index)
+    {
+        if (index == currentIndex)
+            return;
+
         rooms[currentIndex].SetActive(false);
-        currentIndex = nextIndex;
-        rooms[nextIndex].SetActive(true);
+        currentIndex = index;
+        rooms[currentIndex].SetActive(true);
     }
 
     private void Update()

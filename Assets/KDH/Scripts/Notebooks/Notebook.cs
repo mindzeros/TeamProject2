@@ -13,6 +13,9 @@ namespace KDH.Scripts.Notebooks
 
         public bool IsActive => MonitorScreen.activeSelf;
         private bool _isRunning;
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        internal bool IsTransitioning => _isRunning;
+#endif
 
         private void Start()
         {
@@ -24,7 +27,7 @@ namespace KDH.Scripts.Notebooks
 
         public async void HandleChangeActive() // 버튼과 직렬화로 연결 됌
         {
-            if (_isRunning)
+            if (_isRunning || GameManager.Instance?.OpeningTutorial?.CanToggleNotebook(this) == false)
             {
                 return;
             }
