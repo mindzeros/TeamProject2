@@ -1,6 +1,8 @@
 using System;
 using KDH.Scripts.Applications;
+using KDH.Scripts.CoreLibs;
 using KDH.Scripts.UIs;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -8,6 +10,7 @@ namespace KDH.Scripts.Stores
 {
     public class StoreUI : MonoBehaviour, IApplicable
     {
+        [Header("Application Settings")]
         [field: SerializeField] public GameObject TargetApplication { get; set; }
         [field: SerializeField] public GameObject WorkApp { get; set; }
         [SerializeField] private ApplicationController _applicationController;
@@ -18,7 +21,13 @@ namespace KDH.Scripts.Stores
         [SerializeField] private Button _closeButton;
         public GameObject GameObject => gameObject;
         public event Action OnChangeActive;
-      
+
+        [Header("UI Settings")]
+        [field: SerializeField] public Image showItemImage { get; private set; }
+        [field: SerializeField] public TextMeshProUGUI itemNameText { get; private set; }
+        [field: SerializeField] public TextMeshProUGUI itemDesc { get; private set; }
+        [field: SerializeField] public TextMeshProUGUI itemInfo { get; private set; }
+
         void Start()
         {
             OnChangeActive += popUIMotionUIMotion.ActiveAnimation;
@@ -33,6 +42,8 @@ namespace KDH.Scripts.Stores
             _normalizeButton.onClick.AddListener(() => popUIMotionUIMotion.NormalizeAnimation());
             _closeButton.onClick.AddListener(ActiveFalse);
             _closeButton.onClick.AddListener(HandleChangeActive);
+
+            GameManager.Instance.OnDayChanged += ResetItemInfo;
         }
 
         void OnDestroy()
@@ -42,6 +53,7 @@ namespace KDH.Scripts.Stores
             _backgroundBtn.onClick.RemoveAllListeners();
             _activeButton.onClick.RemoveAllListeners();
             _closeButton.onClick.RemoveAllListeners();
+            GameManager.Instance.OnDayChanged -= ResetItemInfo;
         }
 
         private void ActiveTrue() // 킬 때는 다 키는데 이미 어플이 켜져있으면 그냥 순서 바꾸기만
@@ -69,6 +81,31 @@ namespace KDH.Scripts.Stores
         public void SetUnEnableWorkApp(bool isActive)
         {
             WorkApp.SetActive(isActive);
+        }
+
+        public void ResetItemInfo()
+        {
+            showItemImage.sprite = null;
+            itemNameText.SetText("");
+            itemDesc.SetText("");
+            itemInfo.SetText("");
+        }
+
+        public void SetitemInfo(ItemDataSO item)
+        {
+            if (item == null)
+            {
+                showItemImage.sprite = null;
+                itemNameText.SetText("");
+                itemDesc.SetText("");
+                itemInfo.SetText("");
+                return;
+            }
+
+            showItemImage.sprite = item.itemIcon;
+            itemNameText.SetText(item.itemName);
+            itemDesc.SetText(item.itemDescription);
+            itemInfo.SetText("배고픔: " + item.hunger + "\n" + "목마름: " + item.thirst);
         }
     }
 }

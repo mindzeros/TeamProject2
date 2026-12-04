@@ -98,7 +98,7 @@ MonoBehaviour:
   m_enableAutoSizing: 1
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -150,6 +150,7 @@ GameObject:
   - component: {fileID: 2213019445536260032}
   - component: {fileID: 4796319578738455481}
   - component: {fileID: 10707745113092888}
+  - component: {fileID: 1132344699878480428}
   m_Layer: 5
   m_Name: PurchaseBtn
   m_TagString: Untagged
@@ -279,6 +280,19 @@ MonoBehaviour:
   m_FlexibleWidth: -1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
+--- !u!114 &1132344699878480428
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1964848167287339712}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f992f3cb1a591d040b27133ad25306e9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KDH.Scripts.Stores.StorePurchaseBtn
+  itemHandler: {fileID: 5567308979935470674}
 --- !u!1 &2671294664351407802
 GameObject:
   m_ObjectHideFlags: 0
@@ -560,9 +574,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KDH.Scripts.Item.ItemSOHandler
   panel: {fileID: 1607785422109646866}
-  amountPanel: {fileID: 0}
   purChaseBtn: {fileID: 2213019445536260032}
-  _amount: {fileID: 0}
   _cost: {fileID: 7237775986275735303}
   _icon: {fileID: 6645199653875181294}
 --- !u!1 &7880804701822413083

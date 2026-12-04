@@ -8,7 +8,7 @@ namespace KDH.Scripts.Systems
         public void Restart()
         {
             if (SceneLoadManager.Instance != null)
-                SceneLoadManager.Instance.ChangeScene(1, 1, Color.black, "InGame").Forget();
+                SceneLoadManager.Instance.ChangeScene(0, 1, 1, Color.black, "InGame").Forget();
 
             if (SceneLoadManager.Instance == null)
             {
@@ -21,7 +21,7 @@ namespace KDH.Scripts.Systems
         public void GoMainMenu()
         {
             if (SceneLoadManager.Instance != null)
-                SceneLoadManager.Instance.ChangeScene(1, 1, Color.black, "MainMenu").Forget();
+                SceneLoadManager.Instance.ChangeScene(0, 1, 1, Color.black, "MainMenu").Forget();
 
             if (SceneLoadManager.Instance == null)
             {

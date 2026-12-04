@@ -98,13 +98,13 @@ namespace DHM
             if (survivor.characterName == "백우빈" && survivor.currentHunger <= 0f && survivor.currentThirst <= 0)
             {
                 // TODO
-                SceneLoadManager.Instance.ChangeScene(1, 4 , Color.black, "GameOver", "주인공이 굶주려서 사망").Forget();
+                SceneLoadManager.Instance.ChangeScene(2.0f, 1, 1 , Color.black, "GameOver", "주인공이 굶주려서 사망").Forget();
                 return;
             }
 
             if (survivor.characterName == "백우빈" && KDH.Scripts.GameManager.Instance.Resources.Life <= 0)
             {
-                SceneLoadManager.Instance.ChangeScene(1, 4, Color.black, "GameOver", "체력을 모두 소진해서 사망").Forget();
+                SceneLoadManager.Instance.ChangeScene(2.0f, 1, 1, Color.black, "GameOver", "체력을 모두 소진해서 사망").Forget();
                 return;
             }
         }

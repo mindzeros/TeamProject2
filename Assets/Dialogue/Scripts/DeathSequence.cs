@@ -1,6 +1,7 @@
 using System;
 using System.Linq;
 using Cysharp.Threading.Tasks;
+using KDH.Scripts.Systems;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.SceneManagement;
@@ -63,7 +64,7 @@ public sealed class DeathSequence : MonoBehaviour
         deathEffect.Play(clip, () =>
         {
             LastDeathCause = deathCause;
-            SceneManager.LoadScene("GameOver");
+            SceneLoadManager.Instance.ChangeScene(1, 1, 1, Color.black, "MainMenu").Forget();
         });
     }
 }

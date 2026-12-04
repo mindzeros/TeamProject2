@@ -16,6 +16,8 @@ public class NotebookClock : MonoBehaviour
 
     public DateTime CurrentTime { get; private set; }
 
+    public event Action OnTimeChanged;
+
     private void Start()
     {
         gameManager = GameManager.Instance;
@@ -43,5 +45,12 @@ public class NotebookClock : MonoBehaviour
         clockText.SetText(CurrentTime.ToString(
             "tt h:mm\nyyyy-MM-dd",
             CultureInfo.GetCultureInfo("ko-KR")));
+
+        OnTimeChanged?.Invoke();
+    }
+
+    public string GetTime()
+    {
+        return CurrentTime.ToString("h:mm");
     }
 }
