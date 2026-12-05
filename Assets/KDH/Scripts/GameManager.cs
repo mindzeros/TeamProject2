@@ -1,6 +1,7 @@
 using KDH.Scripts.Mails;
 using KDH.Scripts.Stores;
 using KDH.Scripts.Surveies;
+using KDH.Scripts.Systems;
 using KDH.Scripts.Systems.Data;
 using KDH.Scripts.WeirdEvents;
 using System;
@@ -10,7 +11,7 @@ using Yarn.Unity;
 
 namespace KDH.Scripts
 {
-    public class GameManager : MonoBehaviour
+    public class GameManager : MonoBehaviour, ISaveable
     {
         public static GameManager Instance;
 
@@ -23,7 +24,7 @@ namespace KDH.Scripts
         public DailySurveyListSO TodaySurveies { get; set; }
 
         [Header("Modules")]
-        [field: SerializeField] public DHM.GameManager DHM_gameManager { get; private set; }
+        [field: SerializeField] public DHM.CharacterManager DHM_gameManager { get; private set; }
         [field: SerializeField] public WeirdEventManager WeirdEventManager { get; private set; }
         [field: SerializeField] public ResourceManager Resources { get; private set; }
         [field: SerializeField] public UIManager UIManager { get; private set; }
@@ -53,14 +54,10 @@ namespace KDH.Scripts
 
         private void Start()
         {
-            OnDayChanged += DataManager.Instance.SaveData;
-
+            DataManager.Instance.Register(this);
+            WeirdEventManager.ReplaceAndStartEvent(DailySurveyList[CurrentDay].weridEvent);
+            UIManager.NextDayFadeInOutUI.DayText.SetText(CurrentDay + "일차");
             MailObj.MailBoxController.MailMainText.SetText("아이템이 더 이상 없는 거 같다..");
-        }
-
-        private void OnDestroy()
-        {
-            OnDayChanged -= DataManager.Instance.SaveData;
         }
 
         public void ContinueNextDay()
@@ -84,7 +81,7 @@ namespace KDH.Scripts
                 Resources.AddMailItem(d.Key, d.Value);
             }
 
-            MailObj.InitItem(Resources.DeliveryItemDict);
+            //MailObj.InitItem(Resources.DeliveryItemDict);
             Resources.ClearDeliveryDict();
             Survey.ResetTodaySurvey();
             Survey.InitSurveyQuiz();
@@ -114,6 +111,7 @@ namespace KDH.Scripts
             }, onFadeComplete: PlayDayStartDialogue);
 
             OnDayChanged?.Invoke();
+            DataManager.Instance.SaveAllData();
         }
 
         private void ResetAndInvokeWeirdEvent()
@@ -173,6 +171,22 @@ namespace KDH.Scripts
                 return;
 
             dialogueRunner.StartDialogue(nodeName).Forget();
+        }
+
+
+        public void SaveData(SaveFile file)
+        {
+            file.gameData.currentDay = CurrentDay;
+            file.gameData.warning = Survey.WarningCount;
+        }
+
+        public void LoadData(SaveFile file)
+        {
+            CurrentDay = file.gameData.currentDay;
+            Survey.WarningCount = file.gameData.warning;
+
+            Survey.ResetTodaySurvey();
+            Survey.InitSurveyQuiz();
         }
     }
 }

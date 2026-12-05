@@ -1,3 +1,4 @@
+using KDH.Scripts.Systems.Data;
 using System;
 using UnityEngine;
 
@@ -7,9 +8,9 @@ public class CharacterStats : MonoBehaviour
 
     [Header("스탯 설정")]
     public float maxHunger = 10f;
-    public float currentHunger;
+    public float currentHunger = 10f;
     public float maxThirst = 5f;
-    public float currentThirst;
+    public float currentThirst = 5f;
 
     [Header("일일 감소량")]
     public float hungerDecreasePerDay = 2.5f;
@@ -89,5 +90,22 @@ public class CharacterStats : MonoBehaviour
         }
         
         currentThirst = Mathf.Clamp(currentThirst, 0f, maxThirst);
+    }
+
+    public PlayerData.PlayerStatus ToStatus()
+    {
+        return new PlayerData.PlayerStatus
+        {
+            currentHunger = currentHunger,
+            currentThirst = currentThirst,
+            isDead = IsDead
+        };
+    }
+
+    public void FromStatus(PlayerData.PlayerStatus status)
+    {
+        currentHunger = status.currentHunger;
+        currentThirst = status.currentThirst;
+        IsDead = status.isDead;
     }
 }
