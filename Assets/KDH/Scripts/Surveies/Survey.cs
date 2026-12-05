@@ -1,4 +1,5 @@
 using KDH.Scripts.Rooms;
+using KDH.Scripts.Systems;
 using KDH.Scripts.Systems.Data;
 using System;
 using System.Collections.Generic;
@@ -6,7 +7,7 @@ using UnityEngine;
 
 namespace KDH.Scripts.Surveies
 {
-    public class Survey : MonoBehaviour
+    public class Survey : MonoBehaviour, ISaveable
     {
         [field: SerializeField] public SurveyUI SurveyUI { get; private set; }
         [field: SerializeField] public Room[] Rooms { get; private set; }
@@ -17,7 +18,7 @@ namespace KDH.Scripts.Surveies
         public bool HasCompletedSurvey { get; private set; }
         public int CompletedSurveyCount { get; private set; }
         public event Action OnSurveyCompleted;
-        [field: SerializeField] public int WarningCount { get; private set; } = 0;
+        [field: SerializeField] public int WarningCount { get; set; } = 0;
         public bool IsDead { get; set; }
         public bool IsTodayFirstSurvey { get; set; }
 
@@ -283,5 +284,8 @@ namespace KDH.Scripts.Surveies
             SurveyUI.IdkBtn.gameObject.SetActive(false);
             SurveyUI.NoBtn.gameObject.SetActive(false);
         }
+
+        public void SaveData(SaveFile file) => file.gameData.warning = WarningCount;
+        public void LoadData(SaveFile file) => WarningCount = file.gameData.warning;
     }
 }
