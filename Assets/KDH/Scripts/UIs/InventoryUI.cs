@@ -29,6 +29,7 @@ namespace KDH.Scripts.UIs
             useBtn.onClick.AddListener(() =>
             {
                 ExceptionMessage();
+                SetInventory();
                 GameManager.Instance.Resources.UseItem(CurrentTarget, CurrentItem, 1);
             });
         }

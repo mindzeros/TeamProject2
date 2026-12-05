@@ -2,16 +2,14 @@ using Cysharp.Threading.Tasks;
 using KDH.Scripts.Players;
 using KDH.Scripts.Systems;
 using KDH.Scripts.Systems.Data;
-using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 namespace DHM
 {
-    public class GameManager : MonoBehaviour
+    public class CharacterManager : MonoBehaviour, ISaveable
     {
-        public static GameManager Instance;
+        public static CharacterManager Instance;
 
         [Header("생존자 정보")]
         [field: SerializeField] public CharacterStats Player { get; private set; }
@@ -29,8 +27,6 @@ namespace DHM
         public TextMeshProUGUI sisterHungerText;
         public TextMeshProUGUI sisterThirstText;
 
-        private Dictionary<string, int> itemUseCounts = new Dictionary<string, int>();
-
         private void Awake()
         {
             if (Instance == null) Instance = this;
@@ -39,23 +35,20 @@ namespace DHM
 
         private void Start()
         {
-            Player.Init();
-            Sister.Init();
-
-            UpdateAllUI();
-
             Player.OnDead += deadPlayerSignUI.Show;
             Player.OnDead += () => playerSelectUI.playerIconBtns.enabled = false;
             Sister.OnDead += deadSisterSignUI.Show;
             Sister.OnDead += () => sisterSelectUI.playerIconBtns.enabled = false;
+         
+            DataManager.Instance.Register(this);
         }
 
         private void OnDestroy()
         {
             Player.OnDead -= deadPlayerSignUI.Show;
-            Player.OnDead -= () => playerSelectUI.playerIconBtns.enabled = false;
             Sister.OnDead -= deadSisterSignUI.Show;
-            Sister.OnDead -= () => sisterSelectUI.playerIconBtns.enabled = false;
+
+            DataManager.Instance.Unregister(this);
         }
 
         public void OnClickNextDayButton()
@@ -100,16 +93,38 @@ namespace DHM
             {
                 // TODO
                 SceneLoadManager.Instance.ChangeScene(2.0f, 1, 1 , Color.black, "GameOver", "주인공이 굶주려서 사망").Forget();
-                DataManager.Instance.SaveData();
                 return;
             }
 
             if (survivor.characterName == "백우빈" && KDH.Scripts.GameManager.Instance.Resources.Life <= 0)
             {
                 SceneLoadManager.Instance.ChangeScene(2.0f, 1, 1, Color.black, "GameOver", "체력을 모두 소진해서 사망").Forget();
-                DataManager.Instance.SaveData();
                 return;
             }
+        }
+        private void ApplyDeadUI(CharacterStats stats, PlayerDeadSign sign, SelectPlayer select)
+        {
+            if (!stats.IsDead) return;
+
+            sign.Show();
+            select.playerIconBtns.enabled = false;
+        }
+
+        public void SaveData(SaveFile data)
+        {
+            data.playerData.player = Player.ToStatus();
+            data.playerData.sister = Sister.ToStatus();
+        }
+
+        public void LoadData(SaveFile data)
+        {
+            Player.FromStatus(data.playerData.player);
+            Sister.FromStatus(data.playerData.sister);
+
+            ApplyDeadUI(Player, deadPlayerSignUI, playerSelectUI);
+            ApplyDeadUI(Sister, deadSisterSignUI, sisterSelectUI);
+
+            UpdateAllUI();
         }
     }
 }

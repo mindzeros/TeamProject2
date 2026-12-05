@@ -22,6 +22,7 @@ namespace KDH.Scripts.WeirdEvents
         {
             Destroy(_sumGaangeObj);
         }
+
         private void Subscribe()
         {
             GameManager.Instance.DeathSequence.OnPlayScene.AddListener(_feedbackPlayer.PlayAllFeedback);
