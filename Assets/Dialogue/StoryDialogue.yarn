@@ -223,7 +223,7 @@ title: Day04_Door
 
 title: Day04_SurveyInterrupted
 ---
-// 이상현상 확인 문항을 넘기려 할 때 호출.
+// 배송 담당자 출입 문항(QS_D4_3)이 표시되면 호출.
 백하연: ?… 오빠 잠깐만, #portrait:basic
 <<shake_survey_interruption>>
 하연이가 설문에 응답하려고 하는 나의 손을 막았다.
