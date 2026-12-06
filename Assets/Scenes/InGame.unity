@@ -1663,7 +1663,7 @@ MonoBehaviour:
     sprite: {fileID: -3373147437577035260, guid: cc9a5b88fd54f954c8745547fd16a195, type: 3}
   cueBackgrounds:
   - cue: light
-    sprite: {fileID: 905024258411163469, guid: 564f3c370a114e44db168c960b01089f, type: 3}
+    sprite: {fileID: -8662646419847281366, guid: f21a1ccd9d5aabb44bf6a6c4d83f1ad5, type: 3}
   - cue: ending2
     sprite: {fileID: -3028407511065196692, guid: 10b5d8e120cac8b4da446b70a9d52ffd, type: 3}
   - cue: ending3
