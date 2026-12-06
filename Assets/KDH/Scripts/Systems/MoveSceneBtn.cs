@@ -1,4 +1,5 @@
 using Cysharp.Threading.Tasks;
+using KDH.Scripts.Systems.Data;
 using UnityEngine;
 
 namespace KDH.Scripts.Systems
@@ -7,6 +8,9 @@ namespace KDH.Scripts.Systems
     {
         public void Restart()
         {
+            if (DataManager.Instance != null)
+                DataManager.Instance.ResetData();
+
             if (SceneLoadManager.Instance != null)
                 SceneLoadManager.Instance.ChangeScene(0, 1, 1, Color.black, "InGame").Forget();
 

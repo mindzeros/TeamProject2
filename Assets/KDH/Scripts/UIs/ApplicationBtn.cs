@@ -56,6 +56,8 @@ namespace KDH.Scripts.UIs
             }
             
             _isClicked = true; // 첫 클릭 감지
+
+            GameManager.Instance.AudioPlayer.PlaySFX(Sound.MouseClick);
         }
     }
 }

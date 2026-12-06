@@ -20,6 +20,7 @@ namespace KDH.Scripts.Stores
             purchaseBtn.onClick.AddListener(() =>
             {
                 Purchase();
+                GameManager.Instance.AudioPlayer.PlaySFX(Sound.MouseClick);
             });
         }
 

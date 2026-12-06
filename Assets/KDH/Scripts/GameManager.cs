@@ -64,6 +64,8 @@ namespace KDH.Scripts
                 Destroy(gameObject);
             }
 
+            OnDayChanged += SoundEvent;
+
             Survey.ResetTodaySurvey();
         }
 
@@ -108,6 +110,9 @@ namespace KDH.Scripts
 
             if (DataManager.Instance != null)
                 DataManager.Instance.Unregister(this);
+
+
+            OnDayChanged += SoundEvent;
         }
 
         public void ContinueNextDay()
@@ -172,6 +177,16 @@ namespace KDH.Scripts
 
             OnDayChanged?.Invoke();
             DataManager.Instance.SaveAllData();
+        }
+
+        private void SoundEvent()
+        {
+            switch (CurrentDay)
+            {
+                case 1:
+                    AudioPlayer.PlaySFX(Sound.Siren);
+                    break;
+            }
         }
 
         private void ResetAndInvokeWeirdEvent()

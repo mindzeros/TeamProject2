@@ -34,7 +34,11 @@ public class NoticeUI : MonoBehaviour, IApplicable
         _onBtnInSurvey.onClick.AddListener(HandleChangeActive);
         _activeButton.onClick.AddListener(ActiveTrue);
         _activeButton.onClick.AddListener(HandleChangeActive);
-        _normalizeButton.onClick.AddListener(() => popUIMotionUIMotion.NormalizeAnimation());
+        _normalizeButton.onClick.AddListener(() =>
+        {
+            GameManager.Instance.AudioPlayer.PlaySFX(Sound.MouseClick);
+            popUIMotionUIMotion.NormalizeAnimation();
+        });
         _closeButton.onClick.AddListener(ActiveFalse);
         _closeButton.onClick.AddListener(HandleChangeActive);
     }
@@ -68,6 +72,8 @@ public class NoticeUI : MonoBehaviour, IApplicable
     public void HandleChangeActive()
     {
         _applicationController.Init(this);
+
+        GameManager.Instance.AudioPlayer.PlaySFX(Sound.MouseClick);
     }
 
     public void SetUnEnableWorkApp(bool isActive)

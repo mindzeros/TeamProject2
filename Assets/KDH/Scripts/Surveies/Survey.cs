@@ -53,7 +53,7 @@ namespace KDH.Scripts.Surveies
             if (_gameManager.DialogueRunner != null)
                 _gameManager.DialogueRunner.AddCommandHandler(SurveyInterruptionShakeCommand, ShakeSurveyInterruption);
 
-            InitSurveyQuiz();
+            //InitSurveyQuiz();
         }
 
         private void OnDestroy()
@@ -67,6 +67,13 @@ namespace KDH.Scripts.Surveies
 
         private void AdvanceAfterAnswer()
         {
+            if (IsTodayFirstSurvey)
+            {
+                IsTodayFirstSurvey = false;
+                InitSurveyQuiz();
+                return;
+            }
+
             if (IsDay04AnomalyQuestion && !day04AnomalyAnswerAccepted)
                 return;
 
@@ -205,6 +212,8 @@ namespace KDH.Scripts.Surveies
                 if (result.answer == type.NormalAnswer)
                     _normalReward.Add(result);
             }
+
+            GameManager.Instance.AudioPlayer.PlaySFX(Sound.MouseClick);
         }
 
         // UnityEvent에서 호출
@@ -230,6 +239,7 @@ namespace KDH.Scripts.Surveies
             }
 
             _myAnswer = value;
+            GameManager.Instance.AudioPlayer.PlaySFX(Sound.MouseClick);
         }
 
         private void ResetSurveyResult()

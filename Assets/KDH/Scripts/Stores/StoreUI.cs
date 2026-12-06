@@ -1,7 +1,6 @@
-using System;
 using KDH.Scripts.Applications;
-using KDH.Scripts.CoreLibs;
 using KDH.Scripts.UIs;
+using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -39,7 +38,11 @@ namespace KDH.Scripts.Stores
             //_backgroundBtn.onClick.AddListener(HandleChangeActive);
             _activeButton.onClick.AddListener(ActiveTrue);
             _activeButton.onClick.AddListener(HandleChangeActive);
-            _normalizeButton.onClick.AddListener(() => popUIMotionUIMotion.NormalizeAnimation());
+            _normalizeButton.onClick.AddListener(() =>
+            {
+                GameManager.Instance.AudioPlayer.PlaySFX(Sound.MouseClick);
+                popUIMotionUIMotion.NormalizeAnimation(); 
+            });
             _closeButton.onClick.AddListener(ActiveFalse);
             _closeButton.onClick.AddListener(HandleChangeActive);
 
@@ -76,8 +79,10 @@ namespace KDH.Scripts.Stores
         public void HandleChangeActive()
         {
             _applicationController.Init(this);
+
+            GameManager.Instance.AudioPlayer.PlaySFX(Sound.MouseClick);
         }
-        
+
         public void SetUnEnableWorkApp(bool isActive)
         {
             WorkApp.SetActive(isActive);

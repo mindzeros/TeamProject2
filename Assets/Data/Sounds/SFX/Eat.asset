@@ -18,5 +18,5 @@ MonoBehaviour:
   randomizePitch: 1
   startTime: 0
   randomizePitchRange: 0.9
-  volume: 0.5
+  volume: 0.4
   basePitch: 1
