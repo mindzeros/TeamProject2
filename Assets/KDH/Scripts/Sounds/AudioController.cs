@@ -9,25 +9,27 @@ namespace KDH.Scripts.Sounds
         [SerializeField] private AudioSource bgm;
         [SerializeField] private SoundListSO sounds;
 
-        private Dictionary<SoundType, SoundSO> _soundDict = new();
-        public IReadOnlyDictionary<SoundType, SoundSO> SoundDict => _soundDict;
+        private Dictionary<AudioClip, SoundSO> _soundDict = new();
+        public IReadOnlyDictionary<AudioClip, SoundSO> SoundDict => _soundDict;
 
         private void Awake()
         {
             foreach (var sound in sounds.list)
             {
-                _soundDict.TryAdd(sound.audioType, sound);
+                _soundDict.TryAdd(sound.clip, sound);
             }
         }
 
-        public void PlaySFX(SoundType type)
+        public void PlaySFX(SoundSO type)
         {
-            if (SoundDict.TryGetValue(type, out SoundSO sound))
+            if (SoundDict.TryGetValue(type.clip, out SoundSO sound))
             {
                 if (sound.audioType == SoundType.BGM)
                 {
                     return;
                 }
+
+                sfx.clip = sound.clip;
 
                 sfx.time = sound.startTime;
 
@@ -43,17 +45,21 @@ namespace KDH.Scripts.Sounds
                 {
                     sfx.pitch = sound.basePitch; 
                 }
+
+                sfx.Play();
             }
         }
 
-        public void PlayBGM(SoundType type)
+        public void PlayBGM(SoundSO type)
         {
-            if (SoundDict.TryGetValue(type, out SoundSO sound))
+            if (SoundDict.TryGetValue(type.clip, out SoundSO sound))
             {
                 if (sound.audioType == SoundType.SFX)
                 {
                     return;
                 }
+
+                bgm.clip = sound.clip;
 
                 bgm.time = sound.startTime;
 
@@ -69,6 +75,8 @@ namespace KDH.Scripts.Sounds
                 {
                     bgm.pitch = sound.basePitch;
                 }
+
+                bgm.Play();
             }
         }
     }

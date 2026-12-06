@@ -95,6 +95,18 @@ public class MainMenuController : MonoBehaviour
         }
     }
 
+    public void ContinueGame()
+    {
+        if (Application.CanStreamedLevelBeLoaded(gameScene))
+        {
+            SceneLoadManager.Instance.ChangeScene(0.1f, 1, 0, Color.black, gameScene).Forget();
+        }
+        else
+        {
+            dialogueText.text = "시작이아되";
+        }
+    }
+
     public void OpenSettings()
     {
         menuControls.SetActive(false);

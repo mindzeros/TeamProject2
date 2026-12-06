@@ -1,5 +1,6 @@
 using KDH.Scripts.Mails;
 using KDH.Scripts.Rooms;
+using KDH.Scripts.Sounds;
 using KDH.Scripts.Stores;
 using KDH.Scripts.Surveies;
 using KDH.Scripts.Systems;
@@ -32,6 +33,7 @@ namespace KDH.Scripts
         [field: SerializeField] public WeirdEventManager WeirdEventManager { get; private set; }
         [field: SerializeField] public ResourceManager Resources { get; private set; }
         [field: SerializeField] public UIManager UIManager { get; private set; }
+        [field: SerializeField] public AudioController AudioPlayer { get; private set; }
         [field: SerializeField] public RoomViewController RoomViewController { get; private set; }
         [field: SerializeField] public Survey Survey { get; private set; }
         [field: SerializeField] public StoreUI StoreUI { get; private set; }
