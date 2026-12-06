@@ -40,6 +40,7 @@ namespace KDH.Scripts.Mails
 
         public void DestroyItems()
         {
+            bool collectedSupplies = _resourceManager.MailItemDict.Count > 0;
             for(int i = 0; i < _contentTrm.childCount; i++)
             {
                 Destroy(_contentTrm.GetChild(i).gameObject);
@@ -52,6 +53,9 @@ namespace KDH.Scripts.Mails
 
             MailBoxController.MailMainText.SetText(nullItemText);
             _resourceManager.ClearMailDict();
+            var manager = GameManager.Instance;
+            if (collectedSupplies && manager != null && manager.CurrentDay == 1)
+                manager.QueueStoryDialogue("Day01_SuppliesReceived");
         }
     }
 }

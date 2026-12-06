@@ -69,6 +69,7 @@ namespace KDH.Scripts.Surveies
             if (IsTodayFirstSurvey)
             {
                 IsTodayFirstSurvey = false;
+                _gameManager.QueueStoryDialogue($"Day{_gameManager.CurrentDay:00}_BeforeSurvey");
                 InitSurveyQuiz();
                 return;
             }
@@ -343,8 +344,12 @@ namespace KDH.Scripts.Surveies
             SurveyUI.IdkBtn.gameObject.SetActive(false);
             SurveyUI.NoBtn.gameObject.SetActive(false);
 
-            if (day04AnomalyAnswerAccepted)
-                _gameManager.TryPlayDialogue("Day04_AfterSurvey");
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+            if (skippedForDebug)
+                return;
+#endif
+            if (_gameManager.CurrentDay != 4 || day04AnomalyAnswerAccepted)
+                _gameManager.QueueStoryDialogue($"Day{_gameManager.CurrentDay:00}_AfterSurvey");
         }
 
         public void SaveData(SaveFile file) => file.gameData.warning = WarningCount;

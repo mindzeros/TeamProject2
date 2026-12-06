@@ -8,6 +8,7 @@ using KDH.Scripts.Systems.Data;
 using KDH.Scripts.WeirdEvents;
 using System;
 using System.Collections;
+using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 using Yarn.Unity;
@@ -47,7 +48,10 @@ namespace KDH.Scripts
         internal DialogueRunner DialogueRunner => dialogueRunner;
         internal OpeningTutorial OpeningTutorial { get; private set; }
         private EndingSequence endingSequence;
-        private Coroutine day04DoorDialogue;
+        private Coroutine doorDialogue;
+        private readonly Queue<(int day, string node)> pendingStoryDialogue = new();
+        private readonly HashSet<string> playedStoryDialogue = new();
+        private Coroutine storyDialogue;
         [field: SerializeField] public GameObject SisterObj { get; private set; }
 
         public event Action OnDayChanged; // <= 자는 동안 발생한 것들 여기서 발행
@@ -88,6 +92,10 @@ namespace KDH.Scripts
                 PlayOpening();
             }
             else if (CurrentDay == EndingDay)
+            {
+                PlayDayStartDialogue();
+            }
+            else if (CurrentDay > 0 && CurrentDay < DailySurveyList.Length)
             {
                 PlayDayStartDialogue();
             }
@@ -250,25 +258,56 @@ namespace KDH.Scripts
 
         private void HandleStoryNodeCompleted(string nodeName)
         {
-            if (CurrentDay == 4 && nodeName == "Day04_Start" && day04DoorDialogue == null)
-                day04DoorDialogue = StartCoroutine(PlayDay04DoorWhenViewed());
+            if ((CurrentDay != 1 && CurrentDay != 4) || nodeName != $"Day{CurrentDay:00}_Start" || doorDialogue != null)
+                return;
+
+            doorDialogue = StartCoroutine(PlayDoorDialogueWhenViewed(CurrentDay));
         }
 
-        private IEnumerator PlayDay04DoorWhenViewed()
+        private IEnumerator PlayDoorDialogueWhenViewed(int day)
         {
-            while (CurrentDay == 4)
+            while (CurrentDay == day)
             {
                 yield return null;
 
                 var room = RoomViewController.CurrentRoom;
-                if (CurrentDay == 4 && room != null && room.TryGetComponent<DoorRoom>(out _) &&
-                    TryPlayDialogue("Day04_Door"))
+                if (CurrentDay == day && room != null && room.TryGetComponent<DoorRoom>(out _) &&
+                    TryPlayDialogue($"Day{day:00}_Door"))
                 {
                     break;
                 }
             }
 
-            day04DoorDialogue = null;
+            doorDialogue = null;
+        }
+
+        internal void QueueStoryDialogue(string nodeName)
+        {
+            if (dialogueRunner == null || dialogueRunner.YarnProject?.NodeNames.Contains(nodeName) != true ||
+                !playedStoryDialogue.Add(nodeName))
+                return;
+
+            pendingStoryDialogue.Enqueue((CurrentDay, nodeName));
+            if (storyDialogue == null)
+                storyDialogue = StartCoroutine(PlayQueuedStoryDialogue());
+        }
+
+        private IEnumerator PlayQueuedStoryDialogue()
+        {
+            while (pendingStoryDialogue.Count > 0)
+            {
+                yield return null;
+                if (dialogueRunner.IsDialogueRunning)
+                    continue;
+
+                var (day, node) = pendingStoryDialogue.Dequeue();
+                if (day == CurrentDay)
+                    TryPlayDialogue(node);
+                else
+                    playedStoryDialogue.Remove(node);
+            }
+
+            storyDialogue = null;
         }
 
         private void PlayEnding(bool sisterDied)
@@ -285,6 +324,8 @@ namespace KDH.Scripts
         internal void GoToDebugDay(int day, bool? forceBadEnding = null)
         {
             CurrentDay = day;
+            pendingStoryDialogue.Clear();
+            playedStoryDialogue.Clear();
             UIManager.NextDayFadeInOutUI.SetDayLabel($"{day}일차");
             CurrentSurvey = null;
             Survey.IsDead = false;
