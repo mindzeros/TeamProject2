@@ -3,7 +3,6 @@ using KDH.Scripts.Systems;
 using KDH.Scripts.Systems.Data;
 using System;
 using System.Collections.Generic;
-using DG.Tweening;
 using Unity.Cinemachine;
 using UnityEngine;
 using Yarn.Unity;
@@ -87,10 +86,6 @@ namespace KDH.Scripts.Surveies
                 ImpulseDuration = duration,
             };
             impulse.CreateEvent(Vector3.zero, new Vector3(0.12f, 0.07f, 0f));
-
-            var app = SurveyUI.TargetApplication;
-            if (app != null && app.activeInHierarchy && app.transform is RectTransform window)
-                window.DOShakeAnchorPos(duration, new Vector2(14f, 7f), 12).SetLink(app);
         }
 
         public void ResultSurvey(List<SurveyQuizSO> surveys)
