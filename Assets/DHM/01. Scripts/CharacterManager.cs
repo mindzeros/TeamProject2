@@ -28,6 +28,8 @@ namespace DHM
         public TextMeshProUGUI sisterHungerText;
         public TextMeshProUGUI sisterThirstText;
 
+        private bool _isGameOver; // 게임오버 처리 중복 방지
+
         private void Awake()
         {
             if (Instance == null) Instance = this;
@@ -37,27 +39,33 @@ namespace DHM
         private void Start()
         {
             Player.OnDead += deadPlayerSignUI.Show;
-            Player.OnDead += () => playerSelectUI.playerIconBtns.enabled = false;
+            Player.OnDead += DisablePlayerBtn;
             Sister.OnDead += deadSisterSignUI.Show;
-            Sister.OnDead += () => sisterSelectUI.playerIconBtns.enabled = false;
-         
+            Sister.OnDead += DisableSisterBtn;
+
             DataManager.Instance.Register(this);
         }
 
         private void OnDestroy()
         {
             Player.OnDead -= deadPlayerSignUI.Show;
+            Player.OnDead -= DisablePlayerBtn;
             Sister.OnDead -= deadSisterSignUI.Show;
+            Sister.OnDead -= DisableSisterBtn;
 
-            DataManager.Instance.Unregister(this);
+            if (DataManager.Instance != null)
+                DataManager.Instance.Unregister(this);
         }
+
+        private void DisablePlayerBtn() => playerSelectUI.playerIconBtns.enabled = false;
+        private void DisableSisterBtn() => sisterSelectUI.playerIconBtns.enabled = false;
 
         public void OnClickNextDayButton()
         {
             Sister.PassDay();
-            Sister.SetDead(()=>GameManager.Instance.SisterObj.SetActive(false));
+            Sister.SetDead(() => GameManager.Instance.SisterObj.SetActive(false));
             CheckDeath(Sister);
-            
+
             Player.PassDay();
             Player.SetDead();
             CheckDeath(Player);
@@ -90,19 +98,27 @@ namespace DHM
                 survivor.OnDead?.Invoke();
             }
 
-            if (survivor.characterName == "백우빈" && survivor.currentHunger <= 0f && survivor.currentThirst <= 0)
+            if (survivor != Player || _isGameOver) return; // 주인공만 게임오버 처리
+
+            if (survivor.currentHunger <= 0f && survivor.currentThirst <= 0f)
             {
-                // TODO
-                SceneLoadManager.Instance.ChangeScene(2.0f, 1, 1 , Color.black, "GameOver", "주인공이 굶주려서 사망").Forget();
+                GameOver("주인공이 굶주려서 사망");
                 return;
             }
 
-            if (survivor.characterName == "백우빈" && KDH.Scripts.GameManager.Instance.Resources.Life <= 0)
+            if (GameManager.Instance.Resources.Life <= 0)
             {
-                SceneLoadManager.Instance.ChangeScene(2.0f, 1, 1, Color.black, "GameOver", "체력을 모두 소진해서 사망").Forget();
-                return;
+                GameOver("체력을 모두 소진해서 사망");
             }
         }
+
+        private void GameOver(string reason)
+        {
+            _isGameOver = true;
+            DataManager.Instance.ResetData(); // 파일 초기화 + 이후 저장 차단
+            SceneLoadManager.Instance.ChangeScene(2.0f, 1, 1, Color.black, "GameOver", reason).Forget();
+        }
+
         private void ApplyDeadUI(CharacterStats stats, PlayerDeadSign sign, SelectPlayer select)
         {
             if (!stats.IsDead) return;
@@ -124,6 +140,9 @@ namespace DHM
 
             ApplyDeadUI(Player, deadPlayerSignUI, playerSelectUI);
             ApplyDeadUI(Sister, deadSisterSignUI, sisterSelectUI);
+
+            if (Sister.IsDead && GameManager.Instance.SisterObj != null)
+                GameManager.Instance.SisterObj.SetActive(false);
 
             UpdateAllUI();
         }

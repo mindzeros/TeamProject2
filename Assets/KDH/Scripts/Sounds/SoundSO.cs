@@ -21,7 +21,8 @@ public enum Sound
     Siren,
     TestSFX,
     Void,
-    WaterSplash
+    WaterSplash,
+    Drop
 }
 
 public enum SoundType
