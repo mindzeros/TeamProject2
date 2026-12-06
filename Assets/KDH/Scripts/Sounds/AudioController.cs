@@ -1,28 +1,40 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
 namespace KDH.Scripts.Sounds
 {
+    [Serializable]
+    public struct SoundMapping
+    {
+        public Sound sound;
+        public SoundSO soundSO;
+    }
+
     public class AudioController : MonoBehaviour
     {
         [SerializeField] private AudioSource sfx;
         [SerializeField] private AudioSource bgm;
-        [SerializeField] private SoundListSO sounds;
+        [SerializeField] private List<SoundMapping> sounds;
 
-        private Dictionary<AudioClip, SoundSO> _soundDict = new();
-        public IReadOnlyDictionary<AudioClip, SoundSO> SoundDict => _soundDict;
+        private Dictionary<Sound, SoundSO> _soundDict = new();
+        public IReadOnlyDictionary<Sound, SoundSO> SoundDict => _soundDict;
 
         private void Awake()
         {
-            foreach (var sound in sounds.list)
+            foreach (var mapping in sounds)
             {
-                _soundDict.TryAdd(sound.clip, sound);
+                // null 체크 추가 및 enum을 키로 등록
+                if (mapping.soundSO != null)
+                {
+                    _soundDict.TryAdd(mapping.sound, mapping.soundSO);
+                }
             }
         }
 
-        public void PlaySFX(SoundSO type)
+        public void PlaySFX(Sound type)
         {
-            if (SoundDict.TryGetValue(type.clip, out SoundSO sound))
+            if (SoundDict.TryGetValue(type, out SoundSO sound))
             {
                 if (sound.audioType == SoundType.BGM)
                 {
@@ -50,9 +62,9 @@ namespace KDH.Scripts.Sounds
             }
         }
 
-        public void PlayBGM(SoundSO type)
+        public void PlayBGM(Sound type)
         {
-            if (SoundDict.TryGetValue(type.clip, out SoundSO sound))
+            if (SoundDict.TryGetValue(type, out SoundSO sound))
             {
                 if (sound.audioType == SoundType.SFX)
                 {

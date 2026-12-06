@@ -1,12 +1,10 @@
-﻿using KDH.Scripts.Sounds;
-using System.Collections;
+﻿using System.Collections;
 using UnityEngine;
 
 namespace KDH.Scripts.Rooms
 {
     internal class CurtainRoom : Room
     {
-        [SerializeField] private SoundSO activeSound;
         [SerializeField] private RoomViewController roomController;
         [SerializeField] private RoomAnimationController animController;
         private readonly int _hashOpenCurtain = Animator.StringToHash("Open");
@@ -65,7 +63,7 @@ namespace KDH.Scripts.Rooms
                 roomController.Arrows.SetActive(false);
 
                 animController.AnimationBooler(_hashOpened, _openState);
-                GameManager.Instance.AudioPlayer.PlaySFX(activeSound);
+                GameManager.Instance.AudioPlayer.PlaySFX(Sound.Curtain);
 
                 if (_openState)
                 {

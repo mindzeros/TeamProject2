@@ -1,4 +1,29 @@
 using UnityEngine;
+
+public enum Sound
+{
+    AppleEat,
+    Blanket,
+    Curtain,
+    DarkSFX,
+    Drink,
+    Eat,
+    ErrorSound,
+    Flash,
+    JumpScare,
+    Laughter,
+    Laughter1,
+    ManScream,
+    MouseClick,
+    Nature,
+    SadSFX,
+    Scream,
+    Siren,
+    TestSFX,
+    Void,
+    WaterSplash
+}
+
 public enum SoundType
 {
     SFX, BGM
@@ -9,7 +34,6 @@ namespace KDH.Scripts.Sounds
     [CreateAssetMenu(fileName = "SoundData", menuName = "SO/KDH/SoundData")]
     public class SoundSO : ScriptableObject
     {
-
         public SoundType audioType;
         public AudioClip clip;
         public bool loop;
