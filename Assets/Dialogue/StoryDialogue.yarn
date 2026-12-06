@@ -242,7 +242,7 @@ title: Day03_AfterSurvey
 
 title: Day04_Start
 ---
-// 화면 암전 상태에서 시작
+<<cutscene_background black>>
 백하연: …빠… 오빠…! #portrait:basic
 조금만 더 자고싶었지만, 하연이가 다급하게 나를 깨우는 소리로 인해 일어나버렸다.
 나: 왜, 무슨 일이야?
