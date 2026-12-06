@@ -24,7 +24,6 @@ namespace KDH.Scripts.Sounds
         {
             foreach (var mapping in sounds)
             {
-                // null 체크 추가 및 enum을 키로 등록
                 if (mapping.soundSO != null)
                 {
                     _soundDict.TryAdd(mapping.sound, mapping.soundSO);

@@ -43,13 +43,14 @@ public class CharacterStats : MonoBehaviour
         currentThirst = Mathf.Max(0f, currentThirst);
     }
 
-    public void SetDead()
+    public void SetDead(Action action = null)
     {
         if (_isZeroThirst && _isZeroHunger)
         {
             IsDead = true;
 #if UNITY_EDITOR
             Debug.Log(characterName + "»ç¸Á");
+            action?.Invoke();
 #endif
         }
     }

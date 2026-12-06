@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 823f498ae9e36554a8d9370f7549e28b, type: 3}
   m_Name: Void
   m_EditorClassIdentifier: Assembly-CSharp::KDH.Scripts.Sounds.SoundSO
-  audioType: 0
+  audioType: 1
   clip: {fileID: 8300000, guid: 5d000a0a6a07ae84898c1308337ecd81, type: 3}
   loop: 0
   randomizePitch: 0
   startTime: 1
   randomizePitchRange: 0.1
-  volume: 1
+  volume: 0.1
   basePitch: 1

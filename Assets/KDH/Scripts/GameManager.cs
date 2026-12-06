@@ -47,6 +47,7 @@ namespace KDH.Scripts
         internal OpeningTutorial OpeningTutorial { get; private set; }
         private EndingSequence endingSequence;
         private Coroutine day04DoorDialogue;
+        [field: SerializeField] public GameObject SisterObj { get; private set; }
 
         public event Action OnDayChanged; // <= 자는 동안 발생한 것들 여기서 발행
 

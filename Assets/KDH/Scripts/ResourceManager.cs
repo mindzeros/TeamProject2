@@ -103,6 +103,11 @@ namespace KDH.Scripts
                 _itemDict.Remove(item);
             }
 
+            if (item.itemType == ItemType.Food)
+                GameManager.Instance.AudioPlayer.PlaySFX(Sound.Eat);
+            else if (item.itemType == ItemType.Drink)
+                GameManager.Instance.AudioPlayer.PlaySFX(Sound.Drink);
+
             OnItemAmountChanged?.Invoke();
         }
 

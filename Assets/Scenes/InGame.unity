@@ -17317,7 +17317,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9c13f192462b6c94eadd81af4e137c1c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KDH.Scripts.Rooms.CurtainRoom
-  activeSound: {fileID: 11400000, guid: 51e720d28dc15ca45832639bd875465d, type: 2}
   roomController: {fileID: 421307254}
   animController: {fileID: 1520787084}
 --- !u!1 &1094673224
@@ -20304,6 +20303,56 @@ MonoBehaviour:
   m_Spacing: {x: 15, y: 15}
   m_Constraint: 0
   m_ConstraintCount: 2
+--- !u!1 &1265789344
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1265789345}
+  - component: {fileID: 1265789346}
+  m_Layer: 0
+  m_Name: BGM Player
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1265789345
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1265789344}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2143333624}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1265789346
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1265789344}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc2a335ed39a9b844abbebc9d682dd6c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BGMPlayer
+  bgmSource: {fileID: 374408323}
+  bgms:
+  - {fileID: 11400000, guid: 27c149a394938984fa037ea0c16df907, type: 2}
+  minWaitTime: 180
+  playRangeTime: 360
+  playOnStart: 1
 --- !u!1 &1267018689
 GameObject:
   m_ObjectHideFlags: 0
@@ -30603,6 +30652,7 @@ MonoBehaviour:
   <DeathSequence>k__BackingField: {fileID: 152567534}
   dialogueRunner: {fileID: 103654280}
   openingRoom: {fileID: 1753062323}
+  <SisterObj>k__BackingField: {fileID: 1737982893}
 --- !u!4 &1894248269
 Transform:
   m_ObjectHideFlags: 0
@@ -35159,6 +35209,7 @@ Transform:
   m_Children:
   - {fileID: 421538797}
   - {fileID: 374408322}
+  - {fileID: 1265789345}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &825512973666674625

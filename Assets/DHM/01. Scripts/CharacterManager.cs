@@ -1,4 +1,5 @@
 using Cysharp.Threading.Tasks;
+using KDH.Scripts;
 using KDH.Scripts.Players;
 using KDH.Scripts.Systems;
 using KDH.Scripts.Systems.Data;
@@ -54,7 +55,7 @@ namespace DHM
         public void OnClickNextDayButton()
         {
             Sister.PassDay();
-            Sister.SetDead();
+            Sister.SetDead(()=>GameManager.Instance.SisterObj.SetActive(false));
             CheckDeath(Sister);
             
             Player.PassDay();

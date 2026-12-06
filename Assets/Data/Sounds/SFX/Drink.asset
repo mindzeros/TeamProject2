@@ -15,8 +15,8 @@ MonoBehaviour:
   audioType: 0
   clip: {fileID: 8300000, guid: 7842e74fc927981448941274f7cbc909, type: 3}
   loop: 0
-  randomizePitch: 0
+  randomizePitch: 1
   startTime: 0
-  randomizePitchRange: 0.1
-  volume: 1
+  randomizePitchRange: 0.9
+  volume: 0.5
   basePitch: 1
