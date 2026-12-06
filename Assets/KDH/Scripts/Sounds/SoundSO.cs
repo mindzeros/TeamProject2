@@ -22,7 +22,9 @@ public enum Sound
     TestSFX,
     Void,
     WaterSplash,
-    Drop
+    Drop,
+    GirlCrySound,
+    WowGoodSound
 }
 
 public enum SoundType

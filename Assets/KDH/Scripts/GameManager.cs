@@ -38,6 +38,7 @@ namespace KDH.Scripts
         [field: SerializeField] public Survey Survey { get; private set; }
         [field: SerializeField] public StoreUI StoreUI { get; private set; }
         [field: SerializeField] public Mail MailObj { get; private set; }
+        [field: SerializeField] public NoticeUI NoticeUI { get; private set; }
         [field: SerializeField] public DeathSequence DeathSequence { get; private set; }
 
         [SerializeField] private DialogueRunner dialogueRunner;
@@ -90,12 +91,8 @@ namespace KDH.Scripts
             {
                 PlayDayStartDialogue();
             }
-            else if (CurrentDay > 0 && CurrentDay < DailySurveyList.Length)
-            {
-                var anomaly = DailySurveyList[CurrentDay].weridEvent;
-                WeirdEventManager.HasWeirdEvent = anomaly != null;
-                WeirdEventManager.ReplaceAndStartEvent(anomaly);
-            }
+
+            NoticeUI.ActiveTrueNotebook();
         }
 
         private void PlayOpening()
@@ -159,6 +156,7 @@ namespace KDH.Scripts
                 Survey.InitSurveyQuiz();
             }
 
+            NoticeUI.ActiveTrueNotebook();
             DHM_gameManager.OnClickNextDayButton();
 
             UIManager.NextDayFadeInOutUI.Fade(1f, 1f, 1.25f, $"{CurrentDay}일차", () =>
@@ -186,9 +184,6 @@ namespace KDH.Scripts
             }, onFadeComplete: PlayDayStartDialogue);
 
             OnDayChanged?.Invoke();
-
-            if (!Survey.IsDead) // 죽었으면 초기화된 세이브 유지
-                DataManager.Instance.SaveAllData();
         }
 
         private void SoundEvent()
@@ -203,10 +198,11 @@ namespace KDH.Scripts
 
         private void ResetAndInvokeWeirdEvent()
         {
-            if (CurrentDay == 14 && !DHM_gameManager.Sister.IsDead) // 마지막날 여동생이 살아있으면 무조권 발생
+            if (CurrentDay == 14 && !DHM_gameManager.Sister.IsDead)
             {
                 WeirdEventManager.HasWeirdEvent = true;
                 WeirdEventManager.ReplaceAndStartEvent(DailySurveyList[CurrentDay].weridEvent);
+                SaveIfAlive();
                 return;
             }
 
@@ -237,6 +233,7 @@ namespace KDH.Scripts
             }
 
             Survey.ResetNormalRewardResult();
+            SaveIfAlive();
         }
 
         private void PlayDayStartDialogue()
@@ -331,6 +328,11 @@ namespace KDH.Scripts
             return true;
         }
 
+        private void SaveIfAlive()
+        {
+            if (!Survey.IsDead)
+                DataManager.Instance.SaveAllData();
+        }
 
         public void SaveData(SaveFile file)
         {
@@ -341,13 +343,9 @@ namespace KDH.Scripts
         public void LoadData(SaveFile file)
         {
             CurrentDay = file.gameData.currentDay;
-            Survey.WarningCount = file.gameData.warning;
-
-            if (CurrentDay < EndingDay)
-            {
-                Survey.ResetTodaySurvey();
-                Survey.InitSurveyQuiz();
-            }
+            Survey.ResetTodaySurvey();
+            Survey.InitSurveyQuiz();
+            WeirdEventManager.RestoreEvent();
         }
     }
 }

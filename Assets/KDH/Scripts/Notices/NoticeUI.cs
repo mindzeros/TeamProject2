@@ -13,6 +13,7 @@ public class NoticeUI : MonoBehaviour, IApplicable
 
     public GameObject GameObject => gameObject;
     [SerializeField] private ApplicationController _applicationController;
+    [SerializeField] private GameObject notebookApp;
     [SerializeField] private PopUpUIMotion popUIMotionUIMotion;
     [SerializeField] private Button _onBtnInSurvey;
     [SerializeField] private Button _activeButton;
@@ -50,6 +51,14 @@ public class NoticeUI : MonoBehaviour, IApplicable
         _onBtnInSurvey.onClick.RemoveAllListeners();
         _activeButton.onClick.RemoveAllListeners();
         _closeButton.onClick.RemoveAllListeners();
+    }
+
+    public void ActiveTrueNotebook()
+    {
+        if (GameManager.Instance.CurrentDay >= 5)
+        {
+            notebookApp.SetActive(true);
+        }
     }
 
     private void ActiveTrue() // 킬 때는 다 키는데 이미 어플이 켜져있으면 그냥 순서 바꾸기만

@@ -13,6 +13,7 @@ namespace KDH.Scripts.Systems.Data
         public PlayerData PlayerData => _file.playerData;
         public GameData GameData => _file.gameData;
         public ItemData ItemData => _file.itemData;
+        public WeirdEventData WeirdEventData => _file.weirdEventData;
 
         public bool BlockSave { get; private set; }
 

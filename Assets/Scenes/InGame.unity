@@ -2779,6 +2779,10 @@ MonoBehaviour:
     soundSO: {fileID: 11400000, guid: 099d53b2eab751642b66eaf8a58727b9, type: 2}
   - sound: 20
     soundSO: {fileID: 11400000, guid: 197a1ff551a748b42a690863bd18e6a0, type: 2}
+  - sound: 21
+    soundSO: {fileID: 11400000, guid: 7bdfc2a7869404145ac9996564a7c3eb, type: 2}
+  - sound: 22
+    soundSO: {fileID: 11400000, guid: 4c664657cc0e6644aaf1b10d93eecb0e, type: 2}
 --- !u!4 &153300187
 Transform:
   m_ObjectHideFlags: 0
@@ -9097,7 +9101,7 @@ MonoBehaviour:
     \uBC1C\uACAC\uB41C \uC190\uC0C1\uB41C \uB370\uC774\uD130\uB4E4\uC744 \uD1A0\uB300\uB85C\n\uADC0\uD558\uAED8\uC11C
     \uC54C\uACE0 \uACC4\uC154\uC57C \uD560 \uAC83\uB4E4\uC744 \uC54C\uB824\uB4DC\uB9AC\uACA0\uC2B5\uB2C8\uB2E4.\n\n1.\uC800\uD76C
     \uC18C\uC0AC\uC774\uC5B4\uD2F0\uB294 \uADC0\uD558\uC758 \uAC1C\uC778\uC815\uBCF4\uB97C
-    \uC9C1\uC811\uC801\uC73C\uB85C \uBB3B\uC9C0 \uC54As\uC2B5\uB2C8\uB2E4.\n2. \uC800\uD76C
+    \uC9C1\uC811\uC801\uC73C\uB85C \uBB3B\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4.\n2. \uC800\uD76C
     \uC18C\uC0AC\uC774\uC5B4\uD2F0\uB294 \uADC0\uD558\uC758 \uAC70\uC8FC\uC9C0\uC5D0
     \uC9C1,\uAC04\uC811\uC801\uC73C\uB85C \uB4E4\uC5B4\uAC00\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4.\n3.
     \uC800\uD76C \uC18C\uC0AC\uC774\uC5B4\uD2F0\uB294 \uADC0\uD558\uC758 \uAC70\uC8FC\uC9C0
@@ -17741,6 +17745,7 @@ MonoBehaviour:
   <TargetApplication>k__BackingField: {fileID: 742066133}
   <WorkApp>k__BackingField: {fileID: 1212267331}
   _applicationController: {fileID: 2109897992}
+  notebookApp: {fileID: 2063015754}
   popUIMotionUIMotion: {fileID: 1509768174}
   _onBtnInSurvey: {fileID: 444231032}
   _activeButton: {fileID: 1212267333}
@@ -30740,6 +30745,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: c56afc8804858ad45855a9f5ba6bb56f, type: 2}
   - {fileID: 11400000, guid: bdd499adbbf674b448a65c5f8e3296a5, type: 2}
   - {fileID: 11400000, guid: ab6f702622a364841a64fd45335df06a, type: 2}
+  - {fileID: 11400000, guid: 6643968511c245c47b67793cb1b9c8b2, type: 2}
   <DHM_gameManager>k__BackingField: {fileID: 444534509}
   <WeirdEventManager>k__BackingField: {fileID: 1399133826}
   <Resources>k__BackingField: {fileID: 787576293}
@@ -30749,6 +30755,7 @@ MonoBehaviour:
   <Survey>k__BackingField: {fileID: 1807065020}
   <StoreUI>k__BackingField: {fileID: 841576941}
   <MailObj>k__BackingField: {fileID: 23764872}
+  <NoticeUI>k__BackingField: {fileID: 1099038683}
   <DeathSequence>k__BackingField: {fileID: 152567534}
   dialogueRunner: {fileID: 103654280}
   openingRoom: {fileID: 1753062323}
@@ -34030,7 +34037,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2063015755
 RectTransform:
   m_ObjectHideFlags: 0

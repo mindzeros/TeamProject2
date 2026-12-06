@@ -57,6 +57,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 400813627a57a9047863b0521c97cbee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::JumpScareFeedback
+  sound: 8
+  firstDelay: 0.5
 --- !u!1 &3112808422202558802
 GameObject:
   m_ObjectHideFlags: 0

@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 5089294431453319072}
   - component: {fileID: 3456762193495619659}
   - component: {fileID: 785006089697774604}
+  - component: {fileID: 6988267443318939488}
   - component: {fileID: 5829073159431606399}
   m_Layer: 0
   m_Name: Feedback Player
@@ -60,6 +61,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::KDH.Scripts.CoreLibs.ImpulseFeedback
   impulser: {fileID: 5829073159431606399}
   delayTime: 0.05
+--- !u!114 &6988267443318939488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 659205672385046655}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 400813627a57a9047863b0521c97cbee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JumpScareFeedback
+  sound: 21
+  firstDelay: 0.5
 --- !u!114 &5829073159431606399
 MonoBehaviour:
   m_ObjectHideFlags: 0

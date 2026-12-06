@@ -1,8 +1,10 @@
-﻿using UnityEngine;
+﻿using KDH.Scripts.Systems;
+using KDH.Scripts.Systems.Data;
+using UnityEngine;
 
 namespace KDH.Scripts.WeirdEvents
 {
-    public class WeirdEventManager : MonoBehaviour
+    public class WeirdEventManager : MonoBehaviour, ISaveable
     {
         public AbstractWeirdEvent AbstractWeirdEvent { get; private set; }
 
@@ -10,22 +12,29 @@ namespace KDH.Scripts.WeirdEvents
 
         public bool HasWeirdEvent { get; set; }
 
+        private bool _savedHasEvent; // 불러온 저장값
+
+        private void Start()
+        {
+            DataManager.Instance.Register(this);
+        }
+
+        private void OnDestroy()
+        {
+            if (DataManager.Instance != null)
+                DataManager.Instance.Unregister(this);
+        }
+
         private void StartEvents()
         {
-            if (AbstractWeirdEvent == null)
-            {
-                return;
-            }
+            if (AbstractWeirdEvent == null) return;
 
             AbstractWeirdEvent.OnStartEvent();
         }
 
         public void EndEvents()
         {
-            if (AbstractWeirdEvent == null)
-            {
-                return;
-            }
+            if (AbstractWeirdEvent == null) return;
 
             var currentWeirdEvent = AbstractWeirdEvent;
             AbstractWeirdEvent = null;
@@ -38,25 +47,37 @@ namespace KDH.Scripts.WeirdEvents
         {
             EndEvents();
 
-            if (AbstractWeirdEvent != null) // 2차 방어선
-            {
-                Destroy(AbstractWeirdEvent.gameObject);
-            }
-
             if (prefab == null)
             {
-                AbstractWeirdEvent = null; // 없을 때는 하지말기 (초반에는 없음)
+                AbstractWeirdEvent = null;
                 return;
             }
 
             GameObject instance = Instantiate(prefab, WeirdEventSpawner);
             AbstractWeirdEvent = instance.GetComponent<AbstractWeirdEvent>();
 
-#if UNITY_EDITOR
-            Debug.Log("설문 이름:" + AbstractWeirdEvent);
-#endif
-
             StartEvents();
+        }
+        public void RestoreEvent()
+        {
+            bool has = DataManager.Instance.WeirdEventData.HasWeirdEvent;
+            var gm = GameManager.Instance;
+
+            GameObject prefab = (has && gm.CurrentDay < gm.DailySurveyList.Length)
+                ? gm.DailySurveyList[gm.CurrentDay].weridEvent
+                : null;
+
+            HasWeirdEvent = has && prefab != null;
+            if (HasWeirdEvent)
+                ReplaceAndStartEvent(prefab);
+        }
+
+        public void SaveData(SaveFile file) => file.weirdEventData.HasWeirdEvent = HasWeirdEvent;
+
+        public void LoadData(SaveFile file)
+        {
+            _savedHasEvent = file.weirdEventData.HasWeirdEvent;
+            HasWeirdEvent = _savedHasEvent;
         }
     }
 }
