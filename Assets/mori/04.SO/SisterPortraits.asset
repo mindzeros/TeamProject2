@@ -14,6 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterPortraits
   speakerName: "\uBC31\uD558\uC5F0"
   expressions:
+  - key: basic
+    sprite: {fileID: -2935846804084577621, guid: ab9e138046bd7ed4aa27f54de0d663d5, type: 3}
+  - key: angry
+    sprite: {fileID: -9082789242079819192, guid: f0613466aea4ad24590b6b786021f23f, type: 3}
+  - key: unamused
+    sprite: {fileID: 8574978888773026128, guid: e68d96b75d4cb424a8bdef3048acd3e2, type: 3}
+  - key: smile
+    sprite: {fileID: 8580352971482666360, guid: a6351f1ee641fb64ba17a92b2e191f0a, type: 3}
   - key: blank
     sprite: {fileID: -2720922381176439266, guid: 76d47e39d0d0dd142a3c542663abc023, type: 3}
   - key: dissatisfied

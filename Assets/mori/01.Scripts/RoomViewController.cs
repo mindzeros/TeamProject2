@@ -9,7 +9,9 @@ public class RoomViewController : MonoBehaviour
     
     private int currentIndex = 0;
     public bool IsMoveable { get; private set; } = true;
+    internal bool NotebookBlocksMovement { private get; set; }
     public GameObject CurrentRoom => rooms.Count > 0 ? rooms[currentIndex] : null;
+    private bool CanMove => IsMoveable && !NotebookBlocksMovement && rooms.Count > 1;
 
     private void Start()
     {
@@ -17,14 +19,16 @@ public class RoomViewController : MonoBehaviour
         {
             rooms[i].SetActive(i == currentIndex);
         }
-        Arrows.SetActive(IsMoveable && rooms.Count > 1);
+        RefreshArrows();
     }
 
     public void SetMoveable(bool isMoveable)
     {
         this.IsMoveable = isMoveable;
-        Arrows.SetActive(isMoveable && rooms.Count > 1);
+        RefreshArrows();
     }
+
+    internal void RefreshArrows() => Arrows.SetActive(CanMove);
 
     public void ShowRoom(GameObject room)
     {
@@ -38,7 +42,7 @@ public class RoomViewController : MonoBehaviour
     
     private void Move(int direction)
     {
-        if (!IsMoveable || rooms.Count < 2) return;
+        if (!CanMove) return;
 
         int nextIndex = (currentIndex + direction + rooms.Count) % rooms.Count;
         ShowRoom(nextIndex);

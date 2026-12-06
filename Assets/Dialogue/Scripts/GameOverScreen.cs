@@ -7,7 +7,7 @@ public sealed class GameOverScreen : MonoBehaviour
 
     private void Start()
     {
-        string cause = DeathSequence.LastDeathCause;
+        string cause = DeathSequence.ConsumeDeathCause();
         deathCauseText.text = string.IsNullOrWhiteSpace(cause) ? "" : $"사망 원인: {cause}";
     }
 }

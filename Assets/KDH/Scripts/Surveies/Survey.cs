@@ -2,12 +2,17 @@ using KDH.Scripts.Rooms;
 using KDH.Scripts.Systems.Data;
 using System;
 using System.Collections.Generic;
+using DG.Tweening;
+using Unity.Cinemachine;
 using UnityEngine;
+using Yarn.Unity;
 
 namespace KDH.Scripts.Surveies
 {
     public class Survey : MonoBehaviour
     {
+        private const string SurveyInterruptionShakeCommand = "shake_survey_interruption";
+
         [field: SerializeField] public SurveyUI SurveyUI { get; private set; }
         [field: SerializeField] public Room[] Rooms { get; private set; }
         [field: SerializeField] public Transform ExceptionSurveySpawnTrm { get; private set; }
@@ -19,6 +24,7 @@ namespace KDH.Scripts.Surveies
         public event Action OnSurveyCompleted;
         [field: SerializeField] public int WarningCount { get; private set; } = 0;
         public bool IsDead { get; set; }
+        internal bool DiedFromAnomaly { get; private set; }
         public bool IsTodayFirstSurvey { get; set; }
 
         private readonly List<NormalAnswer> _normalAnswers = new();
@@ -27,28 +33,64 @@ namespace KDH.Scripts.Surveies
 
         private int _currentSurveyIndex;
         private bool _myAnswer;
+        private bool day04InterruptionPlayed;
+        private bool day04AnomalyAnswerAccepted;
+
+        private bool IsDay04AnomalyQuestion =>
+            _gameManager.CurrentDay == 4 && !IsTodayFirstSurvey && !HasCompletedSurvey &&
+            _currentSurveyIndex == _gameManager.TodaySurveies.list.Count &&
+            _gameManager.CurrentSurvey?.weirdQuiz == true;
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
         private bool skippedForDebug;
 #endif
 
         private void Start()
         {
-            SurveyUI.YesBtn.onClick.AddListener(InitSurveyQuiz);
-            SurveyUI.IdkBtn.onClick.AddListener(InitSurveyQuiz);
-            SurveyUI.NoBtn.onClick.AddListener(InitSurveyQuiz);
+            SurveyUI.YesBtn.onClick.AddListener(AdvanceAfterAnswer);
+            SurveyUI.IdkBtn.onClick.AddListener(AdvanceAfterAnswer);
+            SurveyUI.NoBtn.onClick.AddListener(AdvanceAfterAnswer);
+            if (_gameManager.DialogueRunner != null)
+                _gameManager.DialogueRunner.AddCommandHandler(SurveyInterruptionShakeCommand, ShakeSurveyInterruption);
 
             InitSurveyQuiz();
         }
 
         private void OnDestroy()
         {
-            SurveyUI.YesBtn.onClick.RemoveAllListeners();
-            SurveyUI.IdkBtn.onClick.RemoveAllListeners();
-            SurveyUI.NoBtn.onClick.RemoveAllListeners();
+            SurveyUI.YesBtn.onClick.RemoveListener(AdvanceAfterAnswer);
+            SurveyUI.IdkBtn.onClick.RemoveListener(AdvanceAfterAnswer);
+            SurveyUI.NoBtn.onClick.RemoveListener(AdvanceAfterAnswer);
+            if (_gameManager.DialogueRunner != null)
+                _gameManager.DialogueRunner.RemoveCommandHandler(SurveyInterruptionShakeCommand);
+        }
+
+        private void AdvanceAfterAnswer()
+        {
+            if (IsDay04AnomalyQuestion && !day04AnomalyAnswerAccepted)
+                return;
+
+            InitSurveyQuiz();
+        }
+
+        private void ShakeSurveyInterruption()
+        {
+            const float duration = 0.35f;
+            var impulse = new CinemachineImpulseDefinition
+            {
+                ImpulseShape = CinemachineImpulseDefinition.ImpulseShapes.Bump,
+                ImpulseType = CinemachineImpulseDefinition.ImpulseTypes.Uniform,
+                ImpulseDuration = duration,
+            };
+            impulse.CreateEvent(Vector3.zero, new Vector3(0.12f, 0.07f, 0f));
+
+            var app = SurveyUI.TargetApplication;
+            if (app != null && app.activeInHierarchy && app.transform is RectTransform window)
+                window.DOShakeAnchorPos(duration, new Vector2(14f, 7f), 12).SetLink(app);
         }
 
         public void ResultSurvey(List<SurveyQuizSO> surveys)
         {
+            DiedFromAnomaly = false;
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
             if (skippedForDebug)
                 return;
@@ -132,6 +174,7 @@ namespace KDH.Scripts.Surveies
                 Debug.Log("없다고 헀는데 있음");
 # endif
                 IsDead = true;
+                DiedFromAnomaly = true;
                 DataManager.Instance.ResetData();
                 GameManager.Instance.UIManager.HealthText.ChangeHealthText(0);
             }
@@ -149,7 +192,7 @@ namespace KDH.Scripts.Surveies
 
         public void GetNormalSuveyResult(NormalSurveyTypeHandler type)
         {
-            if (IsTodayFirstSurvey)
+            if (IsTodayFirstSurvey || IsDay04AnomalyQuestion)
             {
                 return;
             }
@@ -167,8 +210,23 @@ namespace KDH.Scripts.Surveies
         public void GetWeridSurveyResult(bool value)
         {
             SurveyQuizSO currentSurvey = _gameManager.CurrentSurvey;
-            if (currentSurvey == null || !currentSurvey.weirdQuiz)
+            if (HasCompletedSurvey || currentSurvey == null || !currentSurvey.weirdQuiz)
                 return;
+
+            if (IsDay04AnomalyQuestion)
+            {
+                if (_gameManager.DialogueRunner != null && _gameManager.DialogueRunner.IsDialogueRunning)
+                    return;
+
+                if (!day04InterruptionPlayed)
+                {
+                    day04InterruptionPlayed = true;
+                    if (_gameManager.TryPlayDialogue("Day04_SurveyInterrupted"))
+                        return;
+                }
+
+                day04AnomalyAnswerAccepted = true;
+            }
 
             _myAnswer = value;
         }
@@ -209,6 +267,8 @@ namespace KDH.Scripts.Surveies
             skippedForDebug = false;
 #endif
             HasCompletedSurvey = false;
+            day04InterruptionPlayed = false;
+            day04AnomalyAnswerAccepted = false;
             _currentSurveyIndex = 0;
             CompletedSurveyCount = 0;
             IsTodayFirstSurvey = true;
@@ -276,12 +336,18 @@ namespace KDH.Scripts.Surveies
 
         private void CompleteSurvey()
         {
+            if (HasCompletedSurvey)
+                return;
+
             HasCompletedSurvey = true;
             noticeBtn.SetActive(false);
             SurveyUI.QuizText.SetText("모든 설문을 조사함");
             SurveyUI.YesBtn.gameObject.SetActive(false);
             SurveyUI.IdkBtn.gameObject.SetActive(false);
             SurveyUI.NoBtn.gameObject.SetActive(false);
+
+            if (day04AnomalyAnswerAccepted)
+                _gameManager.TryPlayDialogue("Day04_AfterSurvey");
         }
     }
 }

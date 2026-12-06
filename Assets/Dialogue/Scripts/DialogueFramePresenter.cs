@@ -14,6 +14,8 @@ public sealed class DialogueFramePresenter : DialoguePresenterBase
 
     [SerializeField] private LinePresenter linePresenter;
     [SerializeField] private TMP_Text cutsceneTextTemplate;
+    [SerializeField] private OptionsPresenter regularOptionsPresenter;
+    [SerializeField] private OptionsPresenter cutsceneOptionsPresenter;
 
     private TMP_Text regularText;
     private TMP_Text regularCharacterNameText;
@@ -25,9 +27,13 @@ public sealed class DialogueFramePresenter : DialoguePresenterBase
     private CanvasGroup cutsceneTextGroup;
     private RectTransform cutscenePanel;
     private Vector2 cutscenePanelPosition;
+    private RectTransform shakingArt;
+    private Vector2 shakingArtPosition;
     private Tween cutsceneShake;
     private bool dialogueActive;
     private bool usingCutsceneStyle;
+
+    internal UnityEngine.UI.Image CutsceneArt { private get; set; }
 
     private void Awake()
     {
@@ -92,11 +98,14 @@ public sealed class DialogueFramePresenter : DialoguePresenterBase
         frame.SetActive(dialogueActive && !useCutsceneStyle);
     }
 
-    public override YarnTask OnDialogueStartedAsync()
+    public override async YarnTask OnDialogueStartedAsync()
     {
         dialogueActive = true;
         frame.SetActive(!usingCutsceneStyle);
-        return YarnTask.CompletedTask;
+        if (regularOptionsPresenter != null)
+            await regularOptionsPresenter.OnDialogueStartedAsync();
+        if (cutsceneOptionsPresenter != null)
+            await cutsceneOptionsPresenter.OnDialogueStartedAsync();
     }
 
     public override YarnTask RunLineAsync(LocalizedLine line, LineCancellationToken token)
@@ -106,25 +115,54 @@ public sealed class DialogueFramePresenter : DialoguePresenterBase
         if (usingCutsceneStyle && System.Array.IndexOf(line.Metadata, "ending_shake") >= 0)
         {
             StopCutsceneShake();
-            cutsceneShake = cutscenePanel.DOShakeAnchorPos(0.45f, new Vector2(18f, 9f), 16)
+            var strength = new Vector2(18f, 9f);
+            var shake = DOTween.Sequence()
                 .SetUpdate(true)
-                .SetLink(cutscenePanel.gameObject);
+                .SetLink(cutscenePanel.gameObject)
+                .Join(cutscenePanel.DOShakeAnchorPos(0.45f, strength, 16));
+            if (CutsceneArt != null && CutsceneArt.enabled)
+            {
+                shakingArt = CutsceneArt.rectTransform;
+                shakingArtPosition = shakingArt.anchoredPosition;
+                shake.Join(shakingArt.DOShakeAnchorPos(0.45f, strength, 16));
+            }
+            cutsceneShake = shake;
         }
-        return YarnTask.CompletedTask;
+        return regularOptionsPresenter != null ? regularOptionsPresenter.RunLineAsync(line, token) : YarnTask.CompletedTask;
     }
 
     public override async YarnTask<DialogueOption> RunOptionsAsync(
         DialogueOption[] dialogueOptions, LineCancellationToken token)
     {
         continueArea.SetActive(false);
+        if (usingCutsceneStyle)
+        {
+            // The typewriter hides the line's characters when the player advances to the choices.
+            cutsceneText.maxVisibleCharacters = int.MaxValue;
+            cutsceneTextGroup.alpha = 1f;
+            return cutsceneOptionsPresenter != null
+                ? await cutsceneOptionsPresenter.RunOptionsAsync(dialogueOptions, token)
+                : null;
+        }
+
+        if (regularOptionsPresenter == null)
+        {
+            await Effects.FadeAlphaAsync(lastLineText, 0f, 1f, lastLineFadeDuration, token.HurryUpToken);
+            return null;
+        }
+
+        var selection = regularOptionsPresenter.RunOptionsAsync(dialogueOptions, token);
         await Effects.FadeAlphaAsync(lastLineText, 0f, 1f, lastLineFadeDuration, token.HurryUpToken);
-        return null;
+        return await selection;
     }
 
-    public override YarnTask OnDialogueCompleteAsync()
+    public override async YarnTask OnDialogueCompleteAsync()
     {
         HideFrame();
-        return YarnTask.CompletedTask;
+        if (regularOptionsPresenter != null)
+            await regularOptionsPresenter.OnDialogueCompleteAsync();
+        if (cutsceneOptionsPresenter != null)
+            await cutsceneOptionsPresenter.OnDialogueCompleteAsync();
     }
 
     private void StopCutsceneShake()
@@ -135,6 +173,11 @@ public sealed class DialogueFramePresenter : DialoguePresenterBase
         cutsceneShake.Kill();
         cutsceneShake = null;
         cutscenePanel.anchoredPosition = cutscenePanelPosition;
+        if (shakingArt != null)
+        {
+            shakingArt.anchoredPosition = shakingArtPosition;
+            shakingArt = null;
+        }
     }
 
     private void HideFrame()
@@ -144,5 +187,7 @@ public sealed class DialogueFramePresenter : DialoguePresenterBase
         frame.SetActive(false);
         continueArea.SetActive(false);
         lastLineText.alpha = 0f;
+        if (cutsceneTextGroup != null)
+            cutsceneTextGroup.alpha = 0f;
     }
 }

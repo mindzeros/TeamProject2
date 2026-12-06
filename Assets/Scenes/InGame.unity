@@ -1513,6 +1513,8 @@ MonoBehaviour:
   lastLineFadeDuration: 0.25
   linePresenter: {fileID: 1095061856}
   cutsceneTextTemplate: {fileID: 4799838484973716886, guid: c13886c121e856e4181bf151ed7ee687, type: 3}
+  regularOptionsPresenter: {fileID: 618139296}
+  cutsceneOptionsPresenter: {fileID: 1967195112}
 --- !u!114 &103654279
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1545,7 +1547,6 @@ MonoBehaviour:
   saliencyStrategy: 0
   dialoguePresenters:
   - {fileID: 1095061856}
-  - {fileID: 618139296}
   - {fileID: 1384502139}
   - {fileID: 103654278}
   - {fileID: 103654277}
@@ -1627,9 +1628,17 @@ MonoBehaviour:
   dialogueCanvas: {fileID: 918167093}
   framePresenter: {fileID: 103654278}
   cutsceneSubtitleNodes:
-  - Day15_LabNormal
+  - Day15_Start
+  - Day15_HayeonDead
+  - Day15_BunkerDoor
   - Day15_LabBad
   - Day15_BadBlackout
+  - Day15_HayeonAlive
+  - Day15_AnomalyPrompt
+  - Day15_AnomalyChoice
+  - Day15_AnomalyMissed
+  - Day15_AnomalySeen
+  - Day15_LabNormal
   useBlackBackdrop: 1
   backgroundZoom: 1.08
   backgroundVerticalPivot: 0.48
@@ -1644,6 +1653,41 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 1f3a8e5c8b2c60e499cc52edae9b41ab, type: 3}
   - nodeName: Intro_Escape
     sprite: {fileID: 21300000, guid: 31ae784b1ee9cd5429d68949418ccb0f, type: 3}
+  - nodeName: Day15_HayeonDead
+    sprite: {fileID: 9064980505135779761, guid: 32a1d045b06376d4da62be3739f61905, type: 3}
+  - nodeName: Day15_AnomalyPrompt
+    sprite: {fileID: 8059839958781620047, guid: 966cc060ac908884b8d5683dc858203f, type: 3}
+  - nodeName: Day15_LabBad
+    sprite: {fileID: -3373147437577035260, guid: cc9a5b88fd54f954c8745547fd16a195, type: 3}
+  - nodeName: Day15_LabNormal
+    sprite: {fileID: -3373147437577035260, guid: cc9a5b88fd54f954c8745547fd16a195, type: 3}
+  cueBackgrounds:
+  - cue: light
+    sprite: {fileID: 905024258411163469, guid: 564f3c370a114e44db168c960b01089f, type: 3}
+  - cue: ending2
+    sprite: {fileID: -3028407511065196692, guid: 10b5d8e120cac8b4da446b70a9d52ffd, type: 3}
+  - cue: ending3
+    sprite: {fileID: -1084611895696448309, guid: 600632dfa3be5634cb187f91921e2dce, type: 3}
+  - cue: ending4
+    sprite: {fileID: 4513544251747014989, guid: 73dd1b18ba030a742bb9a651b9097a4e, type: 3}
+  - cue: ending3-1
+    sprite: {fileID: -6753252293696114569, guid: d7e58456b604f0c41a06750db174553c, type: 3}
+  - cue: ending5
+    sprite: {fileID: -7046376736601078521, guid: 8c59687744d326c49865759aa6b74591, type: 3}
+  - cue: ending6-
+    sprite: {fileID: 7560108691382840047, guid: 4660686d09db172409b0a37274e5b3d4, type: 3}
+  - cue: ending6
+    sprite: {fileID: 694026564983928263, guid: cb61089b6aec79e4e868faee7eb1b350, type: 3}
+  - cue: ending7
+    sprite: {fileID: -5427830894759728004, guid: 1a461114a46103b4c8e25235f9909f78, type: 3}
+  - cue: happyending1
+    sprite: {fileID: 8059839958781620047, guid: 966cc060ac908884b8d5683dc858203f, type: 3}
+  - cue: happyending2
+    sprite: {fileID: 3543806531110684412, guid: 58a2ae31e0088424d86cdcac2700ef44, type: 3}
+  - cue: happyending3
+    sprite: {fileID: -2856937045096276050, guid: bd40f46f4e1105e4abe9b83cb3c3018c, type: 3}
+  - cue: happyending4
+    sprite: {fileID: -5575847871835133055, guid: 18e935e771ccfb3459fd8ac034e1933d, type: 3}
 --- !u!1 &110370562
 GameObject:
   m_ObjectHideFlags: 0
@@ -12671,7 +12715,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.19, y: 3.97}
+    oldSize: {x: 2.12, y: 3.82}
     newSize: {x: 2.03, y: 3.81}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -12837,7 +12881,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2720922381176439266, guid: 76d47e39d0d0dd142a3c542663abc023, type: 3}
+  m_Sprite: {fileID: -2935846804084577621, guid: ab9e138046bd7ed4aa27f54de0d663d5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -14994,6 +15038,7 @@ RectTransform:
   - {fileID: 1095061855}
   - {fileID: 618139295}
   - {fileID: 1211387981}
+  - {fileID: 1967195111}
   m_Father: {fileID: 103654281}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -28431,7 +28476,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2720922381176439266, guid: 76d47e39d0d0dd142a3c542663abc023, type: 3}
+  m_Sprite: {fileID: -2935846804084577621, guid: ab9e138046bd7ed4aa27f54de0d663d5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -32707,6 +32752,120 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1956620811}
   m_CullTransparentMesh: 1
+--- !u!1 &1967195110
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1967195111}
+  - component: {fileID: 1967195115}
+  - component: {fileID: 1967195114}
+  - component: {fileID: 1967195113}
+  - component: {fileID: 1967195112}
+  m_Layer: 5
+  m_Name: Cutscene Options Presenter
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1967195111
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1967195110}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 918167090}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.85, y: 0.25}
+  m_AnchorMax: {x: 0.85, y: 0.25}
+  m_AnchoredPosition: {x: 24, y: 32}
+  m_SizeDelta: {x: 434, y: 0}
+  m_Pivot: {x: 1, y: 0}
+--- !u!114 &1967195112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1967195110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0cd0d0412ea34813959f8ddaf02a6eb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: YarnSpinner.Unity::Yarn.Unity.OptionsPresenter
+  canvasGroup: {fileID: 1967195115}
+  optionViewPrefab: {fileID: 2489441123796471128, guid: d93f17b44748ef54fbc8fd898c51cf06, type: 3}
+  showsLastLine: 0
+  lastLineText: {fileID: 0}
+  lastLineContainer: {fileID: 0}
+  lastLineCharacterNameText: {fileID: 0}
+  lastLineCharacterNameContainer: {fileID: 0}
+  showUnavailableOptions: 0
+  useFadeEffect: 1
+  fadeUpDuration: 0.16
+  fadeDownDuration: 0.1
+--- !u!114 &1967195113
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1967195110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3245ec927659c4140ac4f8d17403cc18, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.ContentSizeFitter
+  m_HorizontalFit: 0
+  m_VerticalFit: 2
+--- !u!114 &1967195114
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1967195110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59f8146938fff824cb5fd77236b75775, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.VerticalLayoutGroup
+  m_Padding:
+    m_Left: 0
+    m_Right: 0
+    m_Top: 0
+    m_Bottom: 0
+  m_ChildAlignment: 8
+  m_Spacing: 9
+  m_ChildForceExpandWidth: 1
+  m_ChildForceExpandHeight: 0
+  m_ChildControlWidth: 1
+  m_ChildControlHeight: 1
+  m_ChildScaleWidth: 0
+  m_ChildScaleHeight: 0
+  m_ReverseArrangement: 0
+--- !u!225 &1967195115
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1967195110}
+  m_Enabled: 1
+  m_Alpha: 0
+  m_Interactable: 0
+  m_BlocksRaycasts: 0
+  m_IgnoreParentGroups: 0
 --- !u!1 &1974208291
 GameObject:
   m_ObjectHideFlags: 0

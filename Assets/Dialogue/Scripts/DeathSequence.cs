@@ -10,6 +10,8 @@ using Yarn.Unity;
 
 public sealed class DeathSequence : MonoBehaviour
 {
+    internal const string AnomalyCause = "이상현상";
+
     [SerializeField] private DialogueRunner dialogueRunner;
     [SerializeField] private GameObject deathScreen;
     [SerializeField] private DeathEffect deathEffect;
@@ -30,10 +32,10 @@ public sealed class DeathSequence : MonoBehaviour
 
     public void PlayNightVision()
     {
-        Play("Death_NightVision", "야간투시", clips.nightVision);
+        Play("Death_NightVision", "야간투시", clips.nightVision, diedFromAnomaly: true);
     }
 
-    public void Play(string nodeName, string deathCause, AnimationClip clip)
+    public void Play(string nodeName, string deathCause, AnimationClip clip, bool diedFromAnomaly = false)
     {
         if (!isActiveAndEnabled || deathScreen.activeSelf) return;
 
@@ -49,10 +51,10 @@ public sealed class DeathSequence : MonoBehaviour
             return;
         }
 
-        RunCutscene(nodeName, deathCause, clip).Forget();
+        RunCutscene(nodeName, clip, diedFromAnomaly).Forget();
     }
 
-    private async YarnTask RunCutscene(string nodeName, string deathCause, AnimationClip clip)
+    private async YarnTask RunCutscene(string nodeName, AnimationClip clip, bool diedFromAnomaly)
     {
         deathScreen.SetActive(true);
         await UniTask.Delay(TimeSpan.FromSeconds(blackoutSeconds), ignoreTimeScale: true);
@@ -63,8 +65,8 @@ public sealed class DeathSequence : MonoBehaviour
         OnPlayScene?.Invoke();
         deathEffect.Play(clip, () =>
         {
-            LastDeathCause = deathCause;
-            SceneLoadManager.Instance.ChangeScene(1, 1, 1, Color.black, "MainMenu").Forget();
+            string transitionMessage = diedFromAnomaly ? AnomalyCause : null;
+            SceneLoadManager.Instance.ChangeScene(1, 1, 1, Color.black, "MainMenu", transitionMessage).Forget();
         });
     }
 
@@ -86,5 +88,12 @@ public sealed class DeathSequence : MonoBehaviour
     {
         LastDeathCause = cause;
         SceneManager.LoadScene("GameOver");
+    }
+
+    internal static string ConsumeDeathCause()
+    {
+        string cause = LastDeathCause;
+        LastDeathCause = null;
+        return cause;
     }
 }

@@ -150,8 +150,14 @@ public sealed class DebugCommandConsole : MonoBehaviour
                 else
                     ShowFeedback("There are no remaining survey questions today.");
                 break;
+            case "die":
+                if (argument.Length > 0)
+                    ShowFeedback("Type die without arguments to open Game Over.");
+                else
+                    Execute(() => DeathSequence.ShowGameOver("디버그 명령어"), closeNotebook: true).Forget();
+                break;
             default:
-                ShowFeedback("Available commands: day, node, ending, skip.");
+                ShowFeedback("Available commands: day, node, ending, skip, die.");
                 break;
         }
     }

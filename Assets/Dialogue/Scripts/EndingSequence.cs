@@ -22,7 +22,7 @@ public sealed class EndingSequence : MonoBehaviour
 
     internal bool IsPlaying => playing;
 
-    internal void Play(bool sisterDied, GameObject anomaly, AnimationClip anomalyDeathClip, string anomalyDeathCause)
+    internal void Play(bool sisterDied, GameObject anomaly, AnimationClip anomalyDeathClip)
     {
         if (playing)
             return;
@@ -31,10 +31,10 @@ public sealed class EndingSequence : MonoBehaviour
         endingAnomaly = anomaly;
         manager = GetComponent<GameManager>();
         manager.RoomViewController.SetMoveable(false);
-        StartCoroutine(Run(sisterDied, anomalyDeathClip, anomalyDeathCause));
+        StartCoroutine(Run(sisterDied, anomalyDeathClip));
     }
 
-    private IEnumerator Run(bool sisterDied, AnimationClip anomalyDeathClip, string anomalyDeathCause)
+    private IEnumerator Run(bool sisterDied, AnimationClip anomalyDeathClip)
     {
         manager.DialogueRunner.onDialogueComplete.AddListener(HideRoomArrows);
         StopAnomaly();
@@ -64,25 +64,17 @@ public sealed class EndingSequence : MonoBehaviour
         {
             yield return PlayAnomalyDeath(anomalyDeathClip);
             StopAnomaly();
-            DeathSequence.ShowGameOver(anomalyDeathCause);
+            DeathSequence.ShowGameOver(DeathSequence.AnomalyCause);
             yield break;
         }
 
         yield return FadeToBlack(0.5f);
         StopAnomaly();
         yield return new WaitForSecondsRealtime(2f);
-        yield return backdrop.DOColor(new Color(0.83f, 0.85f, 0.86f), 0.8f).SetUpdate(true).WaitForCompletion();
-        yield return PlayNode(sisterDied ? "Day15_LabBad" : "Day15_LabNormal");
+        yield return PlayNode(sisterDied ? "Day15_LabBad" : "Day15_LabNormal", fadeLabBackdrop: true);
 
         if (sisterDied)
-        {
-            backdrop.color = Color.black;
             yield return PlayNode("Day15_BadBlackout");
-        }
-        else
-        {
-            yield return FadeToBlack(0.6f);
-        }
 
         yield return ShowCard(sisterDied ? "배드 엔딩" : "노말 엔딩", 2f);
 
@@ -117,14 +109,19 @@ public sealed class EndingSequence : MonoBehaviour
         yield return endingCard.DOFade(0f, 0.4f).SetUpdate(true).WaitForCompletion();
     }
 
-    private IEnumerator PlayNode(string node)
+    private IEnumerator PlayNode(string node, bool fadeLabBackdrop = false)
     {
         var runner = manager.DialogueRunner;
         while (runner.IsDialogueRunning)
             yield return null;
 
         bool complete = false;
-        void MarkComplete() => complete = true;
+        void MarkComplete()
+        {
+            if (fadeLabBackdrop)
+                backdrop.color = Color.black;
+            complete = true;
+        }
         runner.onDialogueComplete.AddListener(MarkComplete);
         try
         {
@@ -133,6 +130,9 @@ public sealed class EndingSequence : MonoBehaviour
                 Debug.LogError($"Could not start ending dialogue '{node}'.", this);
                 yield break;
             }
+
+            if (fadeLabBackdrop)
+                yield return FadeBackdrop(0f, 0.8f);
 
             while (!complete)
                 yield return null;

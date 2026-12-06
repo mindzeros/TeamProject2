@@ -1,4 +1,5 @@
 using KDH.Scripts.Mails;
+using KDH.Scripts.Rooms;
 using KDH.Scripts.Stores;
 using KDH.Scripts.Surveies;
 using KDH.Scripts.Systems.Data;
@@ -42,6 +43,7 @@ namespace KDH.Scripts
         internal DialogueRunner DialogueRunner => dialogueRunner;
         internal OpeningTutorial OpeningTutorial { get; private set; }
         private EndingSequence endingSequence;
+        private Coroutine day04DoorDialogue;
 
         public event Action OnDayChanged; // <= 자는 동안 발생한 것들 여기서 발행
 
@@ -64,6 +66,8 @@ namespace KDH.Scripts
         private IEnumerator Start()
         {
             OnDayChanged += DataManager.Instance.SaveData;
+            if (dialogueRunner != null)
+                dialogueRunner.onNodeComplete?.AddListener(HandleStoryNodeCompleted);
 
             MailObj.MailBoxController.MailMainText.SetText("아이템이 더 이상 없는 거 같다..");
 
@@ -83,6 +87,8 @@ namespace KDH.Scripts
 
         private void OnDestroy()
         {
+            if (dialogueRunner != null)
+                dialogueRunner.onNodeComplete?.RemoveListener(HandleStoryNodeCompleted);
             OnDayChanged -= DataManager.Instance.SaveData;
         }
 
@@ -99,6 +105,7 @@ namespace KDH.Scripts
 
             Survey.ResetWarning();
             Survey.ResultSurvey(TodaySurveies.list);
+            bool diedFromAnomaly = Survey.DiedFromAnomaly;
             CurrentDay++;
 
 #if UNITY_EDITOR
@@ -131,9 +138,9 @@ namespace KDH.Scripts
                     return;
 
                 var death = DailySurveyList[CurrentDay - 1].deathSequence;
-                if (enteringEnding && (death == null || death.clip == null))
+                if ((diedFromAnomaly || enteringEnding) && (death == null || death.clip == null))
                 {
-                    DeathSequence.ShowGameOver(death?.deadCause);
+                    DeathSequence.ShowGameOver(diedFromAnomaly ? DeathSequence.AnomalyCause : death?.deadCause);
                     return;
                 }
 
@@ -142,7 +149,7 @@ namespace KDH.Scripts
 
                 RoomViewController.Arrows.SetActive(false);
                 UIManager.InventoryUI.InventoryOnBtn.gameObject.SetActive(false);
-                DeathSequence.Play(death.nodeName, death.deadCause, death.clip);
+                DeathSequence.Play(death.nodeName, death.deadCause, death.clip, diedFromAnomaly);
             }, onFadeComplete: PlayDayStartDialogue);
 
             OnDayChanged?.Invoke();
@@ -198,11 +205,33 @@ namespace KDH.Scripts
             TryPlayDialogue($"Day{CurrentDay:00}_Start");
         }
 
+        private void HandleStoryNodeCompleted(string nodeName)
+        {
+            if (CurrentDay == 4 && nodeName == "Day04_Start" && day04DoorDialogue == null)
+                day04DoorDialogue = StartCoroutine(PlayDay04DoorWhenViewed());
+        }
+
+        private IEnumerator PlayDay04DoorWhenViewed()
+        {
+            while (CurrentDay == 4)
+            {
+                yield return null;
+
+                var room = RoomViewController.CurrentRoom;
+                if (CurrentDay == 4 && room != null && room.TryGetComponent<DoorRoom>(out _) &&
+                    TryPlayDialogue("Day04_Door"))
+                {
+                    break;
+                }
+            }
+
+            day04DoorDialogue = null;
+        }
+
         private void PlayEnding(bool sisterDied)
         {
             var finalSurvey = DailySurveyList[EndingDay - 1];
-            endingSequence.Play(sisterDied, finalSurvey.weridEvent, finalSurvey.deathSequence?.clip,
-                finalSurvey.deathSequence?.deadCause);
+            endingSequence.Play(sisterDied, finalSurvey.weridEvent, finalSurvey.deathSequence?.clip);
         }
 
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
@@ -238,6 +267,9 @@ namespace KDH.Scripts
 
         public void PlaySisterInteractionDialogue()
         {
+            if (DHM_gameManager?.Sister?.IsDead == true)
+                return;
+
             TryPlayDialogue($"Day{CurrentDay:00}_Interact");
         }
 
