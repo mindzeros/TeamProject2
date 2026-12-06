@@ -176,7 +176,9 @@ namespace KDH.Scripts
             }, onFadeComplete: PlayDayStartDialogue);
 
             OnDayChanged?.Invoke();
-            DataManager.Instance.SaveAllData();
+
+            if (!Survey.IsDead) // 죽었으면 초기화된 세이브 유지
+                DataManager.Instance.SaveAllData();
         }
 
         private void SoundEvent()
@@ -184,7 +186,7 @@ namespace KDH.Scripts
             switch (CurrentDay)
             {
                 case 1:
-                    AudioPlayer.PlaySFX(Sound.Siren);
+                    AudioPlayer.PlaySFX(Sound.Drop);
                     break;
             }
         }

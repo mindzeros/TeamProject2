@@ -2777,6 +2777,8 @@ MonoBehaviour:
     soundSO: {fileID: 11400000, guid: 27c149a394938984fa037ea0c16df907, type: 2}
   - sound: 19
     soundSO: {fileID: 11400000, guid: 099d53b2eab751642b66eaf8a58727b9, type: 2}
+  - sound: 20
+    soundSO: {fileID: 11400000, guid: 197a1ff551a748b42a690863bd18e6a0, type: 2}
 --- !u!4 &153300187
 Transform:
   m_ObjectHideFlags: 0
@@ -7471,7 +7473,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 50, y: 0}
+  m_AnchoredPosition: {x: 50, y: 41.4}
   m_SizeDelta: {x: 150, y: 150}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!1 &495168022
@@ -8031,7 +8033,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 66.831055, y: 0}
+  m_AnchoredPosition: {x: 66.831055, y: 42}
   m_SizeDelta: {x: 583.6621, y: 150}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &515861131
@@ -16593,7 +16595,7 @@ Transform:
   m_GameObject: {fileID: 1030712328}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -2.73, z: 0}
+  m_LocalPosition: {x: 0, y: 3.96, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -18611,7 +18613,6 @@ GameObject:
   - component: {fileID: 1159733629}
   - component: {fileID: 1159733631}
   - component: {fileID: 1159733628}
-  - component: {fileID: 1159733632}
   m_Layer: 5
   m_Name: YesBtn
   m_TagString: Untagged
@@ -18759,18 +18760,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
---- !u!114 &1159733632
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1159733626}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0622e4a5d5379c64da40505ba6d7f64c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::KDH.Scripts.Surveies.TodayFirstSurvey
 --- !u!1 &1162028734
 GameObject:
   m_ObjectHideFlags: 0
@@ -19210,8 +19199,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 25, y: -100}
-  m_SizeDelta: {x: 200, y: 50}
+  m_AnchoredPosition: {x: 50, y: -59.5}
+  m_SizeDelta: {x: 150, y: 50}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1191858090
 MonoBehaviour:
@@ -26648,30 +26637,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 2109897992}
-        m_TargetAssemblyTypeName: KDH.Scripts.ApplicationController, Assembly-CSharp
-        m_MethodName: DisableApplications
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 2109897992}
-        m_TargetAssemblyTypeName: KDH.Scripts.ApplicationController, Assembly-CSharp
-        m_MethodName: DisableWorkFrameApps
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &1628079939
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28306,7 +28271,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1753062324
 Transform:
   m_ObjectHideFlags: 0
@@ -29838,8 +29803,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: 1080}
-  m_SizeDelta: {x: 840, y: 1050}
+  m_AnchoredPosition: {x: 0, y: 1300}
+  m_SizeDelta: {x: 840, y: 1300}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &1833137715
 MonoBehaviour:
@@ -29861,7 +29826,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 2045492094208909694, guid: 7624b31db21d78649a7e3d3dafef1a3e, type: 3}
+  m_Sprite: {fileID: 9050873250900767940, guid: a5fb592be79717142b3977f04ef338eb, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -29894,10 +29859,10 @@ MonoBehaviour:
   m_Padding:
     m_Left: 0
     m_Right: 0
-    m_Top: -20
+    m_Top: 120
     m_Bottom: 100
   m_ChildAlignment: 1
-  m_Spacing: 40
+  m_Spacing: 30
   m_ChildForceExpandWidth: 1
   m_ChildForceExpandHeight: 1
   m_ChildControlWidth: 0
@@ -33323,7 +33288,7 @@ MonoBehaviour:
   selectCurrentCompo: {fileID: 465027228}
   target: {fileID: 465027226}
   startPos: {x: 0, y: 0}
-  endPos: {x: 0, y: -1080}
+  endPos: {x: 0, y: -1150}
   ease: 18
   moveTime: 1
   _isRunning: 0
