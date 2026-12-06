@@ -1,6 +1,7 @@
 using System.Collections;
 using DG.Tweening;
 using KDH.Scripts;
+using KDH.Scripts.Systems.Data;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -77,7 +78,7 @@ public sealed class EndingSequence : MonoBehaviour
             yield return PlayNode("Day15_BadBlackout");
 
         yield return ShowCard(sisterDied ? "배드 엔딩" : "노말 엔딩", 2f);
-
+        DataManager.Instance.ResetData();
         SceneManager.LoadScene("MainMenu");
     }
 
