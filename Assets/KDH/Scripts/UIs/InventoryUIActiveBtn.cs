@@ -52,6 +52,10 @@ namespace KDH.Scripts.UIs
                 }
 
                 await target.DOAnchorPos(position, moveTime).SetEase(ease).SetLink(gameObject).ToUniTask(TweenCancelBehaviour.KillAndCancelAwait, token);
+
+                var manager = GameManager.Instance;
+                if (Visiable && manager.CurrentDay == 1)
+                    manager.QueueStoryDialogue("Day01_InventoryOpened");
             }
             catch (OperationCanceledException)
             {
