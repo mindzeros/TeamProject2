@@ -38,6 +38,9 @@ namespace KDH.Scripts.Mails
         {
             TargetUI.SetActive(!TargetUI.activeSelf);
             OnActiveChange?.Invoke();
+            
+            if (TargetUI.activeSelf)
+                GameManager.Instance.AudioPlayer.PlaySFX(Sound.Box);
         }
 
         public void HandleCollectBtn()

@@ -24,7 +24,10 @@ public enum Sound
     WaterSplash,
     Drop,
     GirlCrySound,
-    WowGoodSound
+    WowGoodSound,
+    Box,
+    sound_I,
+    sound_II
 }
 
 public enum SoundType

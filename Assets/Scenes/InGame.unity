@@ -2783,6 +2783,12 @@ MonoBehaviour:
     soundSO: {fileID: 11400000, guid: 7bdfc2a7869404145ac9996564a7c3eb, type: 2}
   - sound: 22
     soundSO: {fileID: 11400000, guid: 4c664657cc0e6644aaf1b10d93eecb0e, type: 2}
+  - sound: 23
+    soundSO: {fileID: 11400000, guid: 57520bba7a7760549841820f27834d10, type: 2}
+  - sound: 24
+    soundSO: {fileID: 11400000, guid: d8e6c5a3e7c86894cb102049e16781aa, type: 2}
+  - sound: 25
+    soundSO: {fileID: 11400000, guid: 05cf0416d1560b141bdb0b76bd6850e4, type: 2}
 --- !u!4 &153300187
 Transform:
   m_ObjectHideFlags: 0
@@ -15668,7 +15674,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: ESE
+  m_text: ESC
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 619b9e574c9da78438a3fba53b386f92, type: 2}
   m_sharedMaterial: {fileID: -7326673017190244334, guid: 619b9e574c9da78438a3fba53b386f92, type: 2}
@@ -20475,6 +20481,8 @@ MonoBehaviour:
   bgmSource: {fileID: 374408323}
   bgms:
   - {fileID: 11400000, guid: 27c149a394938984fa037ea0c16df907, type: 2}
+  - {fileID: 11400000, guid: d8e6c5a3e7c86894cb102049e16781aa, type: 2}
+  - {fileID: 11400000, guid: 05cf0416d1560b141bdb0b76bd6850e4, type: 2}
   minWaitTime: 180
   playRangeTime: 360
   playOnStart: 0
