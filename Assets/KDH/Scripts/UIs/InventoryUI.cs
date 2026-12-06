@@ -18,6 +18,7 @@ namespace KDH.Scripts.UIs
         [Header("Current Item Info UI")]
         [SerializeField] private TextMeshProUGUI nameText;
         [SerializeField] private TextMeshProUGUI descriptionText;
+        [SerializeField] private TextMeshProUGUI itemInfoDesc;
         [SerializeField] private Image icon;
 
         public static ItemDataSO CurrentItem { get; set; }
@@ -29,6 +30,7 @@ namespace KDH.Scripts.UIs
             useBtn.onClick.AddListener(() =>
             {
                 ExceptionMessage();
+                SetInventory();
                 GameManager.Instance.Resources.UseItem(CurrentTarget, CurrentItem, 1);
             });
         }
@@ -79,6 +81,7 @@ namespace KDH.Scripts.UIs
         {
             nameText.SetText("");
             descriptionText.SetText("");
+            itemInfoDesc.SetText("");
             icon.sprite = null;
         }
 
@@ -86,6 +89,7 @@ namespace KDH.Scripts.UIs
         {
             nameText.SetText(CurrentItem.itemName);
             descriptionText.SetText(CurrentItem.itemDescription);
+            itemInfoDesc.SetText("배고픔: " + CurrentItem.hunger + " 갈증: " + CurrentItem.thirst);
             icon.sprite = CurrentItem.itemIcon;
         }
     }

@@ -1,12 +1,11 @@
 using KDH.Scripts.Cameras;
 using System;
 using UnityEngine;
-using UnityEngine.EventSystems;
 using Yarn.Unity;
 
 namespace KDH.Scripts.Notebooks
 {
-    public class Notebook : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
+    public class Notebook : MonoBehaviour
     {
         [field: SerializeField] public GameObject MonitorScreen { get; private set; }
         [SerializeField] private CameraZoom cameraZoom;
@@ -84,16 +83,6 @@ namespace KDH.Scripts.Notebooks
                         roomController.RefreshArrows();
                 }
             }
-        }
-        
-        public void OnPointerEnter(PointerEventData eventData)
-        {
-            
-        }
-
-        public void OnPointerExit(PointerEventData eventData)
-        {
-            
         }
     }
 }

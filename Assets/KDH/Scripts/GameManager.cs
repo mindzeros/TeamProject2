@@ -2,6 +2,7 @@ using KDH.Scripts.Mails;
 using KDH.Scripts.Rooms;
 using KDH.Scripts.Stores;
 using KDH.Scripts.Surveies;
+using KDH.Scripts.Systems;
 using KDH.Scripts.Systems.Data;
 using KDH.Scripts.WeirdEvents;
 using System;
@@ -12,7 +13,7 @@ using Yarn.Unity;
 
 namespace KDH.Scripts
 {
-    public class GameManager : MonoBehaviour
+    public class GameManager : MonoBehaviour, ISaveable
     {
         private const int EndingDay = 15;
 
@@ -27,7 +28,7 @@ namespace KDH.Scripts
         public DailySurveyListSO TodaySurveies { get; set; }
 
         [Header("Modules")]
-        [field: SerializeField] public DHM.GameManager DHM_gameManager { get; private set; }
+        [field: SerializeField] public DHM.CharacterManager DHM_gameManager { get; private set; }
         [field: SerializeField] public WeirdEventManager WeirdEventManager { get; private set; }
         [field: SerializeField] public ResourceManager Resources { get; private set; }
         [field: SerializeField] public UIManager UIManager { get; private set; }
@@ -65,17 +66,29 @@ namespace KDH.Scripts
 
         private IEnumerator Start()
         {
-            OnDayChanged += DataManager.Instance.SaveData;
+            DataManager.Instance.Register(this);
             if (dialogueRunner != null)
                 dialogueRunner.onNodeComplete?.AddListener(HandleStoryNodeCompleted);
 
+            UIManager.NextDayFadeInOutUI.SetDayLabel($"{CurrentDay}일차");
             MailObj.MailBoxController.MailMainText.SetText("아이템이 더 이상 없는 거 같다..");
 
-            if (CurrentDay != 0 || openingRoom == null)
-                yield break;
-
             yield return null;
-            PlayOpening();
+
+            if (CurrentDay == 0 && openingRoom != null)
+            {
+                PlayOpening();
+            }
+            else if (CurrentDay == EndingDay)
+            {
+                PlayDayStartDialogue();
+            }
+            else if (CurrentDay > 0 && CurrentDay < DailySurveyList.Length)
+            {
+                var anomaly = DailySurveyList[CurrentDay].weridEvent;
+                WeirdEventManager.HasWeirdEvent = anomaly != null;
+                WeirdEventManager.ReplaceAndStartEvent(anomaly);
+            }
         }
 
         private void PlayOpening()
@@ -89,7 +102,9 @@ namespace KDH.Scripts
         {
             if (dialogueRunner != null)
                 dialogueRunner.onNodeComplete?.RemoveListener(HandleStoryNodeCompleted);
-            OnDayChanged -= DataManager.Instance.SaveData;
+
+            if (DataManager.Instance != null)
+                DataManager.Instance.Unregister(this);
         }
 
         public void ContinueNextDay()
@@ -117,7 +132,7 @@ namespace KDH.Scripts
                 Resources.AddMailItem(d.Key, d.Value);
             }
 
-            MailObj.InitItem(Resources.DeliveryItemDict);
+            //MailObj.InitItem(Resources.DeliveryItemDict);
             Resources.ClearDeliveryDict();
             bool enteringEnding = endingSequence != null && CurrentDay == EndingDay;
             if (!enteringEnding)
@@ -153,6 +168,7 @@ namespace KDH.Scripts
             }, onFadeComplete: PlayDayStartDialogue);
 
             OnDayChanged?.Invoke();
+            DataManager.Instance.SaveAllData();
         }
 
         private void ResetAndInvokeWeirdEvent()
@@ -283,6 +299,25 @@ namespace KDH.Scripts
 
             dialogueRunner.StartDialogue(nodeName).Forget();
             return true;
+        }
+
+
+        public void SaveData(SaveFile file)
+        {
+            file.gameData.currentDay = CurrentDay;
+            file.gameData.warning = Survey.WarningCount;
+        }
+
+        public void LoadData(SaveFile file)
+        {
+            CurrentDay = file.gameData.currentDay;
+            Survey.WarningCount = file.gameData.warning;
+
+            if (CurrentDay < EndingDay)
+            {
+                Survey.ResetTodaySurvey();
+                Survey.InitSurveyQuiz();
+            }
         }
     }
 }

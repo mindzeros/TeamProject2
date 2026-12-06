@@ -9,9 +9,9 @@ namespace KDH.Scripts.UIs
     {
         [SerializeField] private RoomViewController roomViewController;
         [SerializeField] private TextMeshProUGUI _message;
-        [SerializeField] private TextMeshProUGUI dayText;
+        [field: SerializeField] public TextMeshProUGUI DayText { get; private set; }
 
-        internal void SetDayLabel(string value) => dayText.SetText(value);
+        internal void SetDayLabel(string value) => DayText.SetText(value);
 
         public override void Fade(float fadeInTime, float fadeOutTime, float relateTime, Color backgroundColor)
         {

@@ -1,0 +1,6279 @@
+fileFormatVersion: 2
+guid: 0d5c57dc7c0b0b4499c1e0ff528d6c4d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4739785107591443039
+    second: OMGOMGOMG_0
+  - first:
+      213: 6200283507881377886
+    second: OMGOMGOMG_1
+  - first:
+      213: -7367893337163184278
+    second: OMGOMGOMG_2
+  - first:
+      213: -4488376867271612894
+    second: OMGOMGOMG_3
+  - first:
+      213: 1492957540994389051
+    second: OMGOMGOMG_4
+  - first:
+      213: -7108791599371148077
+    second: OMGOMGOMG_5
+  - first:
+      213: 8830348942205320331
+    second: OMGOMGOMG_6
+  - first:
+      213: 2848452922049404281
+    second: OMGOMGOMG_7
+  - first:
+      213: 6737511703725481023
+    second: OMGOMGOMG_8
+  - first:
+      213: 4516575924932661005
+    second: OMGOMGOMG_9
+  - first:
+      213: 5292861755281303282
+    second: OMGOMGOMG_10
+  - first:
+      213: 1077273099339130482
+    second: OMGOMGOMG_11
+  - first:
+      213: 5715343738008777000
+    second: OMGOMGOMG_12
+  - first:
+      213: -3374724749271381411
+    second: OMGOMGOMG_13
+  - first:
+      213: 8526467716431815802
+    second: OMGOMGOMG_14
+  - first:
+      213: 6935987119407119386
+    second: OMGOMGOMG_15
+  - first:
+      213: -3692525088753906612
+    second: OMGOMGOMG_16
+  - first:
+      213: -2117879131794119292
+    second: OMGOMGOMG_17
+  - first:
+      213: -1599532575126568460
+    second: OMGOMGOMG_18
+  - first:
+      213: 8598461094695948513
+    second: OMGOMGOMG_19
+  - first:
+      213: 3577290715753760864
+    second: OMGOMGOMG_20
+  - first:
+      213: 8666244796475508024
+    second: OMGOMGOMG_21
+  - first:
+      213: -8910932979164619384
+    second: OMGOMGOMG_22
+  - first:
+      213: 1053684340099771445
+    second: OMGOMGOMG_23
+  - first:
+      213: -2926932184150028274
+    second: OMGOMGOMG_24
+  - first:
+      213: 3686771813196647242
+    second: OMGOMGOMG_25
+  - first:
+      213: -1803901928955219033
+    second: OMGOMGOMG_26
+  - first:
+      213: 2291119831530495950
+    second: OMGOMGOMG_27
+  - first:
+      213: 853655610074582129
+    second: OMGOMGOMG_28
+  - first:
+      213: 8454033891796518719
+    second: OMGOMGOMG_29
+  - first:
+      213: 8986829266564845156
+    second: OMGOMGOMG_30
+  - first:
+      213: 6487433912413979722
+    second: OMGOMGOMG_31
+  - first:
+      213: 4221979311455454405
+    second: OMGOMGOMG_32
+  - first:
+      213: -3255693306887748036
+    second: OMGOMGOMG_33
+  - first:
+      213: 6193554419722751576
+    second: OMGOMGOMG_34
+  - first:
+      213: 1625921663207722755
+    second: OMGOMGOMG_35
+  - first:
+      213: 5462137616383441166
+    second: OMGOMGOMG_36
+  - first:
+      213: 1444455937060985445
+    second: OMGOMGOMG_37
+  - first:
+      213: -4612562811768535003
+    second: OMGOMGOMG_38
+  - first:
+      213: 2165794081178484707
+    second: OMGOMGOMG_39
+  - first:
+      213: -1695287919921456349
+    second: OMGOMGOMG_40
+  - first:
+      213: -2239503226887256840
+    second: OMGOMGOMG_41
+  - first:
+      213: 6172481937447600818
+    second: OMGOMGOMG_42
+  - first:
+      213: -6536491979312787625
+    second: OMGOMGOMG_43
+  - first:
+      213: 5725048050057552080
+    second: OMGOMGOMG_44
+  - first:
+      213: 3374446427191503527
+    second: OMGOMGOMG_45
+  - first:
+      213: 2942400171690997732
+    second: OMGOMGOMG_46
+  - first:
+      213: -1275097046261490104
+    second: OMGOMGOMG_47
+  - first:
+      213: 6113375352068004361
+    second: OMGOMGOMG_48
+  - first:
+      213: 6060938205954302950
+    second: OMGOMGOMG_49
+  - first:
+      213: -6007030324043835590
+    second: OMGOMGOMG_50
+  - first:
+      213: -6041741652698703837
+    second: OMGOMGOMG_51
+  - first:
+      213: 2083476295464380872
+    second: OMGOMGOMG_52
+  - first:
+      213: -8233099333176809683
+    second: OMGOMGOMG_53
+  - first:
+      213: 293074618203132823
+    second: OMGOMGOMG_54
+  - first:
+      213: -2885762666691841275
+    second: OMGOMGOMG_55
+  - first:
+      213: 6065740854275120827
+    second: OMGOMGOMG_56
+  - first:
+      213: -8434472116512257563
+    second: OMGOMGOMG_57
+  - first:
+      213: 8583298316088817662
+    second: OMGOMGOMG_58
+  - first:
+      213: -4938549819603949569
+    second: OMGOMGOMG_59
+  - first:
+      213: -4473644027426610589
+    second: OMGOMGOMG_60
+  - first:
+      213: 3072128446030611434
+    second: OMGOMGOMG_61
+  - first:
+      213: 4740646934999150014
+    second: OMGOMGOMG_62
+  - first:
+      213: -2400511109779247813
+    second: OMGOMGOMG_63
+  - first:
+      213: -4578650661081304534
+    second: OMGOMGOMG_64
+  - first:
+      213: 3330028068483683631
+    second: OMGOMGOMG_65
+  - first:
+      213: 9160260280219086693
+    second: OMGOMGOMG_66
+  - first:
+      213: 2759614411263207426
+    second: OMGOMGOMG_67
+  - first:
+      213: 7512466110995722913
+    second: OMGOMGOMG_68
+  - first:
+      213: -4821138288390685869
+    second: OMGOMGOMG_69
+  - first:
+      213: 4285114537403299646
+    second: OMGOMGOMG_70
+  - first:
+      213: 7866187224199480211
+    second: OMGOMGOMG_71
+  - first:
+      213: 7962275939829073235
+    second: OMGOMGOMG_72
+  - first:
+      213: 1531196766861780980
+    second: OMGOMGOMG_73
+  - first:
+      213: -5379718893426119039
+    second: OMGOMGOMG_74
+  - first:
+      213: 3122556901740248386
+    second: OMGOMGOMG_75
+  - first:
+      213: 1521692314957918682
+    second: OMGOMGOMG_76
+  - first:
+      213: -4422337763168129521
+    second: OMGOMGOMG_77
+  - first:
+      213: 3101122292191749241
+    second: OMGOMGOMG_78
+  - first:
+      213: 4714089331691907298
+    second: OMGOMGOMG_79
+  - first:
+      213: -8382478561356019924
+    second: OMGOMGOMG_80
+  - first:
+      213: -3030063376415446252
+    second: OMGOMGOMG_81
+  - first:
+      213: 2239456914843922594
+    second: OMGOMGOMG_82
+  - first:
+      213: -5059063440927040700
+    second: OMGOMGOMG_83
+  - first:
+      213: 3254784502662134816
+    second: OMGOMGOMG_84
+  - first:
+      213: 9089883953594733699
+    second: OMGOMGOMG_85
+  - first:
+      213: -8536126251044311049
+    second: OMGOMGOMG_86
+  - first:
+      213: -434405438542658687
+    second: OMGOMGOMG_87
+  - first:
+      213: -7086633337570620876
+    second: OMGOMGOMG_88
+  - first:
+      213: -6884007298852001285
+    second: OMGOMGOMG_89
+  - first:
+      213: 7238878571084004520
+    second: OMGOMGOMG_90
+  - first:
+      213: -1133090993133198600
+    second: OMGOMGOMG_91
+  - first:
+      213: 8384674290172179800
+    second: OMGOMGOMG_92
+  - first:
+      213: 2914195384650779468
+    second: OMGOMGOMG_93
+  - first:
+      213: 3952636083183550467
+    second: OMGOMGOMG_94
+  - first:
+      213: 3684759019234526156
+    second: OMGOMGOMG_95
+  - first:
+      213: 6942889054779431397
+    second: OMGOMGOMG_96
+  - first:
+      213: 1887298623945130802
+    second: OMGOMGOMG_97
+  - first:
+      213: 6365811628296584948
+    second: OMGOMGOMG_98
+  - first:
+      213: -4069864843059106288
+    second: OMGOMGOMG_99
+  - first:
+      213: 8040746194269637715
+    second: OMGOMGOMG_100
+  - first:
+      213: -5507941174506186291
+    second: OMGOMGOMG_101
+  - first:
+      213: -6569632695344774573
+    second: OMGOMGOMG_102
+  - first:
+      213: 3010731457150099838
+    second: OMGOMGOMG_103
+  - first:
+      213: 7512349432050378841
+    second: OMGOMGOMG_104
+  - first:
+      213: 9034338772722479988
+    second: OMGOMGOMG_105
+  - first:
+      213: -1030705310901514763
+    second: OMGOMGOMG_106
+  - first:
+      213: -3447879514754663802
+    second: OMGOMGOMG_107
+  - first:
+      213: 438778928369560365
+    second: OMGOMGOMG_108
+  - first:
+      213: 5646330797597704783
+    second: OMGOMGOMG_109
+  - first:
+      213: -6905522380238034530
+    second: OMGOMGOMG_110
+  - first:
+      213: -6123367296232862401
+    second: OMGOMGOMG_111
+  - first:
+      213: -2328336064194237255
+    second: OMGOMGOMG_112
+  - first:
+      213: -1226252132855971296
+    second: OMGOMGOMG_113
+  - first:
+      213: 2165369606327630852
+    second: OMGOMGOMG_114
+  - first:
+      213: -7728564621714630942
+    second: OMGOMGOMG_115
+  - first:
+      213: -3130831033790137675
+    second: OMGOMGOMG_116
+  - first:
+      213: 7751369335547441609
+    second: OMGOMGOMG_117
+  - first:
+      213: -8749832309261227980
+    second: OMGOMGOMG_118
+  - first:
+      213: 1113372710142073009
+    second: OMGOMGOMG_119
+  - first:
+      213: -900463154117794468
+    second: OMGOMGOMG_120
+  - first:
+      213: 4343773980886490634
+    second: OMGOMGOMG_121
+  - first:
+      213: 8100414023973287929
+    second: OMGOMGOMG_122
+  - first:
+      213: 5042447952692634057
+    second: OMGOMGOMG_123
+  - first:
+      213: -5428805172687488443
+    second: OMGOMGOMG_124
+  - first:
+      213: 5390698080498856622
+    second: OMGOMGOMG_125
+  - first:
+      213: -3085682446066944297
+    second: OMGOMGOMG_126
+  - first:
+      213: 5972728674611621054
+    second: OMGOMGOMG_127
+  - first:
+      213: 903741128104597185
+    second: OMGOMGOMG_128
+  - first:
+      213: -3875350643407285072
+    second: OMGOMGOMG_129
+  - first:
+      213: -1983455809163564228
+    second: OMGOMGOMG_130
+  - first:
+      213: 7319861978424313881
+    second: OMGOMGOMG_131
+  - first:
+      213: -855784041516880604
+    second: OMGOMGOMG_132
+  - first:
+      213: 1735620948490794940
+    second: OMGOMGOMG_133
+  - first:
+      213: -4960294391413453078
+    second: OMGOMGOMG_134
+  - first:
+      213: -1780430610069446792
+    second: OMGOMGOMG_135
+  - first:
+      213: 3983134957234572981
+    second: OMGOMGOMG_136
+  - first:
+      213: 6724826654949356727
+    second: OMGOMGOMG_137
+  - first:
+      213: -1520669021656451498
+    second: OMGOMGOMG_138
+  - first:
+      213: 3543366274377068615
+    second: OMGOMGOMG_139
+  - first:
+      213: 3024406996288529283
+    second: OMGOMGOMG_140
+  - first:
+      213: 3776162303291949302
+    second: OMGOMGOMG_141
+  - first:
+      213: -459847844354976590
+    second: OMGOMGOMG_142
+  - first:
+      213: 3249275665958107662
+    second: OMGOMGOMG_143
+  - first:
+      213: -2776746556445728509
+    second: OMGOMGOMG_144
+  - first:
+      213: 8060467864585624424
+    second: OMGOMGOMG_145
+  - first:
+      213: -3801420190621882585
+    second: OMGOMGOMG_146
+  - first:
+      213: 9181392825845374441
+    second: OMGOMGOMG_147
+  - first:
+      213: 390636514203334371
+    second: OMGOMGOMG_148
+  - first:
+      213: -1642050757607670616
+    second: OMGOMGOMG_149
+  - first:
+      213: 1895845686235237144
+    second: OMGOMGOMG_150
+  - first:
+      213: -8151142809218681801
+    second: OMGOMGOMG_151
+  - first:
+      213: -7755691546931605944
+    second: OMGOMGOMG_152
+  - first:
+      213: -5876493635036918330
+    second: OMGOMGOMG_153
+  - first:
+      213: 7505099757167087565
+    second: OMGOMGOMG_154
+  - first:
+      213: 3058454009287644038
+    second: OMGOMGOMG_155
+  - first:
+      213: -3192062890201880291
+    second: OMGOMGOMG_156
+  - first:
+      213: 7019375094551697449
+    second: OMGOMGOMG_157
+  - first:
+      213: -4064652104506109647
+    second: OMGOMGOMG_158
+  - first:
+      213: -2664209790929403476
+    second: OMGOMGOMG_159
+  - first:
+      213: 4142492781788529178
+    second: OMGOMGOMG_160
+  - first:
+      213: -5736318814675991324
+    second: OMGOMGOMG_161
+  - first:
+      213: 5351269259188418522
+    second: OMGOMGOMG_162
+  - first:
+      213: 4015710519158167282
+    second: OMGOMGOMG_163
+  - first:
+      213: 999884632763534772
+    second: OMGOMGOMG_164
+  - first:
+      213: 5286803808408212054
+    second: OMGOMGOMG_165
+  - first:
+      213: -5578633903290081217
+    second: OMGOMGOMG_166
+  - first:
+      213: -7161382297871002449
+    second: OMGOMGOMG_167
+  - first:
+      213: -3254492897796045054
+    second: OMGOMGOMG_168
+  - first:
+      213: -3713354731554168295
+    second: OMGOMGOMG_169
+  - first:
+      213: -3745978763261436084
+    second: OMGOMGOMG_170
+  - first:
+      213: 5464739211887336340
+    second: OMGOMGOMG_171
+  - first:
+      213: -3078448028485880804
+    second: OMGOMGOMG_172
+  - first:
+      213: 4032967652654916435
+    second: OMGOMGOMG_173
+  - first:
+      213: 5422986711027558629
+    second: OMGOMGOMG_174
+  - first:
+      213: 6625106663471381423
+    second: OMGOMGOMG_175
+  - first:
+      213: -4983569298519221336
+    second: OMGOMGOMG_176
+  - first:
+      213: 3797199781905075176
+    second: OMGOMGOMG_177
+  - first:
+      213: -291397695939428543
+    second: OMGOMGOMG_178
+  - first:
+      213: 9158601970335085894
+    second: OMGOMGOMG_179
+  - first:
+      213: -1216078764212973153
+    second: OMGOMGOMG_180
+  - first:
+      213: -4674223840311831884
+    second: OMGOMGOMG_181
+  - first:
+      213: -5597297216669420511
+    second: OMGOMGOMG_182
+  - first:
+      213: -677010968063064024
+    second: OMGOMGOMG_183
+  - first:
+      213: 4295917417580638423
+    second: OMGOMGOMG_184
+  - first:
+      213: 9067982931299997529
+    second: OMGOMGOMG_185
+  - first:
+      213: -4261728978791273807
+    second: OMGOMGOMG_186
+  - first:
+      213: 1012324965387339033
+    second: OMGOMGOMG_187
+  - first:
+      213: 1837647032423604406
+    second: OMGOMGOMG_188
+  - first:
+      213: -8605479583694253335
+    second: OMGOMGOMG_189
+  - first:
+      213: 2784215411445100147
+    second: OMGOMGOMG_190
+  - first:
+      213: -7309227972330616495
+    second: OMGOMGOMG_191
+  - first:
+      213: -989922888865562571
+    second: OMGOMGOMG_192
+  - first:
+      213: -6689815856778599666
+    second: OMGOMGOMG_193
+  - first:
+      213: 1566548675614328125
+    second: OMGOMGOMG_194
+  - first:
+      213: -7238371670106723342
+    second: OMGOMGOMG_195
+  - first:
+      213: 6175179092996875521
+    second: OMGOMGOMG_196
+  - first:
+      213: 3720982475060783079
+    second: OMGOMGOMG_197
+  - first:
+      213: 31556690149980989
+    second: OMGOMGOMG_198
+  - first:
+      213: -827936546004974503
+    second: OMGOMGOMG_199
+  - first:
+      213: 6790398224786903636
+    second: OMGOMGOMG_200
+  - first:
+      213: -8537773907001021279
+    second: OMGOMGOMG_201
+  - first:
+      213: 4495147085869273923
+    second: OMGOMGOMG_202
+  - first:
+      213: 2821914155245901525
+    second: OMGOMGOMG_203
+  - first:
+      213: 5910870137021181274
+    second: OMGOMGOMG_204
+  - first:
+      213: 117993623722575503
+    second: OMGOMGOMG_205
+  - first:
+      213: -5710030638339406509
+    second: OMGOMGOMG_206
+  - first:
+      213: 8493728156361523387
+    second: OMGOMGOMG_207
+  - first:
+      213: 4166154617199949020
+    second: OMGOMGOMG_208
+  - first:
+      213: -10229698429372287
+    second: OMGOMGOMG_209
+  - first:
+      213: -1241537474981141009
+    second: OMGOMGOMG_210
+  - first:
+      213: 17380555499364627
+    second: OMGOMGOMG_211
+  - first:
+      213: -2823669673137530365
+    second: OMGOMGOMG_212
+  - first:
+      213: -8468027376440837803
+    second: OMGOMGOMG_213
+  - first:
+      213: -3853950946972221082
+    second: OMGOMGOMG_214
+  - first:
+      213: -2756056279087268605
+    second: OMGOMGOMG_215
+  - first:
+      213: -4006621438186286950
+    second: OMGOMGOMG_216
+  - first:
+      213: 7593250347608286482
+    second: OMGOMGOMG_217
+  - first:
+      213: 5156867479189801313
+    second: OMGOMGOMG_218
+  - first:
+      213: -7803255596766563908
+    second: OMGOMGOMG_219
+  - first:
+      213: -1499591718057774342
+    second: OMGOMGOMG_220
+  - first:
+      213: -1546667042381301355
+    second: OMGOMGOMG_221
+  - first:
+      213: -8976344275128286074
+    second: OMGOMGOMG_222
+  - first:
+      213: -7185775286880071706
+    second: OMGOMGOMG_223
+  - first:
+      213: -809442045756033181
+    second: OMGOMGOMG_224
+  - first:
+      213: -385607384839672588
+    second: OMGOMGOMG_225
+  - first:
+      213: -3814289988853973311
+    second: OMGOMGOMG_226
+  - first:
+      213: -791008083339188365
+    second: OMGOMGOMG_227
+  - first:
+      213: -6237392951257481846
+    second: OMGOMGOMG_228
+  - first:
+      213: 8528528055120360943
+    second: OMGOMGOMG_229
+  - first:
+      213: 1009148384019911054
+    second: OMGOMGOMG_230
+  - first:
+      213: 1503267721587633701
+    second: OMGOMGOMG_231
+  - first:
+      213: -5311408388637971762
+    second: OMGOMGOMG_232
+  - first:
+      213: 4118331503729423420
+    second: OMGOMGOMG_233
+  - first:
+      213: 3925708306311976090
+    second: OMGOMGOMG_234
+  - first:
+      213: 6447253618855198169
+    second: OMGOMGOMG_235
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OMGOMGOMG_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 573
+        width: 40
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52bca1617917c140800000000000000
+      internalID: 4739785107591443039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_1
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 614
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e508bf9fff4db0650800000000000000
+      internalID: 6200283507881377886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 621
+        width: 35
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67cb6feb0cffb990800000000000000
+      internalID: -7367893337163184278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_3
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 614
+        width: 69
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226e138050516b1c0800000000000000
+      internalID: -4488376867271612894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_4
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 613
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3416b739fc08b410800000000000000
+      internalID: 1492957540994389051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_5
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 614
+        width: 31
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4a33154bf785d90800000000000000
+      internalID: -7108791599371148077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_6
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 614
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8cf4e6e393bb8a70800000000000000
+      internalID: 8830348942205320331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_7
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 613
+        width: 139
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d9d2247dcb78720800000000000000
+      internalID: 2848452922049404281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_8
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 612
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c189a9233708d50800000000000000
+      internalID: 6737511703725481023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_9
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 612
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f41b6bfd91eae30800000000000000
+      internalID: 4516575924932661005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_10
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 614
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6eac049b5047940800000000000000
+      internalID: 5292861755281303282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_11
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 613
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276613c1d2e33fe00800000000000000
+      internalID: 1077273099339130482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_12
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 613
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821344939daf05f40800000000000000
+      internalID: 5715343738008777000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_13
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 615
+        width: 70
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ac5f878b19a21d0800000000000000
+      internalID: -3374724749271381411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_14
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 572
+        width: 105
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7421c28639145670800000000000000
+      internalID: 8526467716431815802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_15
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 573
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c32f26983914060800000000000000
+      internalID: 6935987119407119386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_16
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 577
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c0b90eef381ccc0800000000000000
+      internalID: -3692525088753906612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_17
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 576
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485e2309628cb92e0800000000000000
+      internalID: -2117879131794119292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_18
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 571
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f14aecf8915dc9e0800000000000000
+      internalID: -1599532575126568460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_19
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 571
+        width: 107
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e05e5c1fced35770800000000000000
+      internalID: 8598461094695948513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_20
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 573
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0684ec2e3f615a130800000000000000
+      internalID: 3577290715753760864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_21
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 572
+        width: 174
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83500860abfa44870800000000000000
+      internalID: 8666244796475508024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_22
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 572
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d5497eaa1065480800000000000000
+      internalID: -8910932979164619384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_23
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 572
+        width: 72
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ce90d13507f9e00800000000000000
+      internalID: 1053684340099771445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_24
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 530
+        width: 138
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e005412afa27167d0800000000000000
+      internalID: -2926932184150028274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_25
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 534
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b42854e6b0a2330800000000000000
+      internalID: 3686771813196647242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_26
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 532
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a37bfac0c047f6e0800000000000000
+      internalID: -1803901928955219033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_27
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 533
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf5a301951bbcf10800000000000000
+      internalID: 2291119831530495950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_28
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 530
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17cc307214bc8db00800000000000000
+      internalID: 853655610074582129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_29
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 535
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3705af7803c25570800000000000000
+      internalID: 8454033891796518719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_30
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 530
+        width: 99
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e8eaa8a91a7bc70800000000000000
+      internalID: 8986829266564845156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_31
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 491
+        width: 31
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44024d75cef70a50800000000000000
+      internalID: 6487433912413979722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_32
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 532
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4c95490db779a30800000000000000
+      internalID: 4221979311455454405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_33
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 532
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36c651df2471d2d0800000000000000
+      internalID: -3255693306887748036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_34
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 531
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e00ac0eece3f550800000000000000
+      internalID: 6193554419722751576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_35
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 532
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30fcb10632f609610800000000000000
+      internalID: 1625921663207722755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_36
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 531
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0975d2f8396dcb40800000000000000
+      internalID: 5462137616383441166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_37
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 531
+        width: 68
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a593e850dbb0410800000000000000
+      internalID: 1444455937060985445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_38
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 492
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5280c54af82ecffb0800000000000000
+      internalID: -4612562811768535003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_39
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 497
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef7941fd327e0e10800000000000000
+      internalID: 2165794081178484707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_40
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 490
+        width: 68
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b121d6e902978e0800000000000000
+      internalID: -1695287919921456349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_41
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 490
+        width: 66
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f44b083eafabe0e0800000000000000
+      internalID: -2239503226887256840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_42
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 490
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b244107e9f09a550800000000000000
+      internalID: 6172481937447600818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_43
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 491
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f0fd73d27b945a0800000000000000
+      internalID: -6536491979312787625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_44
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 489
+        width: 106
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d029b17ed4737f40800000000000000
+      internalID: 5725048050057552080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_45
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 492
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aae55e952174de20800000000000000
+      internalID: 3374446427191503527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_46
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 496
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7b0bcdd5185d820800000000000000
+      internalID: 2942400171690997732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_47
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 491
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e1f6ffdf1fd4ee0800000000000000
+      internalID: -1275097046261490104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_48
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 409
+        width: 173
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a54ae1e7217d450800000000000000
+      internalID: 6113375352068004361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_49
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 490
+        width: 70
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3ef73af27cc1450800000000000000
+      internalID: 6060938205954302950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_50
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 452
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a371e543fbdb2aca0800000000000000
+      internalID: -6007030324043835590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_51
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 450
+        width: 65
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32856363afb672ca0800000000000000
+      internalID: -6041741652698703837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_52
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 449
+        width: 102
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9e919e6aef9ec10800000000000000
+      internalID: 2083476295464380872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_53
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 449
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27ad7df6c72ebd80800000000000000
+      internalID: -8233099333176809683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_54
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 451
+        width: 66
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7935eaeffc5311400800000000000000
+      internalID: 293074618203132823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_55
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 451
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 503bfb1e426b3f7d0800000000000000
+      internalID: -2885762666691841275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_56
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 457
+        width: 71
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe94a65b27dd2450800000000000000
+      internalID: 6065740854275120827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_57
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 450
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9895b3c4cb2fa80800000000000000
+      internalID: -8434472116512257563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_58
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 450
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7beab97500e1770800000000000000
+      internalID: 8583298316088817662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_59
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 458
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7efe8ca1fb67bb0800000000000000
+      internalID: -4938549819603949569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_60
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 451
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36260bd957c6ae1c0800000000000000
+      internalID: -4473644027426610589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_61
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 409
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3070a7b8462aa20800000000000000
+      internalID: 3072128446030611434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_62
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 408
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd2b2635492ac140800000000000000
+      internalID: 4740646934999150014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_63
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 410
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3daa363ddbafaed0800000000000000
+      internalID: -2400511109779247813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_64
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 408
+        width: 105
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2234a38b7d5570c0800000000000000
+      internalID: -4578650661081304534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_65
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 410
+        width: 70
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25dc0292e2a63e20800000000000000
+      internalID: 3330028068483683631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_66
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 409
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f24941138cf1f70800000000000000
+      internalID: 9160260280219086693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_67
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 411
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208646c9fae1c4620800000000000000
+      internalID: 2759614411263207426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_68
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 409
+        width: 70
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a27f0d0024a14860800000000000000
+      internalID: 7512466110995722913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_69
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 409
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b307b2540e71db0800000000000000
+      internalID: -4821138288390685869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_70
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 412
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3739cfd7f8c77b30800000000000000
+      internalID: 4285114537403299646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_71
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 413
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39340238a9f4a2d60800000000000000
+      internalID: 7866187224199480211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_72
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 411
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355c62508cfaf7e60800000000000000
+      internalID: 7962275939829073235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_73
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 368
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7e50ac857ef3510800000000000000
+      internalID: 1531196766861780980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_74
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 369
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ee0ed5b266755b0800000000000000
+      internalID: -5379718893426119039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_75
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 369
+        width: 73
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24dfb2745fc855b20800000000000000
+      internalID: 3122556901740248386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_76
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 368
+        width: 68
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1328229132e1510800000000000000
+      internalID: 1521692314957918682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_77
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 368
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e61952c33b0a2c0800000000000000
+      internalID: -4422337763168129521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_78
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 368
+        width: 65
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97462275b46690b20800000000000000
+      internalID: 3101122292191749241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_79
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 367
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e864f6554fcb6140800000000000000
+      internalID: 4714089331691907298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_80
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 368
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c270c0529247bab80800000000000000
+      internalID: -8382478561356019924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_81
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 368
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b26d1c96d03f5d0800000000000000
+      internalID: -3030063376415446252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_82
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 370
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0701be236241f10800000000000000
+      internalID: 2239456914843922594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_83
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 369
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44bd063ca989ac9b0800000000000000
+      internalID: -5059063440927040700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_84
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 369
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c7f95b2415b2d20800000000000000
+      internalID: 3254784502662134816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_85
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 368
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3849987ab41c52e70800000000000000
+      internalID: 9089883953594733699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_86
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 371
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ffed98a666998980800000000000000
+      internalID: -8536126251044311049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_87
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 369
+        width: 68
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183ca232e8ea8f9f0800000000000000
+      internalID: -434405438542658687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_88
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 368
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a89aca68837ad90800000000000000
+      internalID: -7086633337570620876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_89
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 370
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf9eab0b5d71770a0800000000000000
+      internalID: -6884007298852001285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_90
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 327
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac36a905b9a57460800000000000000
+      internalID: 7238878571084004520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_91
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 332
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f2e910ceb37640f0800000000000000
+      internalID: -1133090993133198600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_92
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 327
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855301fc7d85c5470800000000000000
+      internalID: 8384674290172179800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_93
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 330
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b4134234d417820800000000000000
+      internalID: 2914195384650779468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_94
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 327
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3000c8063959ad630800000000000000
+      internalID: 3952636083183550467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_95
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 326
+        width: 70
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc304682ec4e22330800000000000000
+      internalID: 3684759019234526156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_96
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 328
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e953117fc81a5060800000000000000
+      internalID: 6942889054779431397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_97
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 327
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23345516918013a10800000000000000
+      internalID: 1887298623945130802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_98
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 330
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe3babc2f7e75850800000000000000
+      internalID: 6365811628296584948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_99
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 325
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e6c910d7fe487c0800000000000000
+      internalID: -4069864843059106288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_100
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 327
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c048edf08769f60800000000000000
+      internalID: 8040746194269637715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_101
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 331
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc99fc12facdf83b0800000000000000
+      internalID: -5507941174506186291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_102
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 328
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352ce29fed9f3d4a0800000000000000
+      internalID: -6569632695344774573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_103
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 328
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71a6890f4448c920800000000000000
+      internalID: 3010731457150099838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_104
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 326
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95868fd910a314860800000000000000
+      internalID: 7512349432050378841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_105
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 328
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47379a07f3b606d70800000000000000
+      internalID: 9034338772722479988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_106
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 330
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd4b9b0bf232b1f0800000000000000
+      internalID: -1030705310901514763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_107
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 330
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ab3b659dba620d0800000000000000
+      internalID: -3447879514754663802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_108
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 327
+        width: 70
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2be4605c1bd61600800000000000000
+      internalID: 438778928369560365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_109
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 289
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42c823e1fbcb5e40800000000000000
+      internalID: 5646330797597704783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_110
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 288
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99e6617bf7aa20a0800000000000000
+      internalID: -6905522380238034530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_111
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 286
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3dcbc613ed650ba0800000000000000
+      internalID: -6123367296232862401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_112
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 287
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bca8f78fa610bfd0800000000000000
+      internalID: -2328336064194237255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_113
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 285
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0220e00ae2a7bfee0800000000000000
+      internalID: -1226252132855971296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_114
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 287
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cf5903f20fc0e10800000000000000
+      internalID: 2165369606327630852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_115
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 289
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e65c0b9c6f9eb490800000000000000
+      internalID: -7728564621714630942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_116
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 288
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba7b2b33cd0d84d0800000000000000
+      internalID: -3130831033790137675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_117
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 287
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c139289755629b60800000000000000
+      internalID: 7751369335547441609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_118
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 287
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438af329fd9529680800000000000000
+      internalID: -8749832309261227980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_119
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 287
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8d1aab49e737f00800000000000000
+      internalID: 1113372710142073009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_120
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 288
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c552b7d3889e083f0800000000000000
+      internalID: -900463154117794468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_121
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 293
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ed25bdb6f284c30800000000000000
+      internalID: 4343773980886490634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_122
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 292
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7358013a37a6070800000000000000
+      internalID: 8100414023973287929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_123
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 287
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1e3aa62bf5af540800000000000000
+      internalID: 5042447952692634057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_124
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 287
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ab82f557209a4b0800000000000000
+      internalID: -5428805172687488443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_125
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 286
+        width: 67
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2b383d75b9fca40800000000000000
+      internalID: 5390698080498856622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_126
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 286
+        width: 72
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d67588f9247d25d0800000000000000
+      internalID: -3085682446066944297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_127
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 287
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebce30ea51563e250800000000000000
+      internalID: 5972728674611621054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_128
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 246
+        width: 103
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6d59d84cbba8c00800000000000000
+      internalID: 903741128104597185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_129
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 247
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b490af4f1df73ac0800000000000000
+      internalID: -3875350643407285072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_130
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 247
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3bee1b43795974e0800000000000000
+      internalID: -1983455809163564228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_131
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 248
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9188ed4efaf559560800000000000000
+      internalID: 7319861978424313881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_132
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 247
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d20f8c2f4af14f0800000000000000
+      internalID: -855784041516880604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_133
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 247
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb735839e0a261810800000000000000
+      internalID: 1735620948490794940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_134
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 247
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee4072288e792bb0800000000000000
+      internalID: -4960294391413453078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_135
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 251
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f14931bc3aa47e0800000000000000
+      internalID: -1780430610069446792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_136
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 247
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be486ad320f64730800000000000000
+      internalID: 3983134957234572981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_137
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 248
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b4b5588632635d50800000000000000
+      internalID: 6724826654949356727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_138
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 249
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656f937e49f75eae0800000000000000
+      internalID: -1520669021656451498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_139
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 251
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740385d5ad09c2130800000000000000
+      internalID: 3543366274377068615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_140
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 247
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383ebfd932ad8f920800000000000000
+      internalID: 3024406996288529283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_141
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 245
+        width: 141
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f000fd9b9f976430800000000000000
+      internalID: 3776162303291949302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_142
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 249
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b41e7a62da4e99f0800000000000000
+      internalID: -459847844354976590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_143
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 249
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0af0c6b00fb71d20800000000000000
+      internalID: 3249275665958107662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_144
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 207
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30163cff7b30779d0800000000000000
+      internalID: -2776746556445728509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_145
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 209
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86bd31011d88cdf60800000000000000
+      internalID: 8060467864585624424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_146
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 203
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7272cf73a74ae3bc0800000000000000
+      internalID: -3801420190621882585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_147
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 204
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed55d7412cda6f70800000000000000
+      internalID: 9181392825845374441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_148
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 206
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6f26907d1db6500800000000000000
+      internalID: 390636514203334371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_149
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 208
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac32a139834639e0800000000000000
+      internalID: -1642050757607670616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_150
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 206
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b02056b956f4a10800000000000000
+      internalID: 1895845686235237144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_151
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 207
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7347a073dc251ee80800000000000000
+      internalID: -8151142809218681801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_152
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 210
+        width: 69
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e44a521af3e5490800000000000000
+      internalID: -7755691546931605944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_153
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 206
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cdc7c68c20827ea0800000000000000
+      internalID: -5876493635036918330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_154
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 206
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf80d52778772860800000000000000
+      internalID: 7505099757167087565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_155
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 211
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683957197bfc17a20800000000000000
+      internalID: 3058454009287644038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_156
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 206
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d196fc0b6b383b3d0800000000000000
+      internalID: -3192062890201880291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_157
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 205
+        width: 69
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9285aff4574d96160800000000000000
+      internalID: 7019375094551697449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_158
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 205
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1319e5742747797c0800000000000000
+      internalID: -4064652104506109647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_159
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 205
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1098c8f43d60bd0800000000000000
+      internalID: -2664209790929403476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_160
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 207
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a120027bc371d7930800000000000000
+      internalID: 4142492781788529178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_161
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 205
+        width: 65
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e409dc2e608460b0800000000000000
+      internalID: -5736318814675991324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_162
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 164
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7b46bf907834a40800000000000000
+      internalID: 5351269259188418522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_163
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 165
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6d837e07baab730800000000000000
+      internalID: 4015710519158167282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_164
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 165
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd0e30a6cd40ed00800000000000000
+      internalID: 999884632763534772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_165
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 164
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6529a559d008e5940800000000000000
+      internalID: 5286803808408212054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_166
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 165
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30a1769506b492b0800000000000000
+      internalID: -5578633903290081217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_167
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 170
+        width: 71
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4d0a22eb8ad9c90800000000000000
+      internalID: -7161382297871002449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_168
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 166
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207c5d6d3f7b5d2d0800000000000000
+      internalID: -3254492897796045054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_169
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 166
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912a2bcbb83877cc0800000000000000
+      internalID: -3713354731554168295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_170
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 167
+        width: 70
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f15af692c930cc0800000000000000
+      internalID: -3745978763261436084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_171
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 169
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b51ba1c57a6db40800000000000000
+      internalID: 5464739211887336340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_172
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 169
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14f89214d72745d0800000000000000
+      internalID: -3078448028485880804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_173
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 164
+        width: 140
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353232766baf7f730800000000000000
+      internalID: 4032967652654916435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_174
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 164
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e826747ea1524b40800000000000000
+      internalID: 5422986711027558629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_175
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 169
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fabf84bb86b11fb50800000000000000
+      internalID: 6625106663471381423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_176
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 167
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab1838802ec6dab0800000000000000
+      internalID: -4983569298519221336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_177
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 172
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb84ad451d52b430800000000000000
+      internalID: 3797199781905075176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_178
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 133
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14fb925e65fb4fbf0800000000000000
+      internalID: -291397695939428543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_179
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 126
+        width: 70
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645f309b7f3e91f70800000000000000
+      internalID: 9158601970335085894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_180
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 124
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9190389ece9f1fe0800000000000000
+      internalID: -1216078764212973153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_181
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 124
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b21d8dae22d12fb0800000000000000
+      internalID: -4674223840311831884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_182
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 125
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124f22256d76252b0800000000000000
+      internalID: -5597297216669420511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_183
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 125
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828ce8b8c16ca96f0800000000000000
+      internalID: -677010968063064024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_184
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 125
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0be4b612a2e9b30800000000000000
+      internalID: 4295917417580638423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_185
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 125
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95711798e62f7dd70800000000000000
+      internalID: 9067982931299997529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_186
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 124
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba682ac21c4bd4c0800000000000000
+      internalID: -4261728978791273807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_187
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 124
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9150c2741308c0e00800000000000000
+      internalID: 1012324965387339033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_188
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 126
+        width: 69
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0e82e5d32a08910800000000000000
+      internalID: 1837647032423604406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_189
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 123
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2170499e1339880800000000000000
+      internalID: -8605479583694253335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_190
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 123
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e6a515a2583a620800000000000000
+      internalID: 2784215411445100147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_191
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 126
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15982e692e7609a90800000000000000
+      internalID: -7309227972330616495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_192
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 124
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530c32e90661342f0800000000000000
+      internalID: -989922888865562571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_193
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 123
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03afe32ceff823a0800000000000000
+      internalID: -6689815856778599666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_194
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 124
+        width: 97
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35c95578bf7db510800000000000000
+      internalID: 1566548675614328125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_195
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 83
+        width: 137
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fba90b01532c8b90800000000000000
+      internalID: -7238371670106723342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_196
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 84
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1056f76eaa4a2b550800000000000000
+      internalID: 6175179092996875521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_197
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 83
+        width: 102
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7a371b8d593a330800000000000000
+      internalID: 3720982475060783079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_198
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 85
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b3daa74ac107000800000000000000
+      internalID: 31556690149980989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_199
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 83
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9544fc619149284f0800000000000000
+      internalID: -827936546004974503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_200
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 84
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 452ddd755375c3e50800000000000000
+      internalID: 6790398224786903636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_201
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 94
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1acea9cdddbb38980800000000000000
+      internalID: -8537773907001021279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_202
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 84
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343de525578f16e30800000000000000
+      internalID: 4495147085869273923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_203
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 83
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6141a19f3792720800000000000000
+      internalID: 2821914155245901525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_204
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 84
+        width: 70
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5dac9e8211a70250800000000000000
+      internalID: 5910870137021181274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_205
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 84
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86cebb539233a100800000000000000
+      internalID: 117993623722575503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_206
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 86
+        width: 67
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355ce213365e1c0b0800000000000000
+      internalID: -5710030638339406509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_207
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 39
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb089aaa1c8cfd570800000000000000
+      internalID: 8493728156361523387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_208
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 45
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd47e851d8721d930800000000000000
+      internalID: 4166154617199949020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_209
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 42
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18835fab428abdff0800000000000000
+      internalID: -10229698429372287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_210
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 44
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5e9649e3c25cee0800000000000000
+      internalID: -1241537474981141009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_211
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 43
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 311e98ce58fbd3000800000000000000
+      internalID: 17380555499364627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_212
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 41
+        width: 104
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a1899846f40d8d0800000000000000
+      internalID: -2823669673137530365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_213
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 48
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559f5f677f58b7a80800000000000000
+      internalID: -8468027376440837803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_214
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 45
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661c0f76804048ac0800000000000000
+      internalID: -3853950946972221082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_215
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 42
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30db4089a6580c9d0800000000000000
+      internalID: -2756056279087268605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_216
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 53
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90117ba70f9568c0800000000000000
+      internalID: -4006621438186286950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_217
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 43
+        width: 137
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215adcbd5f4a06960800000000000000
+      internalID: 7593250347608286482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_218
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 42
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1694fda66afd09740800000000000000
+      internalID: 5156867479189801313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_219
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 44
+        width: 68
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb1762fc06445b390800000000000000
+      internalID: -7803255596766563908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_220
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 69
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af27c011741603be0800000000000000
+      internalID: -1499591718057774342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_221
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 1
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599fe010582298ae0800000000000000
+      internalID: -1546667042381301355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_222
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 1
+        width: 55
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6840e53c07e9d6380800000000000000
+      internalID: -8976344275128286074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_223
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 0
+        width: 58
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef8bbdc27ff64c90800000000000000
+      internalID: -7185775286880071706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_224
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 2
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367327c7fb844c4f0800000000000000
+      internalID: -809442045756033181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_225
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc2dd3602c06aaf0800000000000000
+      internalID: -385607384839672588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_226
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 3
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ceb700d67be01bc0800000000000000
+      internalID: -3814289988853973311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_227
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 1
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377ea12d656c505f0800000000000000
+      internalID: -791008083339188365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_228
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8db5cf68245079a0800000000000000
+      internalID: -6237392951257481846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_229
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 3
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5f66e741b6b5670800000000000000
+      internalID: 8528528055120360943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_230
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 0
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e819a2bcb17310e00800000000000000
+      internalID: 1009148384019911054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_231
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 3
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52eaa83370eacd410800000000000000
+      internalID: 1503267721587633701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_232
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 2
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca243a26361a46b0800000000000000
+      internalID: -5311408388637971762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_233
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 2
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34b71bcea0472930800000000000000
+      internalID: 4118331503729423420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_234
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 2
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a949681c7eaea7630800000000000000
+      internalID: 3925708306311976090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OMGOMGOMG_235
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 2
+        width: 68
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd37b0e10f397950800000000000000
+      internalID: 6447253618855198169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      OMGOMGOMG_0: 4739785107591443039
+      OMGOMGOMG_1: 6200283507881377886
+      OMGOMGOMG_10: 5292861755281303282
+      OMGOMGOMG_100: 8040746194269637715
+      OMGOMGOMG_101: -5507941174506186291
+      OMGOMGOMG_102: -6569632695344774573
+      OMGOMGOMG_103: 3010731457150099838
+      OMGOMGOMG_104: 7512349432050378841
+      OMGOMGOMG_105: 9034338772722479988
+      OMGOMGOMG_106: -1030705310901514763
+      OMGOMGOMG_107: -3447879514754663802
+      OMGOMGOMG_108: 438778928369560365
+      OMGOMGOMG_109: 5646330797597704783
+      OMGOMGOMG_11: 1077273099339130482
+      OMGOMGOMG_110: -6905522380238034530
+      OMGOMGOMG_111: -6123367296232862401
+      OMGOMGOMG_112: -2328336064194237255
+      OMGOMGOMG_113: -1226252132855971296
+      OMGOMGOMG_114: 2165369606327630852
+      OMGOMGOMG_115: -7728564621714630942
+      OMGOMGOMG_116: -3130831033790137675
+      OMGOMGOMG_117: 7751369335547441609
+      OMGOMGOMG_118: -8749832309261227980
+      OMGOMGOMG_119: 1113372710142073009
+      OMGOMGOMG_12: 5715343738008777000
+      OMGOMGOMG_120: -900463154117794468
+      OMGOMGOMG_121: 4343773980886490634
+      OMGOMGOMG_122: 8100414023973287929
+      OMGOMGOMG_123: 5042447952692634057
+      OMGOMGOMG_124: -5428805172687488443
+      OMGOMGOMG_125: 5390698080498856622
+      OMGOMGOMG_126: -3085682446066944297
+      OMGOMGOMG_127: 5972728674611621054
+      OMGOMGOMG_128: 903741128104597185
+      OMGOMGOMG_129: -3875350643407285072
+      OMGOMGOMG_13: -3374724749271381411
+      OMGOMGOMG_130: -1983455809163564228
+      OMGOMGOMG_131: 7319861978424313881
+      OMGOMGOMG_132: -855784041516880604
+      OMGOMGOMG_133: 1735620948490794940
+      OMGOMGOMG_134: -4960294391413453078
+      OMGOMGOMG_135: -1780430610069446792
+      OMGOMGOMG_136: 3983134957234572981
+      OMGOMGOMG_137: 6724826654949356727
+      OMGOMGOMG_138: -1520669021656451498
+      OMGOMGOMG_139: 3543366274377068615
+      OMGOMGOMG_14: 8526467716431815802
+      OMGOMGOMG_140: 3024406996288529283
+      OMGOMGOMG_141: 3776162303291949302
+      OMGOMGOMG_142: -459847844354976590
+      OMGOMGOMG_143: 3249275665958107662
+      OMGOMGOMG_144: -2776746556445728509
+      OMGOMGOMG_145: 8060467864585624424
+      OMGOMGOMG_146: -3801420190621882585
+      OMGOMGOMG_147: 9181392825845374441
+      OMGOMGOMG_148: 390636514203334371
+      OMGOMGOMG_149: -1642050757607670616
+      OMGOMGOMG_15: 6935987119407119386
+      OMGOMGOMG_150: 1895845686235237144
+      OMGOMGOMG_151: -8151142809218681801
+      OMGOMGOMG_152: -7755691546931605944
+      OMGOMGOMG_153: -5876493635036918330
+      OMGOMGOMG_154: 7505099757167087565
+      OMGOMGOMG_155: 3058454009287644038
+      OMGOMGOMG_156: -3192062890201880291
+      OMGOMGOMG_157: 7019375094551697449
+      OMGOMGOMG_158: -4064652104506109647
+      OMGOMGOMG_159: -2664209790929403476
+      OMGOMGOMG_16: -3692525088753906612
+      OMGOMGOMG_160: 4142492781788529178
+      OMGOMGOMG_161: -5736318814675991324
+      OMGOMGOMG_162: 5351269259188418522
+      OMGOMGOMG_163: 4015710519158167282
+      OMGOMGOMG_164: 999884632763534772
+      OMGOMGOMG_165: 5286803808408212054
+      OMGOMGOMG_166: -5578633903290081217
+      OMGOMGOMG_167: -7161382297871002449
+      OMGOMGOMG_168: -3254492897796045054
+      OMGOMGOMG_169: -3713354731554168295
+      OMGOMGOMG_17: -2117879131794119292
+      OMGOMGOMG_170: -3745978763261436084
+      OMGOMGOMG_171: 5464739211887336340
+      OMGOMGOMG_172: -3078448028485880804
+      OMGOMGOMG_173: 4032967652654916435
+      OMGOMGOMG_174: 5422986711027558629
+      OMGOMGOMG_175: 6625106663471381423
+      OMGOMGOMG_176: -4983569298519221336
+      OMGOMGOMG_177: 3797199781905075176
+      OMGOMGOMG_178: -291397695939428543
+      OMGOMGOMG_179: 9158601970335085894
+      OMGOMGOMG_18: -1599532575126568460
+      OMGOMGOMG_180: -1216078764212973153
+      OMGOMGOMG_181: -4674223840311831884
+      OMGOMGOMG_182: -5597297216669420511
+      OMGOMGOMG_183: -677010968063064024
+      OMGOMGOMG_184: 4295917417580638423
+      OMGOMGOMG_185: 9067982931299997529
+      OMGOMGOMG_186: -4261728978791273807
+      OMGOMGOMG_187: 1012324965387339033
+      OMGOMGOMG_188: 1837647032423604406
+      OMGOMGOMG_189: -8605479583694253335
+      OMGOMGOMG_19: 8598461094695948513
+      OMGOMGOMG_190: 2784215411445100147
+      OMGOMGOMG_191: -7309227972330616495
+      OMGOMGOMG_192: -989922888865562571
+      OMGOMGOMG_193: -6689815856778599666
+      OMGOMGOMG_194: 1566548675614328125
+      OMGOMGOMG_195: -7238371670106723342
+      OMGOMGOMG_196: 6175179092996875521
+      OMGOMGOMG_197: 3720982475060783079
+      OMGOMGOMG_198: 31556690149980989
+      OMGOMGOMG_199: -827936546004974503
+      OMGOMGOMG_2: -7367893337163184278
+      OMGOMGOMG_20: 3577290715753760864
+      OMGOMGOMG_200: 6790398224786903636
+      OMGOMGOMG_201: -8537773907001021279
+      OMGOMGOMG_202: 4495147085869273923
+      OMGOMGOMG_203: 2821914155245901525
+      OMGOMGOMG_204: 5910870137021181274
+      OMGOMGOMG_205: 117993623722575503
+      OMGOMGOMG_206: -5710030638339406509
+      OMGOMGOMG_207: 8493728156361523387
+      OMGOMGOMG_208: 4166154617199949020
+      OMGOMGOMG_209: -10229698429372287
+      OMGOMGOMG_21: 8666244796475508024
+      OMGOMGOMG_210: -1241537474981141009
+      OMGOMGOMG_211: 17380555499364627
+      OMGOMGOMG_212: -2823669673137530365
+      OMGOMGOMG_213: -8468027376440837803
+      OMGOMGOMG_214: -3853950946972221082
+      OMGOMGOMG_215: -2756056279087268605
+      OMGOMGOMG_216: -4006621438186286950
+      OMGOMGOMG_217: 7593250347608286482
+      OMGOMGOMG_218: 5156867479189801313
+      OMGOMGOMG_219: -7803255596766563908
+      OMGOMGOMG_22: -8910932979164619384
+      OMGOMGOMG_220: -1499591718057774342
+      OMGOMGOMG_221: -1546667042381301355
+      OMGOMGOMG_222: -8976344275128286074
+      OMGOMGOMG_223: -7185775286880071706
+      OMGOMGOMG_224: -809442045756033181
+      OMGOMGOMG_225: -385607384839672588
+      OMGOMGOMG_226: -3814289988853973311
+      OMGOMGOMG_227: -791008083339188365
+      OMGOMGOMG_228: -6237392951257481846
+      OMGOMGOMG_229: 8528528055120360943
+      OMGOMGOMG_23: 1053684340099771445
+      OMGOMGOMG_230: 1009148384019911054
+      OMGOMGOMG_231: 1503267721587633701
+      OMGOMGOMG_232: -5311408388637971762
+      OMGOMGOMG_233: 4118331503729423420
+      OMGOMGOMG_234: 3925708306311976090
+      OMGOMGOMG_235: 6447253618855198169
+      OMGOMGOMG_24: -2926932184150028274
+      OMGOMGOMG_25: 3686771813196647242
+      OMGOMGOMG_26: -1803901928955219033
+      OMGOMGOMG_27: 2291119831530495950
+      OMGOMGOMG_28: 853655610074582129
+      OMGOMGOMG_29: 8454033891796518719
+      OMGOMGOMG_3: -4488376867271612894
+      OMGOMGOMG_30: 8986829266564845156
+      OMGOMGOMG_31: 6487433912413979722
+      OMGOMGOMG_32: 4221979311455454405
+      OMGOMGOMG_33: -3255693306887748036
+      OMGOMGOMG_34: 6193554419722751576
+      OMGOMGOMG_35: 1625921663207722755
+      OMGOMGOMG_36: 5462137616383441166
+      OMGOMGOMG_37: 1444455937060985445
+      OMGOMGOMG_38: -4612562811768535003
+      OMGOMGOMG_39: 2165794081178484707
+      OMGOMGOMG_4: 1492957540994389051
+      OMGOMGOMG_40: -1695287919921456349
+      OMGOMGOMG_41: -2239503226887256840
+      OMGOMGOMG_42: 6172481937447600818
+      OMGOMGOMG_43: -6536491979312787625
+      OMGOMGOMG_44: 5725048050057552080
+      OMGOMGOMG_45: 3374446427191503527
+      OMGOMGOMG_46: 2942400171690997732
+      OMGOMGOMG_47: -1275097046261490104
+      OMGOMGOMG_48: 6113375352068004361
+      OMGOMGOMG_49: 6060938205954302950
+      OMGOMGOMG_5: -7108791599371148077
+      OMGOMGOMG_50: -6007030324043835590
+      OMGOMGOMG_51: -6041741652698703837
+      OMGOMGOMG_52: 2083476295464380872
+      OMGOMGOMG_53: -8233099333176809683
+      OMGOMGOMG_54: 293074618203132823
+      OMGOMGOMG_55: -2885762666691841275
+      OMGOMGOMG_56: 6065740854275120827
+      OMGOMGOMG_57: -8434472116512257563
+      OMGOMGOMG_58: 8583298316088817662
+      OMGOMGOMG_59: -4938549819603949569
+      OMGOMGOMG_6: 8830348942205320331
+      OMGOMGOMG_60: -4473644027426610589
+      OMGOMGOMG_61: 3072128446030611434
+      OMGOMGOMG_62: 4740646934999150014
+      OMGOMGOMG_63: -2400511109779247813
+      OMGOMGOMG_64: -4578650661081304534
+      OMGOMGOMG_65: 3330028068483683631
+      OMGOMGOMG_66: 9160260280219086693
+      OMGOMGOMG_67: 2759614411263207426
+      OMGOMGOMG_68: 7512466110995722913
+      OMGOMGOMG_69: -4821138288390685869
+      OMGOMGOMG_7: 2848452922049404281
+      OMGOMGOMG_70: 4285114537403299646
+      OMGOMGOMG_71: 7866187224199480211
+      OMGOMGOMG_72: 7962275939829073235
+      OMGOMGOMG_73: 1531196766861780980
+      OMGOMGOMG_74: -5379718893426119039
+      OMGOMGOMG_75: 3122556901740248386
+      OMGOMGOMG_76: 1521692314957918682
+      OMGOMGOMG_77: -4422337763168129521
+      OMGOMGOMG_78: 3101122292191749241
+      OMGOMGOMG_79: 4714089331691907298
+      OMGOMGOMG_8: 6737511703725481023
+      OMGOMGOMG_80: -8382478561356019924
+      OMGOMGOMG_81: -3030063376415446252
+      OMGOMGOMG_82: 2239456914843922594
+      OMGOMGOMG_83: -5059063440927040700
+      OMGOMGOMG_84: 3254784502662134816
+      OMGOMGOMG_85: 9089883953594733699
+      OMGOMGOMG_86: -8536126251044311049
+      OMGOMGOMG_87: -434405438542658687
+      OMGOMGOMG_88: -7086633337570620876
+      OMGOMGOMG_89: -6884007298852001285
+      OMGOMGOMG_9: 4516575924932661005
+      OMGOMGOMG_90: 7238878571084004520
+      OMGOMGOMG_91: -1133090993133198600
+      OMGOMGOMG_92: 8384674290172179800
+      OMGOMGOMG_93: 2914195384650779468
+      OMGOMGOMG_94: 3952636083183550467
+      OMGOMGOMG_95: 3684759019234526156
+      OMGOMGOMG_96: 6942889054779431397
+      OMGOMGOMG_97: 1887298623945130802
+      OMGOMGOMG_98: 6365811628296584948
+      OMGOMGOMG_99: -4069864843059106288
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

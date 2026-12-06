@@ -1,4 +1,5 @@
 using KDH.Scripts.Rooms;
+using KDH.Scripts.Systems;
 using KDH.Scripts.Systems.Data;
 using System;
 using System.Collections.Generic;
@@ -9,7 +10,7 @@ using Yarn.Unity;
 
 namespace KDH.Scripts.Surveies
 {
-    public class Survey : MonoBehaviour
+    public class Survey : MonoBehaviour, ISaveable
     {
         private const string SurveyInterruptionShakeCommand = "shake_survey_interruption";
 
@@ -22,7 +23,7 @@ namespace KDH.Scripts.Surveies
         public bool HasCompletedSurvey { get; private set; }
         public int CompletedSurveyCount { get; private set; }
         public event Action OnSurveyCompleted;
-        [field: SerializeField] public int WarningCount { get; private set; } = 0;
+        [field: SerializeField] public int WarningCount { get; set; } = 0;
         public bool IsDead { get; set; }
         internal bool DiedFromAnomaly { get; private set; }
         public bool IsTodayFirstSurvey { get; set; }
@@ -349,5 +350,8 @@ namespace KDH.Scripts.Surveies
             if (day04AnomalyAnswerAccepted)
                 _gameManager.TryPlayDialogue("Day04_AfterSurvey");
         }
+
+        public void SaveData(SaveFile file) => file.gameData.warning = WarningCount;
+        public void LoadData(SaveFile file) => WarningCount = file.gameData.warning;
     }
 }
