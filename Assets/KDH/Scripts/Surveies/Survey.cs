@@ -34,7 +34,6 @@ namespace KDH.Scripts.Surveies
 
         private int _currentSurveyIndex;
         private bool _myAnswer;
-        private bool day04InterruptionPlayed;
         private bool day04AnomalyAnswerAccepted;
 
         private bool IsDay04AnomalyQuestion =>
@@ -73,9 +72,6 @@ namespace KDH.Scripts.Surveies
                 InitSurveyQuiz();
                 return;
             }
-
-            if (IsDay04AnomalyQuestion && !day04AnomalyAnswerAccepted)
-                return;
 
             InitSurveyQuiz();
         }
@@ -224,19 +220,7 @@ namespace KDH.Scripts.Surveies
                 return;
 
             if (IsDay04AnomalyQuestion)
-            {
-                if (_gameManager.DialogueRunner != null && _gameManager.DialogueRunner.IsDialogueRunning)
-                    return;
-
-                if (!day04InterruptionPlayed)
-                {
-                    day04InterruptionPlayed = true;
-                    if (_gameManager.TryPlayDialogue("Day04_SurveyInterrupted"))
-                        return;
-                }
-
                 day04AnomalyAnswerAccepted = true;
-            }
 
             _myAnswer = value;
             GameManager.Instance.AudioPlayer.PlaySFX(Sound.MouseClick);
@@ -278,7 +262,6 @@ namespace KDH.Scripts.Surveies
             skippedForDebug = false;
 #endif
             HasCompletedSurvey = false;
-            day04InterruptionPlayed = false;
             day04AnomalyAnswerAccepted = false;
             _currentSurveyIndex = 0;
             CompletedSurveyCount = 0;
@@ -343,6 +326,9 @@ namespace KDH.Scripts.Surveies
                 Instantiate(surveyData.surveyMission, ExceptionSurveySpawnTrm);
 
             _currentSurveyIndex++;
+
+            if (_gameManager.CurrentDay == 4 && surveyData.name == "QS_D4_3")
+                _gameManager.TryPlayDialogue("Day04_SurveyInterrupted");
         }
 
         private void CompleteSurvey()

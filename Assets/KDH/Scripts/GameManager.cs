@@ -58,13 +58,12 @@ namespace KDH.Scripts
                 Instance = this;
                 OpeningTutorial = GetComponent<OpeningTutorial>();
                 endingSequence = GetComponent<EndingSequence>();
+                OnDayChanged += SoundEvent;
             }
             else
             {
                 Destroy(gameObject);
             }
-
-            OnDayChanged += SoundEvent;
 
             Survey.ResetTodaySurvey();
         }
@@ -73,7 +72,10 @@ namespace KDH.Scripts
         {
             DataManager.Instance.Register(this);
             if (dialogueRunner != null)
+            {
                 dialogueRunner.onNodeComplete?.AddListener(HandleStoryNodeCompleted);
+                dialogueRunner.onNodeStart?.AddListener(HandleStoryNodeStarted);
+            }
 
             UIManager.NextDayFadeInOutUI.SetDayLabel($"{CurrentDay}일차");
             MailObj.MailBoxController.MailMainText.SetText("아이템이 더 이상 없는 거 같다..");
@@ -103,16 +105,24 @@ namespace KDH.Scripts
                 OpeningTutorial?.Begin();
         }
 
+        private void HandleStoryNodeStarted(string nodeName)
+        {
+            if (nodeName == "Intro_Siren")
+                GameManager.Instance.AudioPlayer.PlaySFX(Sound.Siren);
+        }
+
         private void OnDestroy()
         {
+            OnDayChanged -= SoundEvent;
+
             if (dialogueRunner != null)
+            {
                 dialogueRunner.onNodeComplete?.RemoveListener(HandleStoryNodeCompleted);
+                dialogueRunner.onNodeStart?.RemoveListener(HandleStoryNodeStarted);
+            }
 
             if (DataManager.Instance != null)
                 DataManager.Instance.Unregister(this);
-
-
-            OnDayChanged += SoundEvent;
         }
 
         public void ContinueNextDay()
